@@ -8,7 +8,8 @@
 :book_title: Science and Hypothesis
 :book_subtitle: La Science et l'Hypothèse — Henri Poincaré (1902 / English 1905)
 :author: Henri Poincaré
-:year: 1902 / 1905
+:year: 1902
+:edition_year: 1905
 :tracks: English: index | French: title-fr
 :excerpt: Poincaré's foundational 1902 treatise on non-Euclidean geometry, the continuum, translation dictionaries, the heated-disk world, and geometric conventionalism.
 
