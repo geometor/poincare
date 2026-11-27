@@ -19,10 +19,3 @@ Chapters
 
 .. collection::
    :sort: order
-
-.. toctree::
-   :hidden:
-   :maxdepth: 1
-
-   ch_01/index
-   ch_02/index
