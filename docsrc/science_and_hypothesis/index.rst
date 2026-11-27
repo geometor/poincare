@@ -42,13 +42,6 @@ Table of Contents
 .. collection::
    :sort: order
 
-.. toctree::
-   :hidden:
-   :maxdepth: 1
-
-   part_01/index
-   part_02/index
-
 ----
 
 Scholarly Apparatus
