@@ -22,20 +22,20 @@ Chapter III: Non-Euclidean Geometries — Summary
 1. The Collapse of the Parallel Postulate Chimera
 -------------------------------------------------
 
-Distinguishing analytical *a priori* common notions ($A = B \wedge B = C \Rightarrow A = C$) from genuinely geometric postulates, :person:`Poincaré <poincare>` recounts how :person:`Lobachevsky <lobachevsky>` (1829–1840) and :person:`János Bolyai <bolyai>` (1832) ended twenty-one centuries of vain attempts to prove :term:`Euclid's Fifth Postulate <postulatum-euclide>` by assuming multiple parallels through an exterior point and developing a contradiction-free hyperbolic geometry in which:
+Distinguishing analytical *a priori* common notions (:math:`A = B \wedge B = C \Rightarrow A = C`) from genuinely geometric postulates, :person:`Poincaré <poincare>` recounts how :person:`Lobachevsky <lobachevsky>` (1829–1840) and :person:`János Bolyai <bolyai>` (1832) ended twenty-one centuries of vain attempts to prove :term:`Euclid's Fifth Postulate <postulatum-euclide>` by assuming multiple parallels through an exterior point and developing a contradiction-free hyperbolic geometry in which:
 
-* The angle sum of every triangle is strictly less than $\pi$, with :term:`angular defect <defaut-angulaire>` $\Delta = \pi - (\alpha + \beta + \gamma)$ proportional to area;
+* The angle sum of every triangle is strictly less than :math:`\pi`, with :term:`angular defect <defaut-angulaire>` :math:`\Delta = \pi - (\alpha + \beta + \gamma)` proportional to area;
 * Non-congruent similar figures cannot exist (absolute length scale);
-* :person:`Riemann <riemann>` (1854/1867) subsequently constructed spherical/elliptic geometry by abandoning both Postulate V and uniqueness of lines through antipodal points, yielding unbounded yet finite space with zero parallels and triangle angle sums exceeding $\pi$.
+* :person:`Riemann <riemann>` (1854/1867) subsequently constructed spherical/elliptic geometry by abandoning both Postulate V and uniqueness of lines through antipodal points, yielding unbounded yet finite space with zero parallels and triangle angle sums exceeding :math:`\pi`.
 
 2. Beltrami's Pseudosphere & Poincaré's Translation Dictionary
 --------------------------------------------------------------
 
 How do we *prove* that infinite deduction in Lobachevsky's system can never hit a hidden contradiction? :person:`Beltrami <beltrami>` (1868) embedded two-dimensional constant-negative-curvature regions on pseudospherical surfaces, and Poincaré provides an elementary three-dimensional (and planar disk/half-plane) **model-theoretic proof of relative consistency** via his two-column :term:`Translation Dictionary <dictionnaire-poincare>`:
 
-* Hyperbolic **space / plane / straight line** $\longleftrightarrow$ interior above/within a :term:`fundamental horizon <plan-fondamental>` $\Omega$, spheres/circles cutting $\Omega$ **orthogonally**;
-* Hyperbolic **angle** $\longleftrightarrow$ ordinary Euclidean angle (conformal invariance);
-* Hyperbolic **distance** $\longleftrightarrow$ natural logarithm of the projective :term:`cross-ratio <rapport-anharmonique>` $\chi(P, Q; U, V)$ with the ideal intersections $U, V \in \partial\Omega$.
+* Hyperbolic **space / plane / straight line** :math:`\longleftrightarrow` interior above/within a :term:`fundamental horizon <plan-fondamental>` :math:`\Omega`, spheres/circles cutting :math:`\Omega` **orthogonally**;
+* Hyperbolic **angle** :math:`\longleftrightarrow` ordinary Euclidean angle (conformal invariance);
+* Hyperbolic **distance** :math:`\longleftrightarrow` natural logarithm of the projective :term:`cross-ratio <rapport-anharmonique>` :math:`\chi(P, Q; U, V)` with the ideal intersections :math:`U, V \in \partial\Omega`.
 
 Any contradiction derived from Lobachevsky's axioms would translate word-for-word into a contradiction among theorems of ordinary Euclidean circle geometry!
 
