@@ -111,7 +111,7 @@ Telle est l’origine du continu du deuxième ordre, qui est le continu mathéma
 
 .. picture:: /_static/figures/fig1_recurrence_continuum_cuts.svg
    :alt: Coupure de Dedekind en racine(2)/2 séparant le continu rationnel face au seuil du continu physique de Fechner.
-   :caption: **Fig. 1 — Coupure de Dedekind et continu physique.** Sur le quart du cercle unité :g:`( Ex Ey ) <fig1_recurrence_continuum_cuts:( Ex Ey )>`, la diagonale du carré unité :g:`OS <fig1_recurrence_continuum_cuts:/ O S />` coupe l'arc au point incommensurable :g:`D (√2/2, √2/2) <fig1_recurrence_continuum_cuts:D>` et détermine la coupure exacte :g:`Dₓ = √2/2 <fig1_recurrence_continuum_cuts:Dx>`, encadrée par l'intervalle de seuil perceptif :g:`[Q₁, Q₂] = [2/3, 3/4] <fig1_recurrence_continuum_cuts:/ Q1 Q2 />` ($A = B$, $B = C$, $A < C$).
+   :caption: **Fig. 1 — Coupure de Dedekind et continu physique.** Sur le quart du cercle unité :g:`( Ex Ey ) <fig1_recurrence_continuum_cuts:( Ex Ey )>`, la diagonale du carré unité :g:`OS <fig1_recurrence_continuum_cuts:/ O S />` coupe l'arc au point incommensurable :g:`D (√2/2, √2/2) <fig1_recurrence_continuum_cuts:D>` et détermine la coupure exacte :g:`Dₓ = √2/2 <fig1_recurrence_continuum_cuts:Dx>`, encadrée par l'intervalle de seuil perceptif :g:`[Q₁, Q₂] = [2/3, 3/4] <fig1_recurrence_continuum_cuts:/ Q1 Q2 />` (:math:`A = B`, :math:`B = C`, :math:`A < C`).
 
 *Résumé.* — En résumé, l’esprit a la faculté de créer des symboles, et c’est ainsi qu’il a construit le continu mathématique, qui n’est qu’un système particulier de symboles. Sa puissance n’est limitée que par la nécessité d’éviter toute contradiction ; mais l’esprit n’en use que si l’expérience lui en fournit une raison.
 
