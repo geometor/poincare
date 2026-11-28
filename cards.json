@@ -1,0 +1,1392 @@
+{
+  "schema": "photon.card.v1",
+  "site": {
+    "org": "geometor",
+    "org_name": "GEOMETOR",
+    "repo": "poincare",
+    "repo_name": "poincare",
+    "title": "Henri Poincaré",
+    "base_url": "https://geometor.github.io/poincare",
+    "github_url": "https://github.com/geometor/poincare",
+    "emblem": "https://geometor.github.io/poincare/_static/medallion.svg"
+  },
+  "cards": {
+    "about/index": {
+      "id": "about/index",
+      "docname": "about/index",
+      "type": "article",
+      "title": "About",
+      "url": "https://geometor.github.io/poincare/about/",
+      "description": "geometor.poincare reconstructs the foundational geometrical, epistemological, and physical investigations of Henri Poincaré (1854–1912) centered on his seminal masterwork, La Science et l’Hypothèse (Science and Hypothesis, Paris: Ernest…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/poincare/_static/medallion.svg",
+      "image_alt": "About",
+      "labels": [
+        "about",
+        "about-index"
+      ]
+    },
+    "changelog": {
+      "id": "changelog",
+      "docname": "changelog",
+      "type": "article",
+      "title": "changelog",
+      "url": "https://geometor.github.io/poincare/changelog.html",
+      "description": "Rebuilt codex documentation with photon-platform/publish v0.4.6 so every inline .euclid-graphic SVG carries explicit viewBox pixel dimensions, per-diagram scoped <style> rules, and Nocturnal Codex dark/light theme parity.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/poincare/_static/medallion.svg",
+      "image_alt": "changelog"
+    },
+    "demos/index": {
+      "id": "demos/index",
+      "docname": "demos/index",
+      "type": "article",
+      "title": "Demos",
+      "url": "https://geometor.github.io/poincare/demos/",
+      "description": "In strict accordance with GEOMETOR’s Content / Code Separation, executable Python constructions live outside the historical :layout: book pages of La Science et l’Hypothèse and operate in geometor.poincare.disk and demos/ with zero float…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/poincare/_static/medallion.svg",
+      "image_alt": "Demos",
+      "labels": [
+        "poincare-demos"
+      ]
+    },
+    "index": {
+      "id": "index",
+      "docname": "index",
+      "type": "project",
+      "title": "Henri Poincaré",
+      "url": "https://geometor.github.io/poincare/",
+      "description": "Henri Poincaré (1854–1912) reshaped the philosophy of geometry at the turn of the twentieth century by showing that geometric axioms are neither a priori necessities nor empirical facts, but free conventions guided by experience—and by…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/poincare/_static/medallion.svg",
+      "image": "https://geometor.github.io/poincare/_static/medallion.svg",
+      "image_alt": "Henri Poincaré Medallion"
+    },
+    "log/index": {
+      "id": "log/index",
+      "docname": "log/index",
+      "type": "article",
+      "title": "Log",
+      "url": "https://geometor.github.io/poincare/log/",
+      "description": "Chronological curation, bilingual transcription, and symbolic verification log for geometor.poincare.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/poincare/_static/medallion.svg",
+      "image_alt": "Log"
+    },
+    "modules/api/geometor/poincare/__main__/index": {
+      "id": "modules/api/geometor/poincare/__main__/index",
+      "docname": "modules/api/geometor/poincare/__main__/index",
+      "type": "article",
+      "title": "geometor.poincare.__main__",
+      "url": "https://geometor.github.io/poincare/modules/api/geometor/poincare/__main__/",
+      "description": "Module execution entry point (python -m geometor.poincare).",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/poincare/_static/medallion.svg",
+      "image_alt": "geometor.poincare.__main__"
+    },
+    "modules/api/geometor/poincare/cli/index": {
+      "id": "modules/api/geometor/poincare/cli/index",
+      "docname": "modules/api/geometor/poincare/cli/index",
+      "type": "article",
+      "title": "geometor.poincare.cli",
+      "url": "https://geometor.github.io/poincare/modules/api/geometor/poincare/cli/",
+      "description": "Command-line interface for geometor-poincare.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/poincare/_static/medallion.svg",
+      "image_alt": "geometor.poincare.cli"
+    },
+    "modules/api/geometor/poincare/concordance/index": {
+      "id": "modules/api/geometor/poincare/concordance/index",
+      "docname": "modules/api/geometor/poincare/concordance/index",
+      "type": "article",
+      "title": "geometor.poincare.concordance",
+      "url": "https://geometor.github.io/poincare/modules/api/geometor/poincare/concordance/",
+      "description": "Scholarly concordance, archival witness verification, and RST apparatus compiler.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/poincare/_static/medallion.svg",
+      "image_alt": "geometor.poincare.concordance"
+    },
+    "modules/api/geometor/poincare/disk/index": {
+      "id": "modules/api/geometor/poincare/disk/index",
+      "docname": "modules/api/geometor/poincare/disk/index",
+      "type": "article",
+      "title": "geometor.poincare.disk",
+      "url": "https://geometor.github.io/poincare/modules/api/geometor/poincare/disk/",
+      "description": "Exact symbolic constructions in the Poincaré Conformal Hyperbolic Disk Model.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/poincare/_static/medallion.svg",
+      "image_alt": "geometor.poincare.disk"
+    },
+    "modules/api/geometor/poincare/render/index": {
+      "id": "modules/api/geometor/poincare/render/index",
+      "docname": "modules/api/geometor/poincare/render/index",
+      "type": "article",
+      "title": "geometor.poincare.render",
+      "url": "https://geometor.github.io/poincare/modules/api/geometor/poincare/render/",
+      "description": "Publication-grade interactive .euclid-graphic SVG renderer for geometor.poincare.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/poincare/_static/medallion.svg",
+      "image_alt": "geometor.poincare.render"
+    },
+    "modules/api/geometor/poincare/sphinx_ext/index": {
+      "id": "modules/api/geometor/poincare/sphinx_ext/index",
+      "docname": "modules/api/geometor/poincare/sphinx_ext/index",
+      "type": "article",
+      "title": "geometor.poincare.sphinx_ext",
+      "url": "https://geometor.github.io/poincare/modules/api/geometor/poincare/sphinx_ext/",
+      "description": "Runtime Sphinx & photon-platform/publish integration for GEOMETOR Poincaré.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/poincare/_static/medallion.svg",
+      "image_alt": "geometor.poincare.sphinx_ext"
+    },
+    "modules/index": {
+      "id": "modules/index",
+      "docname": "modules/index",
+      "type": "article",
+      "title": "Modules",
+      "url": "https://geometor.github.io/poincare/modules/",
+      "description": "GEOMETOR • Poincaré: Bilingual La Science et l’Hypothèse Codex & Exact Hyperbolic Disk Engine.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/poincare/_static/medallion.svg",
+      "image_alt": "Modules"
+    },
+    "science_and_hypothesis/bibliography": {
+      "id": "science_and_hypothesis/bibliography",
+      "docname": "science_and_hypothesis/bibliography",
+      "type": "section",
+      "title": "Bibliography",
+      "url": "https://geometor.github.io/poincare/science_and_hypothesis/bibliography.html",
+      "description": "La Science et l’Hypothèse. Bibliothèque de Philosophie scientifique, pp. 1–284 (Introduction & Parts I–IV, Chs. I–XIII). Ernest Flammarion, Éditeur, Paris.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/poincare/_static/medallion.svg",
+      "image_alt": "Bibliography",
+      "labels": [
+        "bibliography"
+      ]
+    },
+    "science_and_hypothesis/concordance": {
+      "id": "science_and_hypothesis/concordance",
+      "docname": "science_and_hypothesis/concordance",
+      "type": "section",
+      "title": "Poincaré Translation Dictionary & Cross-Corpus Concordance",
+      "url": "https://geometor.github.io/poincare/science_and_hypothesis/concordance.html",
+      "description": "Maps Henri Poincaré’s La Science et l’Hypothèse (1902 / 1905)—specifically his synthetic a priori arithmetic induction, Dedekind vs. perceptual continua, Non-Euclidean Translation Dictionary, Heated-Disk conformal metric, Lie displacement…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/poincare/_static/medallion.svg",
+      "image_alt": "Poincaré Translation Dictionary & Cross-Corpus Concordance",
+      "labels": [
+        "concordance"
+      ]
+    },
+    "science_and_hypothesis/glossary": {
+      "id": "science_and_hypothesis/glossary",
+      "docname": "science_and_hypothesis/glossary",
+      "type": "section",
+      "title": "Glossary",
+      "url": "https://geometor.github.io/poincare/science_and_hypothesis/glossary.html",
+      "description": "Poincaré’s term in Chapter I for mathematical induction—proving a property holds for n = 1, proving that if it holds for n - 1 it holds for n, and concluding it holds for all integers. Poincaré identifies it as the sole instrument capable…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/poincare/_static/medallion.svg",
+      "image_alt": "Glossary",
+      "labels": [
+        "glossary",
+        "term-raisonnement-par-recurrence",
+        "term-continu-physique",
+        "term-coupure-de-dedekind",
+        "term-continu-troisieme-ordre",
+        "term-analysis-situs",
+        "term-postulatum-euclide",
+        "term-dictionnaire-poincare",
+        "term-plan-fondamental",
+        "term-inversion-orthogonale",
+        "term-rapport-anharmonique",
+        "term-quadrance-hyperbolique",
+        "term-horoparallele",
+        "term-ultraparallele",
+        "term-defaut-angulaire",
+        "term-quatrieme-geometrie",
+        "term-conventionnalisme",
+        "term-monde-chauffe",
+        "term-groupe-des-deplacements"
+      ]
+    },
+    "science_and_hypothesis/index": {
+      "id": "science_and_hypothesis/index",
+      "docname": "science_and_hypothesis/index",
+      "type": "book",
+      "title": "Science and Hypothesis",
+      "url": "https://geometor.github.io/poincare/science_and_hypothesis/",
+      "subtitle": "La Science et l’Hypothèse — Henri Poincaré (1902 / English 1905)",
+      "description": "Poincaré’s foundational 1902 treatise on non-Euclidean geometry, the continuum, translation dictionaries, the heated-disk world, and geometric conventionalism.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/poincare/_static/medallion.svg",
+      "image": "https://geometor.github.io/poincare/_static/figures/fig3_lobachevsky_parallels.svg",
+      "image_alt": "Parallèles limites et ultraparallèles de Lobatchefsky passant par P relativement à la droite L_hyp.",
+      "facets": {
+        "author": "Henri Poincaré",
+        "year": "1902",
+        "year_sort": 1902,
+        "year_display": "1902",
+        "edition_year": "1905"
+      },
+      "labels": [
+        "science-and-hypothesis-index"
+      ]
+    },
+    "science_and_hypothesis/part_01/ch_01/fr": {
+      "id": "science_and_hypothesis/part_01/ch_01/fr",
+      "docname": "science_and_hypothesis/part_01/ch_01/fr",
+      "type": "section",
+      "title": "Chapitre I : Sur la nature du raisonnement mathématique",
+      "url": "https://geometor.github.io/poincare/science_and_hypothesis/part_01/ch_01/fr.html",
+      "description": "Introduction ([p. 1–7])",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/poincare/_static/medallion.svg",
+      "image_alt": "Chapitre I : Sur la nature du raisonnement mathématique",
+      "labels": [
+        "science-and-hypothesis-part-01-ch-01-fr",
+        "science-and-hypothesis-ch-01-fr",
+        "science-and-hypothesis-unit-1-fr"
+      ]
+    },
+    "science_and_hypothesis/part_01/ch_01/index": {
+      "id": "science_and_hypothesis/part_01/ch_01/index",
+      "docname": "science_and_hypothesis/part_01/ch_01/index",
+      "type": "section",
+      "title": "Chapter I: On the Nature of Mathematical Reasoning",
+      "url": "https://geometor.github.io/poincare/science_and_hypothesis/part_01/ch_01/",
+      "description": "Translator’s Note & Sir Joseph Larmor’s Introduction (London, 1905)",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/poincare/_static/medallion.svg",
+      "image_alt": "Chapter I: On the Nature of Mathematical Reasoning",
+      "labels": [
+        "science-and-hypothesis-part-01-ch-01",
+        "science-and-hypothesis-ch-01",
+        "science-and-hypothesis-ch-01-en",
+        "science-and-hypothesis-unit-1-en"
+      ]
+    },
+    "science_and_hypothesis/part_01/ch_01/notes": {
+      "id": "science_and_hypothesis/part_01/ch_01/notes",
+      "docname": "science_and_hypothesis/part_01/ch_01/notes",
+      "type": "section",
+      "title": "Chapter I: On the Nature of Mathematical Reasoning — Scholarly Notes",
+      "url": "https://geometor.github.io/poincare/science_and_hypothesis/part_01/ch_01/notes.html",
+      "description": "2. Poincaré’s Synthetic A Priori Recurrence vs. Russell & Hilbert",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/poincare/_static/medallion.svg",
+      "image_alt": "Chapter I: On the Nature of Mathematical Reasoning — Scholarly Notes",
+      "labels": [
+        "science-and-hypothesis-part-01-ch-01-notes",
+        "science-and-hypothesis-ch-01-notes",
+        "science-and-hypothesis-unit-1-notes"
+      ]
+    },
+    "science_and_hypothesis/part_01/ch_01/summary": {
+      "id": "science_and_hypothesis/part_01/ch_01/summary",
+      "docname": "science_and_hypothesis/part_01/ch_01/summary",
+      "type": "section",
+      "title": "Chapter I: On the Nature of Mathematical Reasoning — Summary",
+      "url": "https://geometor.github.io/poincare/science_and_hypothesis/part_01/ch_01/summary.html",
+      "description": "1. Architecture of Scientific Hypotheses (Introduction)",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/poincare/_static/medallion.svg",
+      "image_alt": "Chapter I: On the Nature of Mathematical Reasoning — Summary",
+      "labels": [
+        "science-and-hypothesis-part-01-ch-01-summary",
+        "science-and-hypothesis-ch-01-summary",
+        "science-and-hypothesis-unit-1-summary"
+      ]
+    },
+    "science_and_hypothesis/part_01/ch_02/fr": {
+      "id": "science_and_hypothesis/part_01/ch_02/fr",
+      "docname": "science_and_hypothesis/part_01/ch_02/fr",
+      "type": "section",
+      "title": "Chapitre II : La grandeur mathématique et l’expérience",
+      "url": "https://geometor.github.io/poincare/science_and_hypothesis/part_01/ch_02/fr.html",
+      "description": "Chapitre II : La grandeur mathématique et l’expérience ([p. 29–48])",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/poincare/_static/medallion.svg",
+      "image": "https://geometor.github.io/poincare/_static/figures/fig1_recurrence_continuum_cuts.svg",
+      "image_alt": "Coupure de Dedekind en racine(2)/2 séparant le continu rationnel face au seuil du continu physique de Fechner.",
+      "labels": [
+        "science-and-hypothesis-part-01-ch-02-fr",
+        "science-and-hypothesis-ch-02-fr"
+      ]
+    },
+    "science_and_hypothesis/part_01/ch_02/index": {
+      "id": "science_and_hypothesis/part_01/ch_02/index",
+      "docname": "science_and_hypothesis/part_01/ch_02/index",
+      "type": "section",
+      "title": "Chapter II: Mathematical Magnitude and Experiment",
+      "url": "https://geometor.github.io/poincare/science_and_hypothesis/part_01/ch_02/",
+      "description": "Part I, Chapter II: Mathematical Magnitude and Experiment",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/poincare/_static/medallion.svg",
+      "image": "https://geometor.github.io/poincare/_static/figures/fig1_recurrence_continuum_cuts.svg",
+      "image_alt": "Dedekind cut at sqrt(2)/2 splitting the rational continuum compared with Fechner's perceptual threshold interval.",
+      "labels": [
+        "science-and-hypothesis-part-01-ch-02",
+        "science-and-hypothesis-ch-02",
+        "science-and-hypothesis-ch-02-en"
+      ]
+    },
+    "science_and_hypothesis/part_01/ch_02/notes": {
+      "id": "science_and_hypothesis/part_01/ch_02/notes",
+      "docname": "science_and_hypothesis/part_01/ch_02/notes",
+      "type": "section",
+      "title": "Chapter II: Mathematical Magnitude and Experiment — Scholarly Notes",
+      "url": "https://geometor.github.io/poincare/science_and_hypothesis/part_01/ch_02/notes.html",
+      "description": "1. Philological Collation: The Kronecker vs. Dedekind Textual Variant",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/poincare/_static/medallion.svg",
+      "image": "https://geometor.github.io/poincare/_static/figures/fig1_recurrence_continuum_cuts.svg",
+      "image_alt": "Coupure de Dedekind en racine(2)/2 séparant le continu rationnel face au seuil du continu physique de Fechner.",
+      "labels": [
+        "science-and-hypothesis-part-01-ch-02-notes",
+        "science-and-hypothesis-ch-02-notes"
+      ]
+    },
+    "science_and_hypothesis/part_01/ch_02/summary": {
+      "id": "science_and_hypothesis/part_01/ch_02/summary",
+      "docname": "science_and_hypothesis/part_01/ch_02/summary",
+      "type": "section",
+      "title": "Chapter II: Mathematical Magnitude and Experiment — Summary",
+      "url": "https://geometor.github.io/poincare/science_and_hypothesis/part_01/ch_02/summary.html",
+      "description": "3. Chapter II: From the Perceptual Continuum to Dedekind Cuts & Analysis Situs",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/poincare/_static/medallion.svg",
+      "image": "https://geometor.github.io/poincare/_static/figures/fig1_recurrence_continuum_cuts.svg",
+      "image_alt": "Coupure de Dedekind en racine(2)/2 séparant le continu rationnel face au seuil du continu physique de Fechner.",
+      "labels": [
+        "science-and-hypothesis-part-01-ch-02-summary",
+        "science-and-hypothesis-ch-02-summary"
+      ]
+    },
+    "science_and_hypothesis/part_01/index": {
+      "id": "science_and_hypothesis/part_01/index",
+      "docname": "science_and_hypothesis/part_01/index",
+      "type": "section",
+      "title": "Part I: Number and Magnitude",
+      "url": "https://geometor.github.io/poincare/science_and_hypothesis/part_01/",
+      "description": "Complete mathematical induction, reasoning by recurrence, Dedekind cuts vs. Fechner’s perceptual continuum, and the topological origins of Analysis Situs.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/poincare/_static/medallion.svg",
+      "image": "https://geometor.github.io/poincare/_static/figures/fig1_recurrence_continuum_cuts.svg",
+      "image_alt": "Coupure de Dedekind en racine(2)/2 séparant le continu rationnel face au seuil du continu physique de Fechner.",
+      "labels": [
+        "science-and-hypothesis-part-01"
+      ]
+    },
+    "science_and_hypothesis/part_02/ch_03/fr": {
+      "id": "science_and_hypothesis/part_02/ch_03/fr",
+      "docname": "science_and_hypothesis/part_02/ch_03/fr",
+      "type": "section",
+      "title": "Chapitre III : Les géométries non euclidiennes",
+      "url": "https://geometor.github.io/poincare/science_and_hypothesis/part_02/ch_03/fr.html",
+      "description": "Chapitre III : Les géométries non euclidiennes ([p. 49–57])",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/poincare/_static/medallion.svg",
+      "image": "https://geometor.github.io/poincare/_static/figures/fig3_lobachevsky_parallels.svg",
+      "image_alt": "Parallèles limites et ultraparallèles de Lobatchefsky passant par P relativement à la droite L_hyp.",
+      "labels": [
+        "science-and-hypothesis-part-02-ch-03-fr",
+        "science-and-hypothesis-ch-03-fr",
+        "science-and-hypothesis-unit-2-fr"
+      ]
+    },
+    "science_and_hypothesis/part_02/ch_03/index": {
+      "id": "science_and_hypothesis/part_02/ch_03/index",
+      "docname": "science_and_hypothesis/part_02/ch_03/index",
+      "type": "section",
+      "title": "Chapter III: Non-Euclidean Geometries",
+      "url": "https://geometor.github.io/poincare/science_and_hypothesis/part_02/ch_03/",
+      "description": "Chapter III: Non-Euclidean Geometries ([p. 35–41])",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/poincare/_static/medallion.svg",
+      "image": "https://geometor.github.io/poincare/_static/figures/fig3_lobachevsky_parallels.svg",
+      "image_alt": "Lobachevsky limiting horoparallels and ultraparallels through P relative to base geodesic L_hyp.",
+      "labels": [
+        "science-and-hypothesis-part-02-ch-03",
+        "science-and-hypothesis-ch-03",
+        "science-and-hypothesis-ch-03-en",
+        "science-and-hypothesis-unit-2-en"
+      ]
+    },
+    "science_and_hypothesis/part_02/ch_03/notes": {
+      "id": "science_and_hypothesis/part_02/ch_03/notes",
+      "docname": "science_and_hypothesis/part_02/ch_03/notes",
+      "type": "section",
+      "title": "Chapter III: Non-Euclidean Geometries — Scholarly Notes",
+      "url": "https://geometor.github.io/poincare/science_and_hypothesis/part_02/ch_03/notes.html",
+      "description": "1. Circle Inversion & Orthogonal Circles (geometor/casey & geometor/lemoine)",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/poincare/_static/medallion.svg",
+      "image": "https://geometor.github.io/poincare/_static/figures/fig3_lobachevsky_parallels.svg",
+      "image_alt": "Parallèles limites et ultraparallèles de Lobatchefsky passant par P relativement à la droite L_hyp.",
+      "labels": [
+        "science-and-hypothesis-part-02-ch-03-notes",
+        "science-and-hypothesis-ch-03-notes",
+        "science-and-hypothesis-unit-2-notes"
+      ]
+    },
+    "science_and_hypothesis/part_02/ch_03/summary": {
+      "id": "science_and_hypothesis/part_02/ch_03/summary",
+      "docname": "science_and_hypothesis/part_02/ch_03/summary",
+      "type": "section",
+      "title": "Chapter III: Non-Euclidean Geometries — Summary",
+      "url": "https://geometor.github.io/poincare/science_and_hypothesis/part_02/ch_03/summary.html",
+      "description": "1. The Collapse of the Parallel Postulate Chimera",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/poincare/_static/medallion.svg",
+      "image": "https://geometor.github.io/poincare/_static/figures/fig3_lobachevsky_parallels.svg",
+      "image_alt": "Parallèles limites et ultraparallèles de Lobatchefsky passant par P relativement à la droite L_hyp.",
+      "labels": [
+        "science-and-hypothesis-part-02-ch-03-summary",
+        "science-and-hypothesis-ch-03-summary",
+        "science-and-hypothesis-unit-2-summary"
+      ]
+    },
+    "science_and_hypothesis/part_02/ch_04/fr": {
+      "id": "science_and_hypothesis/part_02/ch_04/fr",
+      "docname": "science_and_hypothesis/part_02/ch_04/fr",
+      "type": "section",
+      "title": "Chapitre IV : L’espace et la géométrie",
+      "url": "https://geometor.github.io/poincare/science_and_hypothesis/part_02/ch_04/fr.html",
+      "description": "Chapitre IV : L’Espace de la Géométrie — Espaces visuel, tactile et moteur ([p. 68–83])",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/poincare/_static/medallion.svg",
+      "image": "https://geometor.github.io/poincare/_static/figures/fig6_heated_disk_refraction.svg",
+      "image_alt": "Le disque chauffé de Poincaré avec courbes isothermes concentriques et rayons lumineux circulaires orthogonaux à l'horizon.",
+      "labels": [
+        "science-and-hypothesis-part-02-ch-04-fr",
+        "science-and-hypothesis-ch-04-fr",
+        "science-and-hypothesis-unit-3-fr"
+      ]
+    },
+    "science_and_hypothesis/part_02/ch_04/index": {
+      "id": "science_and_hypothesis/part_02/ch_04/index",
+      "docname": "science_and_hypothesis/part_02/ch_04/index",
+      "type": "section",
+      "title": "Chapter IV: Space and Geometry",
+      "url": "https://geometor.github.io/poincare/science_and_hypothesis/part_02/ch_04/",
+      "description": "Chapter IV: Space and Geometry — Perceptual Space & Displacements ([p. 51–64])",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/poincare/_static/medallion.svg",
+      "image": "https://geometor.github.io/poincare/_static/figures/fig6_heated_disk_refraction.svg",
+      "image_alt": "Poincaré's Heated-Disk thought experiment with concentric isothermals and circular refracted light rays orthogonal to the boundary.",
+      "labels": [
+        "science-and-hypothesis-part-02-ch-04",
+        "science-and-hypothesis-ch-04",
+        "science-and-hypothesis-ch-04-en",
+        "science-and-hypothesis-unit-3-en"
+      ]
+    },
+    "science_and_hypothesis/part_02/ch_04/notes": {
+      "id": "science_and_hypothesis/part_02/ch_04/notes",
+      "docname": "science_and_hypothesis/part_02/ch_04/notes",
+      "type": "section",
+      "title": "Chapter IV: Space and Geometry — Scholarly Notes",
+      "url": "https://geometor.github.io/poincare/science_and_hypothesis/part_02/ch_04/notes.html",
+      "description": "1. Fermat’s Principle in the Heated Disk (n \\propto (R^2 - r^2)^{-1})",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/poincare/_static/medallion.svg",
+      "image": "https://geometor.github.io/poincare/_static/figures/fig6_heated_disk_refraction.svg",
+      "image_alt": "Le disque chauffé de Poincaré avec courbes isothermes concentriques et rayons lumineux circulaires orthogonaux à l'horizon.",
+      "labels": [
+        "science-and-hypothesis-part-02-ch-04-notes",
+        "science-and-hypothesis-ch-04-notes",
+        "science-and-hypothesis-unit-3-notes"
+      ]
+    },
+    "science_and_hypothesis/part_02/ch_04/summary": {
+      "id": "science_and_hypothesis/part_02/ch_04/summary",
+      "docname": "science_and_hypothesis/part_02/ch_04/summary",
+      "type": "section",
+      "title": "Chapter IV: Space and Geometry — Summary",
+      "url": "https://geometor.github.io/poincare/science_and_hypothesis/part_02/ch_04/summary.html",
+      "description": "1. Geometrical Space vs. Representative Space",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/poincare/_static/medallion.svg",
+      "image": "https://geometor.github.io/poincare/_static/figures/fig6_heated_disk_refraction.svg",
+      "image_alt": "Le disque chauffé de Poincaré avec courbes isothermes concentriques et rayons lumineux circulaires orthogonaux à l'horizon.",
+      "labels": [
+        "science-and-hypothesis-part-02-ch-04-summary",
+        "science-and-hypothesis-ch-04-summary",
+        "science-and-hypothesis-unit-3-summary"
+      ]
+    },
+    "science_and_hypothesis/part_02/ch_05/fr": {
+      "id": "science_and_hypothesis/part_02/ch_05/fr",
+      "docname": "science_and_hypothesis/part_02/ch_05/fr",
+      "type": "section",
+      "title": "Chapitre V : L’expérience et la géométrie",
+      "url": "https://geometor.github.io/poincare/science_and_hypothesis/part_02/ch_05/fr.html",
+      "description": "Deuxième Partie, Chapitre V : L’Expérience et la Géométrie ([p. 92–105])",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/poincare/_static/medallion.svg",
+      "image": "https://geometor.github.io/poincare/_static/figures/fig8_stellar_parallax_conventionalism.svg",
+      "image_alt": "Triangle de parallaxe stellaire S1 S2 S3 comparant géodésiques lobatchefskiennes et rayons courbes dans l'espace euclidien.",
+      "labels": [
+        "science-and-hypothesis-part-02-ch-05-fr",
+        "science-and-hypothesis-ch-05-fr",
+        "science-and-hypothesis-unit-4-fr"
+      ]
+    },
+    "science_and_hypothesis/part_02/ch_05/index": {
+      "id": "science_and_hypothesis/part_02/ch_05/index",
+      "docname": "science_and_hypothesis/part_02/ch_05/index",
+      "type": "section",
+      "title": "Chapter V: Experience and Geometry",
+      "url": "https://geometor.github.io/poincare/science_and_hypothesis/part_02/ch_05/",
+      "description": "Part II, Chapter V: Experiment and Geometry ([p. 72–84])",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/poincare/_static/medallion.svg",
+      "image": "https://geometor.github.io/poincare/_static/figures/fig8_stellar_parallax_conventionalism.svg",
+      "image_alt": "Stellar parallax triangle S1 S2 S3 comparing Lobachevskian geodesics against Euclidean chords with refracted light rays.",
+      "labels": [
+        "science-and-hypothesis-part-02-ch-05",
+        "science-and-hypothesis-ch-05",
+        "science-and-hypothesis-ch-05-en",
+        "science-and-hypothesis-unit-4-en"
+      ]
+    },
+    "science_and_hypothesis/part_02/ch_05/notes": {
+      "id": "science_and_hypothesis/part_02/ch_05/notes",
+      "docname": "science_and_hypothesis/part_02/ch_05/notes",
+      "type": "section",
+      "title": "Chapter V: Experience and Geometry — Scholarly Notes",
+      "url": "https://geometor.github.io/poincare/science_and_hypothesis/part_02/ch_05/notes.html",
+      "description": "1. Exact Algebraic Model of Stellar Parallax Conventionalism (Fig. 8)",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/poincare/_static/medallion.svg",
+      "image": "https://geometor.github.io/poincare/_static/figures/fig8_stellar_parallax_conventionalism.svg",
+      "image_alt": "Triangle de parallaxe stellaire S1 S2 S3 comparant géodésiques lobatchefskiennes et rayons courbes dans l'espace euclidien.",
+      "labels": [
+        "science-and-hypothesis-part-02-ch-05-notes",
+        "science-and-hypothesis-ch-05-notes",
+        "science-and-hypothesis-unit-4-notes"
+      ]
+    },
+    "science_and_hypothesis/part_02/ch_05/summary": {
+      "id": "science_and_hypothesis/part_02/ch_05/summary",
+      "docname": "science_and_hypothesis/part_02/ch_05/summary",
+      "type": "section",
+      "title": "Chapter V: Experience and Geometry — Summary",
+      "url": "https://geometor.github.io/poincare/science_and_hypothesis/part_02/ch_05/summary.html",
+      "description": "1. Why No Crucial Experiment Can Decide Between Euclid and Lobachevsky (Ch. V §§ 1–6)",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/poincare/_static/medallion.svg",
+      "image": "https://geometor.github.io/poincare/_static/figures/fig8_stellar_parallax_conventionalism.svg",
+      "image_alt": "Triangle de parallaxe stellaire S1 S2 S3 comparant géodésiques lobatchefskiennes et rayons courbes dans l'espace euclidien.",
+      "labels": [
+        "science-and-hypothesis-part-02-ch-05-summary",
+        "science-and-hypothesis-ch-05-summary",
+        "science-and-hypothesis-unit-4-summary"
+      ]
+    },
+    "science_and_hypothesis/part_02/index": {
+      "id": "science_and_hypothesis/part_02/index",
+      "docname": "science_and_hypothesis/part_02/index",
+      "type": "section",
+      "title": "Part II: Space",
+      "url": "https://geometor.github.io/poincare/science_and_hypothesis/part_02/",
+      "description": "Non-Euclidean geometries, Euclidean circle inversion, the translation dictionary, the heated-disk world, Lie transformation groups, stellar parallax, and geometric conventionalism.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/poincare/_static/medallion.svg",
+      "image": "https://geometor.github.io/poincare/_static/figures/fig3_lobachevsky_parallels.svg",
+      "image_alt": "Parallèles limites et ultraparallèles de Lobatchefsky passant par P relativement à la droite L_hyp.",
+      "labels": [
+        "science-and-hypothesis-part-02"
+      ]
+    },
+    "science_and_hypothesis/people/beltrami": {
+      "id": "science_and_hypothesis/people/beltrami",
+      "docname": "science_and_hypothesis/people/beltrami",
+      "type": "person",
+      "title": "Eugenio Beltrami",
+      "url": "https://geometor.github.io/poincare/science_and_hypothesis/people/beltrami.html",
+      "description": "Role: Italian mathematician; pioneer of Euclidean models and relative-consistency proofs for non-Euclidean geometry",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/poincare/_static/medallion.svg",
+      "image_alt": "Eugenio Beltrami",
+      "facets": {
+        "death_year": "1900",
+        "death_year_sort": 1900,
+        "death_label": "1900",
+        "lifespan": "1835–1900"
+      },
+      "labels": [
+        "person-beltrami"
+      ]
+    },
+    "science_and_hypothesis/people/bolyai": {
+      "id": "science_and_hypothesis/people/bolyai",
+      "docname": "science_and_hypothesis/people/bolyai",
+      "type": "person",
+      "title": "János Bolyai",
+      "url": "https://geometor.github.io/poincare/science_and_hypothesis/people/bolyai.html",
+      "description": "Role: Hungarian mathematician and military engineer; independent co-discoverer of absolute and hyperbolic geometry",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/poincare/_static/medallion.svg",
+      "image_alt": "János Bolyai",
+      "facets": {
+        "death_year": "1860",
+        "death_year_sort": 1860,
+        "death_label": "1860",
+        "lifespan": "1802–1860"
+      },
+      "labels": [
+        "person-bolyai"
+      ]
+    },
+    "science_and_hypothesis/people/casey": {
+      "id": "science_and_hypothesis/people/casey",
+      "docname": "science_and_hypothesis/people/casey",
+      "type": "person",
+      "title": "John Casey",
+      "url": "https://geometor.github.io/poincare/science_and_hypothesis/people/casey.html",
+      "description": "Role: Irish geometer; author of A Sequel to the First Six Books of the Elements of Euclid (1881–1892)",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/poincare/_static/medallion.svg",
+      "image_alt": "John Casey",
+      "facets": {
+        "death_year": "1891",
+        "death_year_sort": 1891,
+        "death_label": "1891",
+        "lifespan": "1820–1891",
+        "site_url": "https://geometor.github.io/casey/",
+        "github_url": "https://github.com/geometor/casey"
+      },
+      "labels": [
+        "person-casey"
+      ]
+    },
+    "science_and_hypothesis/people/dedekind": {
+      "id": "science_and_hypothesis/people/dedekind",
+      "docname": "science_and_hypothesis/people/dedekind",
+      "type": "person",
+      "title": "Julius Wilhelm Richard Dedekind",
+      "url": "https://geometor.github.io/poincare/science_and_hypothesis/people/dedekind.html",
+      "description": "Role: German mathematician; creator of Dedekind cuts for the real continuum",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/poincare/_static/medallion.svg",
+      "image_alt": "Julius Wilhelm Richard Dedekind",
+      "facets": {
+        "death_year": "1916",
+        "death_year_sort": 1916,
+        "death_label": "1916",
+        "lifespan": "1831–1916"
+      },
+      "labels": [
+        "person-dedekind"
+      ]
+    },
+    "science_and_hypothesis/people/euclid": {
+      "id": "science_and_hypothesis/people/euclid",
+      "docname": "science_and_hypothesis/people/euclid",
+      "type": "person",
+      "title": "Euclid of Alexandria",
+      "url": "https://geometor.github.io/poincare/science_and_hypothesis/people/euclid.html",
+      "description": "Role: Alexandrian mathematician; author of the Elements",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/poincare/_static/medallion.svg",
+      "image_alt": "Euclid of Alexandria",
+      "facets": {
+        "death_year": "-300",
+        "death_year_sort": -300,
+        "death_label": "300 BC",
+        "lifespan": "fl. c. 300 BCE",
+        "site_url": "https://geometor.github.io/euclid/",
+        "github_url": "https://github.com/geometor/euclid"
+      },
+      "labels": [
+        "person-euclid"
+      ]
+    },
+    "science_and_hypothesis/people/fechner": {
+      "id": "science_and_hypothesis/people/fechner",
+      "docname": "science_and_hypothesis/people/fechner",
+      "type": "person",
+      "title": "Gustav Theodor Fechner",
+      "url": "https://geometor.github.io/poincare/science_and_hypothesis/people/fechner.html",
+      "description": "Role: German experimental physicist and founder of psychophysics",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/poincare/_static/medallion.svg",
+      "image_alt": "Gustav Theodor Fechner",
+      "facets": {
+        "death_year": "1887",
+        "death_year_sort": 1887,
+        "death_label": "1887",
+        "lifespan": "1801–1887"
+      },
+      "labels": [
+        "person-fechner"
+      ]
+    },
+    "science_and_hypothesis/people/greenstreet": {
+      "id": "science_and_hypothesis/people/greenstreet",
+      "docname": "science_and_hypothesis/people/greenstreet",
+      "type": "person",
+      "title": "William John Greenstreet",
+      "url": "https://geometor.github.io/poincare/science_and_hypothesis/people/greenstreet.html",
+      "description": "Role: British mathematician, editor of The Mathematical Gazette, and translator of Science and Hypothesis (1905)",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/poincare/_static/medallion.svg",
+      "image_alt": "William John Greenstreet",
+      "facets": {
+        "death_year": "1930",
+        "death_year_sort": 1930,
+        "death_label": "1930",
+        "lifespan": "1861–1930"
+      },
+      "labels": [
+        "person-greenstreet"
+      ]
+    },
+    "science_and_hypothesis/people/halsted": {
+      "id": "science_and_hypothesis/people/halsted",
+      "docname": "science_and_hypothesis/people/halsted",
+      "type": "person",
+      "title": "George Bruce Halsted",
+      "url": "https://geometor.github.io/poincare/science_and_hypothesis/people/halsted.html",
+      "description": "Role: American mathematician and historian of non-Euclidean geometry; translator of Bolyai, Lobachevsky, Saccheri, and Poincaré",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/poincare/_static/medallion.svg",
+      "image_alt": "George Bruce Halsted",
+      "facets": {
+        "death_year": "1922",
+        "death_year_sort": 1922,
+        "death_label": "1922",
+        "lifespan": "1853–1922"
+      },
+      "labels": [
+        "person-halsted"
+      ]
+    },
+    "science_and_hypothesis/people/helmholtz": {
+      "id": "science_and_hypothesis/people/helmholtz",
+      "docname": "science_and_hypothesis/people/helmholtz",
+      "type": "person",
+      "title": "Hermann von Helmholtz",
+      "url": "https://geometor.github.io/poincare/science_and_hypothesis/people/helmholtz.html",
+      "description": "Role: German physicist, physiologist, and philosopher of geometry and perception",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/poincare/_static/medallion.svg",
+      "image_alt": "Hermann von Helmholtz",
+      "facets": {
+        "death_year": "1894",
+        "death_year_sort": 1894,
+        "death_label": "1894",
+        "lifespan": "1821–1894"
+      },
+      "labels": [
+        "person-helmholtz"
+      ]
+    },
+    "science_and_hypothesis/people/hilbert": {
+      "id": "science_and_hypothesis/people/hilbert",
+      "docname": "science_and_hypothesis/people/hilbert",
+      "type": "person",
+      "title": "David Hilbert",
+      "url": "https://geometor.github.io/poincare/science_and_hypothesis/people/hilbert.html",
+      "description": "Role: German mathematician; author of Grundlagen der Geometrie (1899)",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/poincare/_static/medallion.svg",
+      "image_alt": "David Hilbert",
+      "facets": {
+        "death_year": "1943",
+        "death_year_sort": 1943,
+        "death_label": "1943",
+        "lifespan": "1862–1943",
+        "site_url": "https://geometor.github.io/hilbert/",
+        "github_url": "https://github.com/geometor/hilbert"
+      },
+      "labels": [
+        "person-hilbert"
+      ]
+    },
+    "science_and_hypothesis/people/hoenen": {
+      "id": "science_and_hypothesis/people/hoenen",
+      "docname": "science_and_hypothesis/people/hoenen",
+      "type": "person",
+      "title": "Petrus Hubertus Jacobus Hoenen, S.J.",
+      "url": "https://geometor.github.io/poincare/science_and_hypothesis/people/hoenen.html",
+      "description": "Role: Dutch Jesuit mathematical physicist and philosopher at the Pontifical Gregorian University; author of De Noetica Geometriae (1954)",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/poincare/_static/medallion.svg",
+      "image_alt": "Petrus Hubertus Jacobus Hoenen, S.J.",
+      "facets": {
+        "death_year": "1961",
+        "death_year_sort": 1961,
+        "death_label": "1961",
+        "lifespan": "1880–1961",
+        "site_url": "https://geometor.github.io/hoenen/",
+        "github_url": "https://github.com/geometor/hoenen"
+      },
+      "labels": [
+        "person-hoenen"
+      ]
+    },
+    "science_and_hypothesis/people/index": {
+      "id": "science_and_hypothesis/people/index",
+      "docname": "science_and_hypothesis/people/index",
+      "type": "section",
+      "title": "People",
+      "url": "https://geometor.github.io/poincare/science_and_hypothesis/people/",
+      "description_source": "empty",
+      "emblem": "https://geometor.github.io/poincare/_static/medallion.svg",
+      "image_alt": "People",
+      "labels": [
+        "persons"
+      ]
+    },
+    "science_and_hypothesis/people/kant": {
+      "id": "science_and_hypothesis/people/kant",
+      "docname": "science_and_hypothesis/people/kant",
+      "type": "person",
+      "title": "Immanuel Kant",
+      "url": "https://geometor.github.io/poincare/science_and_hypothesis/people/kant.html",
+      "description": "Role: German philosopher; author of Kritik der reinen Vernunft (1781 / 1787)",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/poincare/_static/medallion.svg",
+      "image_alt": "Immanuel Kant",
+      "facets": {
+        "death_year": "1804",
+        "death_year_sort": 1804,
+        "death_label": "1804",
+        "lifespan": "1724–1804"
+      },
+      "labels": [
+        "person-kant"
+      ]
+    },
+    "science_and_hypothesis/people/klein": {
+      "id": "science_and_hypothesis/people/klein",
+      "docname": "science_and_hypothesis/people/klein",
+      "type": "person",
+      "title": "Felix Christian Klein",
+      "url": "https://geometor.github.io/poincare/science_and_hypothesis/people/klein.html",
+      "description": "Role: German mathematician; author of the Erlanger Programm (1872) and architect of Cayley–Klein projective metrics",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/poincare/_static/medallion.svg",
+      "image_alt": "Felix Christian Klein",
+      "facets": {
+        "death_year": "1925",
+        "death_year_sort": 1925,
+        "death_label": "1925",
+        "lifespan": "1849–1925",
+        "site_url": "https://geometor.github.io/klein/",
+        "github_url": "https://github.com/geometor/klein"
+      },
+      "labels": [
+        "person-klein"
+      ]
+    },
+    "science_and_hypothesis/people/kronecker": {
+      "id": "science_and_hypothesis/people/kronecker",
+      "docname": "science_and_hypothesis/people/kronecker",
+      "type": "person",
+      "title": "Leopold Kronecker",
+      "url": "https://geometor.github.io/poincare/science_and_hypothesis/people/kronecker.html",
+      "description": "Role: German algebraist and number theorist; proponent of arithmetization",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/poincare/_static/medallion.svg",
+      "image_alt": "Leopold Kronecker",
+      "facets": {
+        "death_year": "1891",
+        "death_year_sort": 1891,
+        "death_label": "1891",
+        "lifespan": "1823–1891"
+      },
+      "labels": [
+        "person-kronecker"
+      ]
+    },
+    "science_and_hypothesis/people/larmor": {
+      "id": "science_and_hypothesis/people/larmor",
+      "docname": "science_and_hypothesis/people/larmor",
+      "type": "person",
+      "title": "Sir Joseph Larmor",
+      "url": "https://geometor.github.io/poincare/science_and_hypothesis/people/larmor.html",
+      "description": "Role: Irish physicist and Lucasian Professor of Mathematics at Cambridge",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/poincare/_static/medallion.svg",
+      "image_alt": "Sir Joseph Larmor",
+      "facets": {
+        "death_year": "1942",
+        "death_year_sort": 1942,
+        "death_label": "1942",
+        "lifespan": "1857–1942"
+      },
+      "labels": [
+        "person-larmor"
+      ]
+    },
+    "science_and_hypothesis/people/legendre": {
+      "id": "science_and_hypothesis/people/legendre",
+      "docname": "science_and_hypothesis/people/legendre",
+      "type": "person",
+      "title": "Adrien-Marie Legendre",
+      "url": "https://geometor.github.io/poincare/science_and_hypothesis/people/legendre.html",
+      "description": "Role: French mathematician; author of Éléments de géométrie (1794)",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/poincare/_static/medallion.svg",
+      "image_alt": "Adrien-Marie Legendre",
+      "facets": {
+        "death_year": "1833",
+        "death_year_sort": 1833,
+        "death_label": "1833",
+        "lifespan": "1752–1833"
+      },
+      "labels": [
+        "person-legendre"
+      ]
+    },
+    "science_and_hypothesis/people/leibniz": {
+      "id": "science_and_hypothesis/people/leibniz",
+      "docname": "science_and_hypothesis/people/leibniz",
+      "type": "person",
+      "title": "Gottfried Wilhelm Leibniz",
+      "url": "https://geometor.github.io/poincare/science_and_hypothesis/people/leibniz.html",
+      "description": "Role: German polymath, logician, and co-creator of the calculus",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/poincare/_static/medallion.svg",
+      "image_alt": "Gottfried Wilhelm Leibniz",
+      "facets": {
+        "death_year": "1716",
+        "death_year_sort": 1716,
+        "death_label": "1716",
+        "lifespan": "1646–1716"
+      },
+      "labels": [
+        "person-leibniz"
+      ]
+    },
+    "science_and_hypothesis/people/lemoine": {
+      "id": "science_and_hypothesis/people/lemoine",
+      "docname": "science_and_hypothesis/people/lemoine",
+      "type": "person",
+      "title": "Émile Michel Hyacinthe Lemoine",
+      "url": "https://geometor.github.io/poincare/science_and_hypothesis/people/lemoine.html",
+      "description": "Role: French geometer; creator of Géométrographie (1902)",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/poincare/_static/medallion.svg",
+      "image_alt": "Émile Michel Hyacinthe Lemoine",
+      "facets": {
+        "death_year": "1912",
+        "death_year_sort": 1912,
+        "death_label": "1912",
+        "lifespan": "1840–1912",
+        "site_url": "https://geometor.github.io/lemoine/",
+        "github_url": "https://github.com/geometor/lemoine"
+      },
+      "labels": [
+        "person-lemoine"
+      ]
+    },
+    "science_and_hypothesis/people/lie": {
+      "id": "science_and_hypothesis/people/lie",
+      "docname": "science_and_hypothesis/people/lie",
+      "type": "person",
+      "title": "Marius Sophus Lie",
+      "url": "https://geometor.github.io/poincare/science_and_hypothesis/people/lie.html",
+      "description": "Role: Norwegian mathematician; creator of the theory of continuous transformation groups (Lie groups)",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/poincare/_static/medallion.svg",
+      "image_alt": "Marius Sophus Lie",
+      "facets": {
+        "death_year": "1899",
+        "death_year_sort": 1899,
+        "death_label": "1899",
+        "lifespan": "1842–1899"
+      },
+      "labels": [
+        "person-lie"
+      ]
+    },
+    "science_and_hypothesis/people/lobachevsky": {
+      "id": "science_and_hypothesis/people/lobachevsky",
+      "docname": "science_and_hypothesis/people/lobachevsky",
+      "type": "person",
+      "title": "Nikolai Ivanovich Lobachevsky",
+      "url": "https://geometor.github.io/poincare/science_and_hypothesis/people/lobachevsky.html",
+      "description": "Role: Russian geometer and rector of Kazan University; co-discoverer of hyperbolic geometry",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/poincare/_static/medallion.svg",
+      "image_alt": "Nikolai Ivanovich Lobachevsky",
+      "facets": {
+        "death_year": "1856",
+        "death_year_sort": 1856,
+        "death_label": "1856",
+        "lifespan": "1792–1856"
+      },
+      "labels": [
+        "person-lobachevsky"
+      ]
+    },
+    "science_and_hypothesis/people/mill": {
+      "id": "science_and_hypothesis/people/mill",
+      "docname": "science_and_hypothesis/people/mill",
+      "type": "person",
+      "title": "John Stuart Mill",
+      "url": "https://geometor.github.io/poincare/science_and_hypothesis/people/mill.html",
+      "description": "Role: British empiricist philosopher; author of A System of Logic (1843)",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/poincare/_static/medallion.svg",
+      "image_alt": "John Stuart Mill",
+      "facets": {
+        "death_year": "1873",
+        "death_year_sort": 1873,
+        "death_label": "1873",
+        "lifespan": "1806–1873"
+      },
+      "labels": [
+        "person-mill"
+      ]
+    },
+    "science_and_hypothesis/people/pappus": {
+      "id": "science_and_hypothesis/people/pappus",
+      "docname": "science_and_hypothesis/people/pappus",
+      "type": "person",
+      "title": "Pappus of Alexandria",
+      "url": "https://geometor.github.io/poincare/science_and_hypothesis/people/pappus.html",
+      "description": "Role: Alexandrian geometer; author of the Synagoge (Mathematical Collection)",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/poincare/_static/medallion.svg",
+      "image_alt": "Pappus of Alexandria",
+      "facets": {
+        "death_year": "350",
+        "death_year_sort": 350,
+        "death_label": "350",
+        "lifespan": "c. 290–c. 350 CE",
+        "site_url": "https://geometor.github.io/pappus/",
+        "github_url": "https://github.com/geometor/pappus"
+      },
+      "labels": [
+        "person-pappus"
+      ]
+    },
+    "science_and_hypothesis/people/poincare": {
+      "id": "science_and_hypothesis/people/poincare",
+      "docname": "science_and_hypothesis/people/poincare",
+      "type": "person",
+      "title": "Jules Henri Poincaré",
+      "url": "https://geometor.github.io/poincare/science_and_hypothesis/people/poincare.html",
+      "description": "Role: French mathematician, theoretical physicist, celestial mechanician, and philosopher of science; creator of the conformal hyperbolic disk/half-plane models and geometric conventionalism",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/poincare/_static/medallion.svg",
+      "image_alt": "Jules Henri Poincaré",
+      "facets": {
+        "death_year": "1912",
+        "death_year_sort": 1912,
+        "death_label": "1912",
+        "lifespan": "1854–1912",
+        "site_url": "https://geometor.github.io/poincare/",
+        "github_url": "https://github.com/geometor/poincare"
+      },
+      "labels": [
+        "person-poincare"
+      ]
+    },
+    "science_and_hypothesis/people/riemann": {
+      "id": "science_and_hypothesis/people/riemann",
+      "docname": "science_and_hypothesis/people/riemann",
+      "type": "person",
+      "title": "Georg Friedrich Bernhard Riemann",
+      "url": "https://geometor.github.io/poincare/science_and_hypothesis/people/riemann.html",
+      "description": "Role: German mathematician; founder of Riemannian differential geometry and spherical/elliptic non-Euclidean geometry",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/poincare/_static/medallion.svg",
+      "image_alt": "Georg Friedrich Bernhard Riemann",
+      "facets": {
+        "death_year": "1866",
+        "death_year_sort": 1866,
+        "death_label": "1866",
+        "lifespan": "1826–1866"
+      },
+      "labels": [
+        "person-riemann"
+      ]
+    },
+    "science_and_hypothesis/people/russell": {
+      "id": "science_and_hypothesis/people/russell",
+      "docname": "science_and_hypothesis/people/russell",
+      "type": "person",
+      "title": "Bertrand Arthur William Russell",
+      "url": "https://geometor.github.io/poincare/science_and_hypothesis/people/russell.html",
+      "description": "Role: British philosopher, logician, and mathematician; author of An Essay on the Foundations of Geometry (1897) and Principles of Mathematics (1903)",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/poincare/_static/medallion.svg",
+      "image_alt": "Bertrand Arthur William Russell",
+      "facets": {
+        "death_year": "1970",
+        "death_year_sort": 1970,
+        "death_label": "1970",
+        "lifespan": "1872–1970",
+        "site_url": "https://geometor.github.io/bertrand-russell/",
+        "github_url": "https://github.com/geometor/bertrand-russell"
+      },
+      "labels": [
+        "person-russell"
+      ]
+    },
+    "science_and_hypothesis/people/saccheri": {
+      "id": "science_and_hypothesis/people/saccheri",
+      "docname": "science_and_hypothesis/people/saccheri",
+      "type": "person",
+      "title": "Giovanni Girolamo Saccheri, S.J.",
+      "url": "https://geometor.github.io/poincare/science_and_hypothesis/people/saccheri.html",
+      "description": "Role: Italian Jesuit logician and geometer; author of Euclides ab omni naevo vindicatus (1733)",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/poincare/_static/medallion.svg",
+      "image_alt": "Giovanni Girolamo Saccheri, S.J.",
+      "facets": {
+        "death_year": "1733",
+        "death_year_sort": 1733,
+        "death_label": "1733",
+        "lifespan": "1667–1733"
+      },
+      "labels": [
+        "person-saccheri"
+      ]
+    },
+    "science_and_hypothesis/people/veronese": {
+      "id": "science_and_hypothesis/people/veronese",
+      "docname": "science_and_hypothesis/people/veronese",
+      "type": "person",
+      "title": "Giuseppe Veronese",
+      "url": "https://geometor.github.io/poincare/science_and_hypothesis/people/veronese.html",
+      "description": "Role: Italian projective geometer; pioneer of synthetic non-Archimedean geometry",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/poincare/_static/medallion.svg",
+      "image_alt": "Giuseppe Veronese",
+      "facets": {
+        "death_year": "1917",
+        "death_year_sort": 1917,
+        "death_label": "1917",
+        "lifespan": "1854–1917"
+      },
+      "labels": [
+        "person-veronese"
+      ]
+    },
+    "science_and_hypothesis/people/wildberger": {
+      "id": "science_and_hypothesis/people/wildberger",
+      "docname": "science_and_hypothesis/people/wildberger",
+      "type": "person",
+      "title": "Norman John Wildberger",
+      "url": "https://geometor.github.io/poincare/science_and_hypothesis/people/wildberger.html",
+      "description": "Role: Canadian-Australian mathematician; creator of Rational Trigonometry, Chromogeometry, and Universal Hyperbolic Geometry",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/poincare/_static/medallion.svg",
+      "image_alt": "Norman John Wildberger",
+      "facets": {
+        "death_year": "1956",
+        "death_year_sort": 1956,
+        "death_label": "1956",
+        "lifespan": "b. 1956",
+        "site_url": "https://geometor.github.io/wildberger/",
+        "github_url": "https://github.com/geometor/wildberger"
+      },
+      "labels": [
+        "person-wildberger"
+      ]
+    },
+    "science_and_hypothesis/title-fr": {
+      "id": "science_and_hypothesis/title-fr",
+      "docname": "science_and_hypothesis/title-fr",
+      "type": "book_title",
+      "title": "La Science et l’Hypothèse",
+      "url": "https://geometor.github.io/poincare/science_and_hypothesis/title-fr.html",
+      "subtitle": "Bibliothèque de Philosophie scientifique — Henri Poincaré (Paris, 1902)",
+      "description": "« Les axiomes géométriques ne sont donc ni des jugements synthétiques a priori ni des faits expérimentaux. Ce sont des conventions ; notre choix, parmi toutes les conventions possibles, est guidé par des faits expérimentaux ; mais il…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/poincare/_static/medallion.svg",
+      "image_alt": "La Science et l’Hypothèse",
+      "facets": {
+        "author": "Henri Poincaré"
+      },
+      "labels": [
+        "science-and-hypothesis-title-fr"
+      ]
+    },
+    "sources/index": {
+      "id": "sources/index",
+      "docname": "sources/index",
+      "type": "article",
+      "title": "Sources",
+      "url": "https://geometor.github.io/poincare/sources/",
+      "description_source": "empty",
+      "emblem": "https://geometor.github.io/poincare/_static/medallion.svg",
+      "image_alt": "Sources",
+      "labels": [
+        "sources"
+      ]
+    },
+    "sources/poincare-1902-flammarion": {
+      "id": "sources/poincare-1902-flammarion",
+      "docname": "sources/poincare-1902-flammarion",
+      "type": "source_record",
+      "title": "La Science et l’Hypothèse (1902) & 1905 English Translations",
+      "url": "https://geometor.github.io/poincare/sources/poincare-1902-flammarion.html",
+      "description": "French 1902 text paired with 1905 Greenstreet & Halsted English translations.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/poincare/_static/medallion.svg",
+      "image_alt": "La Science et l’Hypothèse (1902) & 1905 English Translations",
+      "facets": {
+        "author": "Henri Poincaré (trans. Greenstreet & Halsted)",
+        "year": "1902",
+        "year_sort": 1902,
+        "year_display": "1902",
+        "era": "Project Gutenberg / Wikisource",
+        "site_url": "https://geometor.github.io/poincare/",
+        "languages": [
+          "French",
+          "English"
+        ]
+      },
+      "labels": [
+        "source-poincare-1902-flammarion"
+      ]
+    },
+    "usage/index": {
+      "id": "usage/index",
+      "docname": "usage/index",
+      "type": "section",
+      "title": "Usage",
+      "url": "https://geometor.github.io/poincare/usage/",
+      "description": "This archive is built with PHOTON Publish as an interconnected semantic book codex.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/poincare/_static/medallion.svg",
+      "image_alt": "Usage",
+      "labels": [
+        "usage"
+      ]
+    }
+  },
+  "labels": {
+    "about": "about/index",
+    "about-index": "about/index",
+    "poincare-demos": "demos/index",
+    "bibliography": "science_and_hypothesis/bibliography",
+    "concordance": "science_and_hypothesis/concordance",
+    "glossary": "science_and_hypothesis/glossary",
+    "term-raisonnement-par-recurrence": "science_and_hypothesis/glossary",
+    "term-continu-physique": "science_and_hypothesis/glossary",
+    "term-coupure-de-dedekind": "science_and_hypothesis/glossary",
+    "term-continu-troisieme-ordre": "science_and_hypothesis/glossary",
+    "term-analysis-situs": "science_and_hypothesis/glossary",
+    "term-postulatum-euclide": "science_and_hypothesis/glossary",
+    "term-dictionnaire-poincare": "science_and_hypothesis/glossary",
+    "term-plan-fondamental": "science_and_hypothesis/glossary",
+    "term-inversion-orthogonale": "science_and_hypothesis/glossary",
+    "term-rapport-anharmonique": "science_and_hypothesis/glossary",
+    "term-quadrance-hyperbolique": "science_and_hypothesis/glossary",
+    "term-horoparallele": "science_and_hypothesis/glossary",
+    "term-ultraparallele": "science_and_hypothesis/glossary",
+    "term-defaut-angulaire": "science_and_hypothesis/glossary",
+    "term-quatrieme-geometrie": "science_and_hypothesis/glossary",
+    "term-conventionnalisme": "science_and_hypothesis/glossary",
+    "term-monde-chauffe": "science_and_hypothesis/glossary",
+    "term-groupe-des-deplacements": "science_and_hypothesis/glossary",
+    "science-and-hypothesis-index": "science_and_hypothesis/index",
+    "science-and-hypothesis-part-01-ch-01-fr": "science_and_hypothesis/part_01/ch_01/fr",
+    "science-and-hypothesis-ch-01-fr": "science_and_hypothesis/part_01/ch_01/fr",
+    "science-and-hypothesis-unit-1-fr": "science_and_hypothesis/part_01/ch_01/fr",
+    "science-and-hypothesis-part-01-ch-01": "science_and_hypothesis/part_01/ch_01/index",
+    "science-and-hypothesis-ch-01": "science_and_hypothesis/part_01/ch_01/index",
+    "science-and-hypothesis-ch-01-en": "science_and_hypothesis/part_01/ch_01/index",
+    "science-and-hypothesis-unit-1-en": "science_and_hypothesis/part_01/ch_01/index",
+    "science-and-hypothesis-part-01-ch-01-notes": "science_and_hypothesis/part_01/ch_01/notes",
+    "science-and-hypothesis-ch-01-notes": "science_and_hypothesis/part_01/ch_01/notes",
+    "science-and-hypothesis-unit-1-notes": "science_and_hypothesis/part_01/ch_01/notes",
+    "science-and-hypothesis-part-01-ch-01-summary": "science_and_hypothesis/part_01/ch_01/summary",
+    "science-and-hypothesis-ch-01-summary": "science_and_hypothesis/part_01/ch_01/summary",
+    "science-and-hypothesis-unit-1-summary": "science_and_hypothesis/part_01/ch_01/summary",
+    "science-and-hypothesis-part-01-ch-02-fr": "science_and_hypothesis/part_01/ch_02/fr",
+    "science-and-hypothesis-ch-02-fr": "science_and_hypothesis/part_01/ch_02/fr",
+    "science-and-hypothesis-part-01-ch-02": "science_and_hypothesis/part_01/ch_02/index",
+    "science-and-hypothesis-ch-02": "science_and_hypothesis/part_01/ch_02/index",
+    "science-and-hypothesis-ch-02-en": "science_and_hypothesis/part_01/ch_02/index",
+    "science-and-hypothesis-part-01-ch-02-notes": "science_and_hypothesis/part_01/ch_02/notes",
+    "science-and-hypothesis-ch-02-notes": "science_and_hypothesis/part_01/ch_02/notes",
+    "science-and-hypothesis-part-01-ch-02-summary": "science_and_hypothesis/part_01/ch_02/summary",
+    "science-and-hypothesis-ch-02-summary": "science_and_hypothesis/part_01/ch_02/summary",
+    "science-and-hypothesis-part-01": "science_and_hypothesis/part_01/index",
+    "science-and-hypothesis-part-02-ch-03-fr": "science_and_hypothesis/part_02/ch_03/fr",
+    "science-and-hypothesis-ch-03-fr": "science_and_hypothesis/part_02/ch_03/fr",
+    "science-and-hypothesis-unit-2-fr": "science_and_hypothesis/part_02/ch_03/fr",
+    "science-and-hypothesis-part-02-ch-03": "science_and_hypothesis/part_02/ch_03/index",
+    "science-and-hypothesis-ch-03": "science_and_hypothesis/part_02/ch_03/index",
+    "science-and-hypothesis-ch-03-en": "science_and_hypothesis/part_02/ch_03/index",
+    "science-and-hypothesis-unit-2-en": "science_and_hypothesis/part_02/ch_03/index",
+    "science-and-hypothesis-part-02-ch-03-notes": "science_and_hypothesis/part_02/ch_03/notes",
+    "science-and-hypothesis-ch-03-notes": "science_and_hypothesis/part_02/ch_03/notes",
+    "science-and-hypothesis-unit-2-notes": "science_and_hypothesis/part_02/ch_03/notes",
+    "science-and-hypothesis-part-02-ch-03-summary": "science_and_hypothesis/part_02/ch_03/summary",
+    "science-and-hypothesis-ch-03-summary": "science_and_hypothesis/part_02/ch_03/summary",
+    "science-and-hypothesis-unit-2-summary": "science_and_hypothesis/part_02/ch_03/summary",
+    "science-and-hypothesis-part-02-ch-04-fr": "science_and_hypothesis/part_02/ch_04/fr",
+    "science-and-hypothesis-ch-04-fr": "science_and_hypothesis/part_02/ch_04/fr",
+    "science-and-hypothesis-unit-3-fr": "science_and_hypothesis/part_02/ch_04/fr",
+    "science-and-hypothesis-part-02-ch-04": "science_and_hypothesis/part_02/ch_04/index",
+    "science-and-hypothesis-ch-04": "science_and_hypothesis/part_02/ch_04/index",
+    "science-and-hypothesis-ch-04-en": "science_and_hypothesis/part_02/ch_04/index",
+    "science-and-hypothesis-unit-3-en": "science_and_hypothesis/part_02/ch_04/index",
+    "science-and-hypothesis-part-02-ch-04-notes": "science_and_hypothesis/part_02/ch_04/notes",
+    "science-and-hypothesis-ch-04-notes": "science_and_hypothesis/part_02/ch_04/notes",
+    "science-and-hypothesis-unit-3-notes": "science_and_hypothesis/part_02/ch_04/notes",
+    "science-and-hypothesis-part-02-ch-04-summary": "science_and_hypothesis/part_02/ch_04/summary",
+    "science-and-hypothesis-ch-04-summary": "science_and_hypothesis/part_02/ch_04/summary",
+    "science-and-hypothesis-unit-3-summary": "science_and_hypothesis/part_02/ch_04/summary",
+    "science-and-hypothesis-part-02-ch-05-fr": "science_and_hypothesis/part_02/ch_05/fr",
+    "science-and-hypothesis-ch-05-fr": "science_and_hypothesis/part_02/ch_05/fr",
+    "science-and-hypothesis-unit-4-fr": "science_and_hypothesis/part_02/ch_05/fr",
+    "science-and-hypothesis-part-02-ch-05": "science_and_hypothesis/part_02/ch_05/index",
+    "science-and-hypothesis-ch-05": "science_and_hypothesis/part_02/ch_05/index",
+    "science-and-hypothesis-ch-05-en": "science_and_hypothesis/part_02/ch_05/index",
+    "science-and-hypothesis-unit-4-en": "science_and_hypothesis/part_02/ch_05/index",
+    "science-and-hypothesis-part-02-ch-05-notes": "science_and_hypothesis/part_02/ch_05/notes",
+    "science-and-hypothesis-ch-05-notes": "science_and_hypothesis/part_02/ch_05/notes",
+    "science-and-hypothesis-unit-4-notes": "science_and_hypothesis/part_02/ch_05/notes",
+    "science-and-hypothesis-part-02-ch-05-summary": "science_and_hypothesis/part_02/ch_05/summary",
+    "science-and-hypothesis-ch-05-summary": "science_and_hypothesis/part_02/ch_05/summary",
+    "science-and-hypothesis-unit-4-summary": "science_and_hypothesis/part_02/ch_05/summary",
+    "science-and-hypothesis-part-02": "science_and_hypothesis/part_02/index",
+    "person-beltrami": "science_and_hypothesis/people/beltrami",
+    "person-bolyai": "science_and_hypothesis/people/bolyai",
+    "person-casey": "science_and_hypothesis/people/casey",
+    "person-dedekind": "science_and_hypothesis/people/dedekind",
+    "person-euclid": "science_and_hypothesis/people/euclid",
+    "person-fechner": "science_and_hypothesis/people/fechner",
+    "person-greenstreet": "science_and_hypothesis/people/greenstreet",
+    "person-halsted": "science_and_hypothesis/people/halsted",
+    "person-helmholtz": "science_and_hypothesis/people/helmholtz",
+    "person-hilbert": "science_and_hypothesis/people/hilbert",
+    "person-hoenen": "science_and_hypothesis/people/hoenen",
+    "persons": "science_and_hypothesis/people/index",
+    "person-kant": "science_and_hypothesis/people/kant",
+    "person-klein": "science_and_hypothesis/people/klein",
+    "person-kronecker": "science_and_hypothesis/people/kronecker",
+    "person-larmor": "science_and_hypothesis/people/larmor",
+    "person-legendre": "science_and_hypothesis/people/legendre",
+    "person-leibniz": "science_and_hypothesis/people/leibniz",
+    "person-lemoine": "science_and_hypothesis/people/lemoine",
+    "person-lie": "science_and_hypothesis/people/lie",
+    "person-lobachevsky": "science_and_hypothesis/people/lobachevsky",
+    "person-mill": "science_and_hypothesis/people/mill",
+    "person-pappus": "science_and_hypothesis/people/pappus",
+    "person-poincare": "science_and_hypothesis/people/poincare",
+    "person-riemann": "science_and_hypothesis/people/riemann",
+    "person-russell": "science_and_hypothesis/people/russell",
+    "person-saccheri": "science_and_hypothesis/people/saccheri",
+    "person-veronese": "science_and_hypothesis/people/veronese",
+    "person-wildberger": "science_and_hypothesis/people/wildberger",
+    "science-and-hypothesis-title-fr": "science_and_hypothesis/title-fr",
+    "sources": "sources/index",
+    "source-poincare-1902-flammarion": "sources/poincare-1902-flammarion",
+    "usage": "usage/index"
+  }
+}
