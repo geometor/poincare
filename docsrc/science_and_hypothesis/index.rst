@@ -12,6 +12,9 @@
 :edition_year: 1905
 :tracks: English: index | French: title-fr
 :excerpt: Poincaré's foundational 1902 treatise on non-Euclidean geometry, the continuum, translation dictionaries, the heated-disk world, and geometric conventionalism.
+:kicker: Primary Edition · 1902 / 1905 · Parts I & II (Chs. I–V) · 4 Tracks
+:description: Poincaré's foundational treatise on mathematical induction (raisonnement par récurrence), the physical versus mathematical continuum, the Non-Euclidean Translation Dictionary, the heated-disk…
+:card_image: _static/figures/fig2_poincare_dictionary_inversion.svg
 
 .. _science-and-hypothesis-index:
 

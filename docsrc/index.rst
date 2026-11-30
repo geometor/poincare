@@ -17,26 +17,9 @@ Henri Poincaré
 Books in This Collection
 ------------------------
 
-.. container:: home-book-hero
-
-   .. container:: home-book-thumb
-
-      .. image:: _static/figures/fig2_poincare_dictionary_inversion.svg
-         :alt: Poincaré's Translation Dictionary and Horizon Circle Inversion
-         :target: science_and_hypothesis/index.html
-
-   .. container:: home-book-body
-
-      .. rubric:: Primary Edition · 1902 / 1905 · Parts I & II (Chs. I–V) · 4 Tracks
-
-      **Science and Hypothesis (La Science et l'Hypothèse)** — Poincaré's foundational treatise on mathematical induction (*raisonnement par récurrence*), the physical versus mathematical continuum, the Non-Euclidean Translation Dictionary, the heated-disk model, continuous transformation groups, and geometric conventionalism across **8 calibrated vector figures**.
-
-      .. container:: home-actions
-
-         * :doc:`Open Science and Hypothesis → <science_and_hypothesis/index>`
-         * :doc:`Part I: Number & Magnitude → <science_and_hypothesis/part_01/index>`
-         * :doc:`Ch. III: Non-Euclidean Geometries → <science_and_hypothesis/part_02/ch_03/index>`
-         * :doc:`Ch. IV: Space & Geometry → <science_and_hypothesis/part_02/ch_04/index>`
+.. card:: science_and_hypothesis/index
+   :layout: hero
+   :highlights: Part I: Number & Magnitude <science_and_hypothesis/part_01/index>, Ch. III: Non-Euclidean Geometries <science_and_hypothesis/part_02/ch_03/index>, Ch. IV: Space & Geometry <science_and_hypothesis/part_02/ch_04/index>
 
 Key Features
 ------------
