@@ -27,6 +27,514 @@
         "about-index"
       ]
     },
+    "bibliography/beltrami-1868": {
+      "id": "bibliography/beltrami-1868",
+      "docname": "bibliography/beltrami-1868",
+      "type": "reference",
+      "title": "Eugenio Beltrami (1868)",
+      "url": "https://geometor.github.io/poincare/bibliography/beltrami-1868.html",
+      "kicker": "GEOMETOR • poincare",
+      "description": "Saggio di interpretazione della geometria non-euclidea. Giornale di Matematiche, Vol. 6, pp. 284–312. Pellerano, Naples. First projective disk and pseudospherical models demonstrating the relative consistency of…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/poincare/_static/medallion.svg",
+      "image_alt": "Eugenio Beltrami (1868)",
+      "facets": {
+        "year": "1868",
+        "year_sort": 1868,
+        "year_display": "1868"
+      },
+      "bib": {
+        "citation_key": "beltrami_1868"
+      },
+      "labels": [
+        "cite-beltrami-1868"
+      ]
+    },
+    "bibliography/bolyai-1832": {
+      "id": "bibliography/bolyai-1832",
+      "docname": "bibliography/bolyai-1832",
+      "type": "reference",
+      "title": "János Bolyai (1832)",
+      "url": "https://geometor.github.io/poincare/bibliography/bolyai-1832.html",
+      "kicker": "GEOMETOR • poincare",
+      "description": "Appendix scientiam spatii absolute veram exhibens. Supplement to Farkas Bolyai, Tentamen juventutem studiosam in elementa matheseos purae introducendi, 26 pp.. Typis Collegii Reformatorum, Maros-Vásárhely.…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/poincare/_static/medallion.svg",
+      "image_alt": "János Bolyai (1832)",
+      "facets": {
+        "year": "1832",
+        "year_sort": 1832,
+        "year_display": "1832"
+      },
+      "bib": {
+        "citation_key": "bolyai_1832"
+      },
+      "labels": [
+        "cite-bolyai-1832"
+      ]
+    },
+    "bibliography/casey-1888": {
+      "id": "bibliography/casey-1888",
+      "docname": "bibliography/casey-1888",
+      "type": "reference",
+      "title": "John Casey (1888 / 1892)",
+      "url": "https://geometor.github.io/poincare/bibliography/casey-1888.html",
+      "kicker": "GEOMETOR • poincare",
+      "description": "A Sequel to the First Six Books of the Elements of Euclid. 5th ed., Books I–VI & Supplementary Chapter. Hodges, Figgis, & Co., Dublin / Longmans, Green, & Co., London. Synthetic theory of coaxial circles…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/poincare/_static/medallion.svg",
+      "image_alt": "John Casey (1888 / 1892)",
+      "facets": {
+        "year": "1888",
+        "year_sort": 1888,
+        "year_display": "1888",
+        "edition_year": "1892"
+      },
+      "bib": {
+        "citation_key": "casey_1888"
+      },
+      "labels": [
+        "cite-casey-1888"
+      ]
+    },
+    "bibliography/euclid-heath-1908": {
+      "id": "bibliography/euclid-heath-1908",
+      "docname": "bibliography/euclid-heath-1908",
+      "type": "reference",
+      "title": "Euclid (trans. Sir Thomas Little Heath) (1908)",
+      "url": "https://geometor.github.io/poincare/bibliography/euclid-heath-1908.html",
+      "kicker": "GEOMETOR • poincare",
+      "description": "The Thirteen Books of Euclid’s Elements. 3 vols. (esp. Vol. I, Postulate 5 & Props. I.1–I.32). Cambridge University Press, Cambridge. Definitive commentary on the parallel postulate and Book VI circle-similarity…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/poincare/_static/medallion.svg",
+      "image_alt": "Euclid (trans. Sir Thomas Little Heath) (1908)",
+      "facets": {
+        "year": "-300",
+        "year_sort": -300,
+        "year_label": "ca. 300 BCE",
+        "year_display": "ca. 300 BCE",
+        "edition_year": "1908"
+      },
+      "bib": {
+        "citation_key": "euclid_heath_1908"
+      },
+      "labels": [
+        "cite-euclid-heath-1908"
+      ]
+    },
+    "bibliography/hilbert-1899": {
+      "id": "bibliography/hilbert-1899",
+      "docname": "bibliography/hilbert-1899",
+      "type": "reference",
+      "title": "David Hilbert (1899)",
+      "url": "https://geometor.github.io/poincare/bibliography/hilbert-1899.html",
+      "kicker": "GEOMETOR • poincare",
+      "description": "Grundlagen der Geometrie (Festschrift zur Feier der Enthüllung des Gauss-Weber-Denkmals in Göttingen). Chs. I–VII, 92 pp.. B. G. Teubner, Leipzig. Formal axiomatization of Euclidean geometry and construction of…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/poincare/_static/medallion.svg",
+      "image_alt": "David Hilbert (1899)",
+      "facets": {
+        "year": "1899",
+        "year_sort": 1899,
+        "year_display": "1899"
+      },
+      "bib": {
+        "citation_key": "hilbert_1899"
+      },
+      "labels": [
+        "cite-hilbert-1899"
+      ]
+    },
+    "bibliography/index": {
+      "id": "bibliography/index",
+      "docname": "bibliography/index",
+      "type": "article",
+      "title": "Bibliography",
+      "url": "https://geometor.github.io/poincare/bibliography/",
+      "kicker": "GEOMETOR • poincare",
+      "description": "Works cited and referenced inside the original treatises (through 1912).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/poincare/_static/medallion.svg",
+      "image_alt": "Bibliography",
+      "labels": [
+        "bibliography"
+      ]
+    },
+    "bibliography/klein-1872": {
+      "id": "bibliography/klein-1872",
+      "docname": "bibliography/klein-1872",
+      "type": "reference",
+      "title": "Felix Klein (1872)",
+      "url": "https://geometor.github.io/poincare/bibliography/klein-1872.html",
+      "kicker": "GEOMETOR • poincare",
+      "description": "Vergleichende Betrachtungen über neuere geometrische Forschungen (Erlanger Programm). 48 pp.. Andreas Deichert, Erlangen. Unifies Euclidean, projective, and non-Euclidean geometries as invariant theories of…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/poincare/_static/medallion.svg",
+      "image_alt": "Felix Klein (1872)",
+      "facets": {
+        "year": "1872",
+        "year_sort": 1872,
+        "year_display": "1872"
+      },
+      "bib": {
+        "citation_key": "klein_1872"
+      },
+      "labels": [
+        "cite-klein-1872"
+      ]
+    },
+    "bibliography/lemoine-1902": {
+      "id": "bibliography/lemoine-1902",
+      "docname": "bibliography/lemoine-1902",
+      "type": "reference",
+      "title": "Émile Lemoine (1902)",
+      "url": "https://geometor.github.io/poincare/bibliography/lemoine-1902.html",
+      "kicker": "GEOMETOR • poincare",
+      "description": "Géométrographie, ou Art des constructions géométriques. Collection Scientia, Phys.-Math. n° 18, 88 pp.. C. Naud, Paris. Quantitative complexity calculus of ruler-and-compass and circle-inversion constructions…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/poincare/_static/medallion.svg",
+      "image_alt": "Émile Lemoine (1902)",
+      "facets": {
+        "year": "1902",
+        "year_sort": 1902,
+        "year_display": "1902"
+      },
+      "bib": {
+        "citation_key": "lemoine_1902"
+      },
+      "labels": [
+        "cite-lemoine-1902"
+      ]
+    },
+    "bibliography/lobachevsky-1840": {
+      "id": "bibliography/lobachevsky-1840",
+      "docname": "bibliography/lobachevsky-1840",
+      "type": "reference",
+      "title": "Nikolai Ivanovich Lobachevsky (1840)",
+      "url": "https://geometor.github.io/poincare/bibliography/lobachevsky-1840.html",
+      "kicker": "GEOMETOR • poincare",
+      "description": "Geometrische Untersuchungen zur Theorie der Parallellinien. 61 pp., 2 plates. G. Fincke, Berlin. Concise German exposition of hyperbolic geometry (translated into English by G. B. Halsted, 1891).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/poincare/_static/medallion.svg",
+      "image_alt": "Nikolai Ivanovich Lobachevsky (1840)",
+      "facets": {
+        "year": "1840",
+        "year_sort": 1840,
+        "year_display": "1840",
+        "edition_year": "1891"
+      },
+      "bib": {
+        "citation_key": "lobachevsky_1840"
+      },
+      "labels": [
+        "cite-lobachevsky-1840"
+      ]
+    },
+    "bibliography/poincare-1882": {
+      "id": "bibliography/poincare-1882",
+      "docname": "bibliography/poincare-1882",
+      "type": "reference",
+      "title": "Henri Poincaré (1882)",
+      "url": "https://geometor.github.io/poincare/bibliography/poincare-1882.html",
+      "kicker": "GEOMETOR • poincare",
+      "description": "Théorie des groupes fuchsiens. Acta Mathematica, Vol. 1, pp. 1–62. Beijer / F. & G. Beijer, Stockholm. Memoir introducing the conformal hyperbolic disk and upper half-plane models, orthogonal-circle geodesics…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/poincare/_static/medallion.svg",
+      "image_alt": "Henri Poincaré (1882)",
+      "facets": {
+        "year": "1882",
+        "year_sort": 1882,
+        "year_display": "1882"
+      },
+      "bib": {
+        "citation_key": "poincare_1882"
+      },
+      "labels": [
+        "cite-poincare-1882"
+      ]
+    },
+    "bibliography/poincare-1891": {
+      "id": "bibliography/poincare-1891",
+      "docname": "bibliography/poincare-1891",
+      "type": "reference",
+      "title": "Henri Poincaré (1891)",
+      "url": "https://geometor.github.io/poincare/bibliography/poincare-1891.html",
+      "kicker": "GEOMETOR • poincare",
+      "description": "Les géométries non euclidiennes. Revue générale des sciences pures et appliquées, Vol. 2, pp. 769–774. Georges Carré, Paris. Original essay introducing the Lobachevsky–Euclidean Translation Dictionary and the…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/poincare/_static/medallion.svg",
+      "image_alt": "Henri Poincaré (1891)",
+      "facets": {
+        "year": "1891",
+        "year_sort": 1891,
+        "year_display": "1891"
+      },
+      "bib": {
+        "citation_key": "poincare_1891"
+      },
+      "labels": [
+        "cite-poincare-1891"
+      ]
+    },
+    "bibliography/poincare-1894": {
+      "id": "bibliography/poincare-1894",
+      "docname": "bibliography/poincare-1894",
+      "type": "reference",
+      "title": "Henri Poincaré (1894)",
+      "url": "https://geometor.github.io/poincare/bibliography/poincare-1894.html",
+      "kicker": "GEOMETOR • poincare",
+      "description": "Sur la nature du raisonnement mathématique. Revue de Métaphysique et de Morale, Vol. 2, pp. 371–384. Armand Colin, Paris. Foundational paper defending complete mathematical induction (reasoning by recurrence) as…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/poincare/_static/medallion.svg",
+      "image_alt": "Henri Poincaré (1894)",
+      "facets": {
+        "year": "1894",
+        "year_sort": 1894,
+        "year_display": "1894"
+      },
+      "bib": {
+        "citation_key": "poincare_1894"
+      },
+      "labels": [
+        "cite-poincare-1894"
+      ]
+    },
+    "bibliography/poincare-1895-espace": {
+      "id": "bibliography/poincare-1895-espace",
+      "docname": "bibliography/poincare-1895-espace",
+      "type": "reference",
+      "title": "Henri Poincaré (1895)",
+      "url": "https://geometor.github.io/poincare/bibliography/poincare-1895-espace.html",
+      "kicker": "GEOMETOR • poincare",
+      "description": "L’espace et la géométrie. Revue de Métaphysique et de Morale, Vol. 3, pp. 631–646. Armand Colin, Paris. Introduces the distinction between perceptual/motor space and geometric space along with the Heated-Disk…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/poincare/_static/medallion.svg",
+      "image_alt": "Henri Poincaré (1895)",
+      "facets": {
+        "year": "1895",
+        "year_sort": 1895,
+        "year_display": "1895"
+      },
+      "bib": {
+        "citation_key": "poincare_1895_espace"
+      },
+      "labels": [
+        "cite-poincare-1895-espace"
+      ]
+    },
+    "bibliography/poincare-1899-russell": {
+      "id": "bibliography/poincare-1899-russell",
+      "docname": "bibliography/poincare-1899-russell",
+      "type": "reference",
+      "title": "Henri Poincaré (1899)",
+      "url": "https://geometor.github.io/poincare/bibliography/poincare-1899-russell.html",
+      "kicker": "GEOMETOR • poincare",
+      "description": "Des fondements de la géométrie : à propos d’un livre de M. Russell. Revue de Métaphysique et de Morale, Vol. 7, pp. 251–279. Armand Colin, Paris. Poincaré’s incisive review of Bertrand Russell’s 1897 Essay on…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/poincare/_static/medallion.svg",
+      "image_alt": "Henri Poincaré (1899)",
+      "facets": {
+        "year": "1897",
+        "year_sort": 1897,
+        "year_display": "1897",
+        "edition_year": "1899"
+      },
+      "bib": {
+        "citation_key": "poincare_1899_russell"
+      },
+      "labels": [
+        "cite-poincare-1899-russell"
+      ]
+    },
+    "bibliography/poincare-1900-replique": {
+      "id": "bibliography/poincare-1900-replique",
+      "docname": "bibliography/poincare-1900-replique",
+      "type": "reference",
+      "title": "Henri Poincaré (1900)",
+      "url": "https://geometor.github.io/poincare/bibliography/poincare-1900-replique.html",
+      "kicker": "GEOMETOR • poincare",
+      "description": "Sur les principes de la géométrie : réponse à M. Russell. Revue de Métaphysique et de Morale, Vol. 8, pp. 73–86. Armand Colin, Paris. Poincaré’s rejoinder to Russell on disguised definitions, solid-body…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/poincare/_static/medallion.svg",
+      "image_alt": "Henri Poincaré (1900)",
+      "facets": {
+        "year": "1900",
+        "year_sort": 1900,
+        "year_display": "1900"
+      },
+      "bib": {
+        "citation_key": "poincare_1900_replique"
+      },
+      "labels": [
+        "cite-poincare-1900-replique"
+      ]
+    },
+    "bibliography/poincare-1902": {
+      "id": "bibliography/poincare-1902",
+      "docname": "bibliography/poincare-1902",
+      "type": "reference",
+      "title": "Henri Poincaré (1902)",
+      "url": "https://geometor.github.io/poincare/bibliography/poincare-1902.html",
+      "kicker": "GEOMETOR • poincare",
+      "description": "La Science et l’Hypothèse. Bibliothèque de Philosophie scientifique, pp. 1–284 (Introduction & Parts I–IV, Chs. I–XIII). Ernest Flammarion, Éditeur, Paris. Primary French public-domain witness. Synthesizes…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/poincare/_static/medallion.svg",
+      "image_alt": "Henri Poincaré (1902)",
+      "facets": {
+        "year": "1891",
+        "year_sort": 1891,
+        "year_display": "1891",
+        "edition_year": "1902"
+      },
+      "bib": {
+        "citation_key": "poincare_1902"
+      },
+      "labels": [
+        "cite-poincare-1902"
+      ]
+    },
+    "bibliography/poincare-1902-hilbert": {
+      "id": "bibliography/poincare-1902-hilbert",
+      "docname": "bibliography/poincare-1902-hilbert",
+      "type": "reference",
+      "title": "Henri Poincaré (1902)",
+      "url": "https://geometor.github.io/poincare/bibliography/poincare-1902-hilbert.html",
+      "kicker": "GEOMETOR • poincare",
+      "description": "Les fondements de la géométrie (Review of D. Hilbert, Grundlagen der Geometrie). Bulletin des Sciences Mathématiques, 2e série, Vol. 26, pp. 249–272. Gauthier-Villars, Paris. Detailed technical review of…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/poincare/_static/medallion.svg",
+      "image_alt": "Henri Poincaré (1902)",
+      "facets": {
+        "year": "1899",
+        "year_sort": 1899,
+        "year_display": "1899",
+        "edition_year": "1902"
+      },
+      "bib": {
+        "citation_key": "poincare_1902_hilbert"
+      },
+      "labels": [
+        "cite-poincare-1902-hilbert"
+      ]
+    },
+    "bibliography/poincare-1905-greenstreet": {
+      "id": "bibliography/poincare-1905-greenstreet",
+      "docname": "bibliography/poincare-1905-greenstreet",
+      "type": "reference",
+      "title": "Henri Poincaré (trans. W. J. Greenstreet, preface by J. Larmor) (1905)",
+      "url": "https://geometor.github.io/poincare/bibliography/poincare-1905-greenstreet.html",
+      "kicker": "GEOMETOR • poincare",
+      "description": "Science and Hypothesis. xxvii + 244 pp.. Walter Scott Publishing Co., Ltd., London and Newcastle-on-Tyne. Authorized British public-domain English translation, collated in this codex against the 1902 Flammarion…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/poincare/_static/medallion.svg",
+      "image_alt": "Henri Poincaré (trans. W. J. Greenstreet, preface by J. Larmor) (1905)",
+      "facets": {
+        "year": "1902",
+        "year_sort": 1902,
+        "year_display": "1902",
+        "edition_year": "1905"
+      },
+      "bib": {
+        "citation_key": "poincare_1905_greenstreet"
+      },
+      "labels": [
+        "cite-poincare-1905-greenstreet"
+      ]
+    },
+    "bibliography/poincare-1905-halsted": {
+      "id": "bibliography/poincare-1905-halsted",
+      "docname": "bibliography/poincare-1905-halsted",
+      "type": "reference",
+      "title": "Henri Poincaré (trans. George Bruce Halsted, special preface by H. Poincaré, intro. by Josiah Royce) (1905 / 1913)",
+      "url": "https://geometor.github.io/poincare/bibliography/poincare-1905-halsted.html",
+      "kicker": "GEOMETOR • poincare",
+      "description": "Science and Hypothesis (reprinted in The Foundations of Science, 1913). xxxii + 196 pp.. The Science Press, New York and Garrison, N.Y.. Authorized American public-domain translation preserving strict…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/poincare/_static/medallion.svg",
+      "image_alt": "Henri Poincaré (trans. George Bruce Halsted, special preface by H. Poincaré, intro. by Josiah Royce) (1905 / 1913)",
+      "facets": {
+        "year": "1905",
+        "year_sort": 1905,
+        "year_display": "1905",
+        "edition_year": "1913"
+      },
+      "bib": {
+        "citation_key": "poincare_1905_halsted"
+      },
+      "labels": [
+        "cite-poincare-1905-halsted"
+      ]
+    },
+    "bibliography/riemann-1867": {
+      "id": "bibliography/riemann-1867",
+      "docname": "bibliography/riemann-1867",
+      "type": "reference",
+      "title": "Bernhard Riemann (1854 / 1867)",
+      "url": "https://geometor.github.io/poincare/bibliography/riemann-1867.html",
+      "kicker": "GEOMETOR • poincare",
+      "description": "Über die Hypothesen, welche der Geometrie zu Grunde liegen. Abhandlungen der Königlichen Gesellschaft der Wissenschaften zu Göttingen, Vol. 13, pp. 133–152. Dieterichsche Buchhandlung, Göttingen. Establishes…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/poincare/_static/medallion.svg",
+      "image_alt": "Bernhard Riemann (1854 / 1867)",
+      "facets": {
+        "year": "1854",
+        "year_sort": 1854,
+        "year_display": "1854",
+        "edition_year": "1867"
+      },
+      "bib": {
+        "citation_key": "riemann_1867"
+      },
+      "labels": [
+        "cite-riemann-1867"
+      ]
+    },
+    "bibliography/russell-1897": {
+      "id": "bibliography/russell-1897",
+      "docname": "bibliography/russell-1897",
+      "type": "reference",
+      "title": "Bertrand Russell (1897)",
+      "url": "https://geometor.github.io/poincare/bibliography/russell-1897.html",
+      "kicker": "GEOMETOR • poincare",
+      "description": "An Essay on the Foundations of Geometry. xvi + 201 pp.. Cambridge University Press, Cambridge. Russell’s neo-Kantian treatise arguing that projective geometry expresses the a priori form of externality while…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/poincare/_static/medallion.svg",
+      "image_alt": "Bertrand Russell (1897)",
+      "facets": {
+        "year": "1897",
+        "year_sort": 1897,
+        "year_display": "1897"
+      },
+      "bib": {
+        "citation_key": "russell_1897"
+      },
+      "labels": [
+        "cite-russell-1897"
+      ]
+    },
+    "bibliography/russell-1899-reponse": {
+      "id": "bibliography/russell-1899-reponse",
+      "docname": "bibliography/russell-1899-reponse",
+      "type": "reference",
+      "title": "Bertrand Russell (1899)",
+      "url": "https://geometor.github.io/poincare/bibliography/russell-1899-reponse.html",
+      "kicker": "GEOMETOR • poincare",
+      "description": "Sur les axiomes de la géométrie. Revue de Métaphysique et de Morale, Vol. 7, pp. 684–707. Armand Colin, Paris. Russell’s French reply to Poincaré defending the irreducibility of absolute distance and spatial…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/poincare/_static/medallion.svg",
+      "image_alt": "Bertrand Russell (1899)",
+      "facets": {
+        "year": "1899",
+        "year_sort": 1899,
+        "year_display": "1899"
+      },
+      "bib": {
+        "citation_key": "russell_1899_reponse"
+      },
+      "labels": [
+        "cite-russell-1899-reponse"
+      ]
+    },
     "changelog": {
       "id": "changelog",
       "docname": "changelog",
@@ -38,6 +546,22 @@
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/poincare/_static/medallion.svg",
       "image_alt": "changelog"
+    },
+    "concordance": {
+      "id": "concordance",
+      "docname": "concordance",
+      "type": "article",
+      "title": "Concordance",
+      "url": "https://geometor.github.io/poincare/concordance.html",
+      "kicker": "GEOMETOR • poincare",
+      "description": "Cross-corpus geometric concordances and subsequent mathematical lineage following poincare.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/poincare/_static/medallion.svg",
+      "image_alt": "Concordance",
+      "labels": [
+        "poincare-concordance",
+        "cite-wildberger-2005"
+      ]
     },
     "demos/index": {
       "id": "demos/index",
@@ -162,21 +686,6 @@
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/poincare/_static/medallion.svg",
       "image_alt": "Modules"
-    },
-    "science_and_hypothesis/bibliography": {
-      "id": "science_and_hypothesis/bibliography",
-      "docname": "science_and_hypothesis/bibliography",
-      "type": "section",
-      "title": "Bibliography",
-      "url": "https://geometor.github.io/poincare/science_and_hypothesis/bibliography.html",
-      "kicker": "GEOMETOR • poincare",
-      "description": "La Science et l’Hypothèse. Bibliothèque de Philosophie scientifique, pp. 1–284 (Introduction & Parts I–IV, Chs. I–XIII). Ernest Flammarion, Éditeur, Paris.",
-      "description_source": "fallback",
-      "emblem": "https://geometor.github.io/poincare/_static/medallion.svg",
-      "image_alt": "Bibliography",
-      "labels": [
-        "bibliography"
-      ]
     },
     "science_and_hypothesis/concordance": {
       "id": "science_and_hypothesis/concordance",
@@ -1409,6 +1918,29 @@
         "science-and-hypothesis-title-fr"
       ]
     },
+    "sources/hoenen-1954": {
+      "id": "sources/hoenen-1954",
+      "docname": "sources/hoenen-1954",
+      "type": "source_record",
+      "title": "Petrus Hoenen, S.J. (1954)",
+      "url": "https://geometor.github.io/poincare/sources/hoenen-1954.html",
+      "kicker": "GEOMETOR • poincare",
+      "description": "De Noetica Geometriae: Origine Theoriae Cognitionis. Analecta Gregoriana, Vol. 63, 293 pp.. Pontificia Università Gregoriana, Rome. Systematic epistemological critique of Poincaré’s conventionalism and Hilbert’s…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/poincare/_static/medallion.svg",
+      "image_alt": "Petrus Hoenen, S.J. (1954)",
+      "facets": {
+        "year": "1954",
+        "year_sort": 1954,
+        "year_display": "1954"
+      },
+      "bib": {
+        "citation_key": "hoenen_1954"
+      },
+      "labels": [
+        "cite-hoenen-1954"
+      ]
+    },
     "sources/index": {
       "id": "sources/index",
       "docname": "sources/index",
@@ -1469,8 +2001,31 @@
   "labels": {
     "about": "about/index",
     "about-index": "about/index",
+    "cite-beltrami-1868": "bibliography/beltrami-1868",
+    "cite-bolyai-1832": "bibliography/bolyai-1832",
+    "cite-casey-1888": "bibliography/casey-1888",
+    "cite-euclid-heath-1908": "bibliography/euclid-heath-1908",
+    "cite-hilbert-1899": "bibliography/hilbert-1899",
+    "bibliography": "bibliography/index",
+    "cite-klein-1872": "bibliography/klein-1872",
+    "cite-lemoine-1902": "bibliography/lemoine-1902",
+    "cite-lobachevsky-1840": "bibliography/lobachevsky-1840",
+    "cite-poincare-1882": "bibliography/poincare-1882",
+    "cite-poincare-1891": "bibliography/poincare-1891",
+    "cite-poincare-1894": "bibliography/poincare-1894",
+    "cite-poincare-1895-espace": "bibliography/poincare-1895-espace",
+    "cite-poincare-1899-russell": "bibliography/poincare-1899-russell",
+    "cite-poincare-1900-replique": "bibliography/poincare-1900-replique",
+    "cite-poincare-1902": "bibliography/poincare-1902",
+    "cite-poincare-1902-hilbert": "bibliography/poincare-1902-hilbert",
+    "cite-poincare-1905-greenstreet": "bibliography/poincare-1905-greenstreet",
+    "cite-poincare-1905-halsted": "bibliography/poincare-1905-halsted",
+    "cite-riemann-1867": "bibliography/riemann-1867",
+    "cite-russell-1897": "bibliography/russell-1897",
+    "cite-russell-1899-reponse": "bibliography/russell-1899-reponse",
+    "poincare-concordance": "concordance",
+    "cite-wildberger-2005": "concordance",
     "poincare-demos": "demos/index",
-    "bibliography": "science_and_hypothesis/bibliography",
     "concordance": "science_and_hypothesis/concordance",
     "glossary": "science_and_hypothesis/glossary",
     "term-raisonnement-par-recurrence": "science_and_hypothesis/glossary",
@@ -1585,6 +2140,7 @@
     "person-veronese": "science_and_hypothesis/people/veronese",
     "person-wildberger": "science_and_hypothesis/people/wildberger",
     "science-and-hypothesis-title-fr": "science_and_hypothesis/title-fr",
+    "cite-hoenen-1954": "sources/hoenen-1954",
     "sources": "sources/index",
     "source-poincare-1902-flammarion": "sources/poincare-1902-flammarion",
     "usage": "usage/index"
