@@ -547,19 +547,45 @@
       "emblem": "https://geometor.github.io/poincare/_static/medallion.svg",
       "image_alt": "changelog"
     },
-    "concordance": {
-      "id": "concordance",
-      "docname": "concordance",
+    "concordance/index": {
+      "id": "concordance/index",
+      "docname": "concordance/index",
       "type": "article",
       "title": "Concordance",
-      "url": "https://geometor.github.io/poincare/concordance.html",
+      "url": "https://geometor.github.io/poincare/concordance/",
       "kicker": "GEOMETOR • poincare",
       "description": "Cross-corpus geometric concordances and subsequent mathematical lineage following poincare.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/poincare/_static/medallion.svg",
       "image_alt": "Concordance",
       "labels": [
-        "poincare-concordance",
+        "poincare-concordance"
+      ]
+    },
+    "concordance/wildberger-2005": {
+      "id": "concordance/wildberger-2005",
+      "docname": "concordance/wildberger-2005",
+      "type": "reference",
+      "title": "Wildberger 2005",
+      "url": "https://geometor.github.io/poincare/concordance/wildberger-2005.html",
+      "kicker": "GEOMETOR • poincare",
+      "description": "Norman J. Wildberger (2005 / 2013) (2005) Divine Proportions: Rational Trigonometry to Universal Geometry (and Universal Hyperbolic Geometry I–IV, Geometriae Dedicata, 2010–2013). 300 pp. / Geometriae Dedicata…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/poincare/_static/medallion.svg",
+      "image_alt": "Wildberger 2005",
+      "facets": {
+        "year": "2005",
+        "year_sort": 2005,
+        "year_display": "2005",
+        "edition_year": "2013",
+        "kinds": [
+          "Subsequent Lineage"
+        ]
+      },
+      "bib": {
+        "citation_key": "wildberger_2005"
+      },
+      "labels": [
         "cite-wildberger-2005"
       ]
     },
@@ -1978,6 +2004,9 @@
           "English"
         ]
       },
+      "bib": {
+        "citation_key": "poincare_1902_flammarion"
+      },
       "labels": [
         "source-poincare-1902-flammarion"
       ]
@@ -2023,8 +2052,8 @@
     "cite-riemann-1867": "bibliography/riemann-1867",
     "cite-russell-1897": "bibliography/russell-1897",
     "cite-russell-1899-reponse": "bibliography/russell-1899-reponse",
-    "poincare-concordance": "concordance",
-    "cite-wildberger-2005": "concordance",
+    "poincare-concordance": "concordance/index",
+    "cite-wildberger-2005": "concordance/wildberger-2005",
     "poincare-demos": "demos/index",
     "concordance": "science_and_hypothesis/concordance",
     "glossary": "science_and_hypothesis/glossary",
