@@ -35,3 +35,4 @@ docsrc/modules/api/
 resources/sources/*.pdf
 resources/science_and_hypothesis/sources/*.pdf
 resources/science_and_hypothesis/scans/
+docsrc/_static/social/*.png.sha
