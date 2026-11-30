@@ -54,7 +54,7 @@ Reference & Project
       .. rubric:: Scholarly Apparatus
 
       * :doc:`Translation Dictionary & Concordance <science_and_hypothesis/concordance>` — Lobachevskian–Euclidean dictionary and cross-corpus matrix
-      * :doc:`People <science_and_hypothesis/people/index>` & :doc:`Bibliography <science_and_hypothesis/bibliography>` — 28 biographical profiles and primary/secondary editions
+      * :doc:`People <science_and_hypothesis/people/index>` & :doc:`Bibliography </bibliography/index>` — 28 biographical profiles and primary/secondary editions
       * :doc:`Glossary <science_and_hypothesis/glossary>` — French, German, Latin, and English terminology
 
    .. container:: home-col
@@ -77,3 +77,5 @@ Reference & Project
    log/index
    changelog
    modules/index
+   concordance
+   bibliography/index
