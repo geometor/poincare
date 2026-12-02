@@ -1974,7 +1974,8 @@
       "title": "Sources",
       "url": "https://geometor.github.io/poincare/sources/",
       "kicker": "GEOMETOR • poincare",
-      "description_source": "empty",
+      "description": "Science and Hypothesis is compiled from Public Domain critical witnesses into a structured Digital Scriptorium Book Codex, preserving canonical section identifiers and faithful primary-source text.",
+      "description_source": "fallback",
       "emblem": "https://geometor.github.io/poincare/_static/medallion.svg",
       "image_alt": "Sources",
       "labels": [
@@ -1998,7 +1999,6 @@
         "year_sort": 1902,
         "year_display": "1902",
         "era": "Project Gutenberg / Wikisource",
-        "site_url": "https://geometor.github.io/poincare/",
         "languages": [
           "French",
           "English"

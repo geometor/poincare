@@ -3,7 +3,6 @@
 :year: 1902
 :era: Project Gutenberg / Wikisource
 :languages: French, English
-:site_url: https://geometor.github.io/poincare/
 :excerpt: French 1902 text paired with 1905 Greenstreet & Halsted English translations.
 :description: French 1902 text paired with 1905 Greenstreet & Halsted English translations.
 :citation_key: poincare_1902_flammarion
