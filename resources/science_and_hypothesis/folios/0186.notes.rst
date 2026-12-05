@@ -1,0 +1,8 @@
+:folio: 0186
+:page: 153
+:kind: body
+
+Folio 0186 Notes (p. 153)
+=========================
+
+Primary witness scan ``0186.png`` (leaf n185, printed p. 153): Chapter IX: Hypotheses in Physics in the 1905 London Walter Scott edition (trans. W. J. Greenstreet).

@@ -1,0 +1,13 @@
+:folio: 0293
+:page: blank
+:book: science_and_hypothesis
+:unit: 
+:section: Rear Flyleaves
+:title: Blank Rear Flyleaf (verso)
+:language: en
+:kind: blank
+:status: blank
+
+.. rubric:: Blank Rear Flyleaf (Verso)
+
+Intentionally blank unnumbered rear flyleaf (verso).

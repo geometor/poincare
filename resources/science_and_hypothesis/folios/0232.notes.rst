@@ -1,0 +1,8 @@
+:folio: 0232
+:page: 199
+:kind: body
+
+Folio 0232 Notes (p. 199)
+=========================
+
+Continuation of Chapter XI, Section III, contrasting subjective probability (requiring continuity of :math:`\phi`) with objective probability for discrete minor-planet representative points, with the displayed formula :math:`\frac{1}{n} \Sigma \sin(at + b)`. Clean page with running header "THE CALCULUS OF PROBABILITIES." and no footnotes, signature marks, or pencil marginalia; the final word breaks across the page turn ("repre-" / "sentative").

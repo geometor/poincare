@@ -1,0 +1,8 @@
+:folio: 0239
+:page: 206
+:kind: body
+
+Folio 0239 Notes (p. 206)
+=========================
+
+Conclusion of Chapter XI, Section V (explaining why curve-smoothing rests on an *à priori* belief in continuity, noting the historical preference for Mariotte's law over Regnault's) and opening of Section VI (*The Theory of Errors.*). Running header "SCIENCE AND HYPOTHESIS." with no footnotes or signature marks; faint pencil marginalia (an arrow-like pointer mark) appears in the left margin beside lines 10–11 ("represented by a continuous function...").

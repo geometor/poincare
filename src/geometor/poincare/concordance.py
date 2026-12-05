@@ -120,7 +120,12 @@ def sync_root_apparatus_json(repo_root: Path | None = None) -> list[Path]:
 
 
 def compile_apparatus_rst(repo_root: Path | None = None) -> list[Path]:
-    """Compile ``concordance.rst``, ``bibliography.rst``, ``persons.rst``, and ``glossary.rst``.
+    """Compile ``concordance.rst`` and ``glossary.rst`` from JSON registries.
+
+    Note:
+        Bibliography and People directories live as record-based collections under
+        ``docsrc/bibliography/`` and ``docsrc/science_and_hypothesis/people/`` and are
+        therefore not overwritten with monolithic single-file pages.
 
     Args:
         repo_root: Optional repository root path.
@@ -135,8 +140,6 @@ def compile_apparatus_rst(repo_root: Path | None = None) -> list[Path]:
     out_dir.mkdir(parents=True, exist_ok=True)
 
     concordance = _read_json(res_dir / "concordance.json")
-    persons: dict[str, dict[str, str]] = _read_json(res_dir / "persons.json")
-    citations: dict[str, dict[str, str]] = _read_json(res_dir / "citations.json")
     glossary: dict[str, dict[str, str]] = _read_json(res_dir / "glossary.json")
 
     written: list[Path] = []
@@ -209,75 +212,7 @@ def compile_apparatus_rst(repo_root: Path | None = None) -> list[Path]:
     conc_path.write_text("\n".join(conc_lines).rstrip() + "\n", encoding="utf-8")
     written.append(conc_path)
 
-    # 2. bibliography.rst
-    bib_lines = [
-        ":navigation: header",
-        ":order: 6",
-        ":nav_title: Bibliography",
-        ":layout: book",
-        "",
-        ".. _bibliography:",
-        "",
-        "============",
-        "Bibliography",
-        "============",
-        "",
-        ".. rubric:: Primary Public-Domain Editions, Historical Treatises, and Philosophical Debates",
-        "",
-    ]
-    for key, item in citations.items():
-        title_line = f"``[{key}]`` — {item['author']} ({item['year']})"
-        bib_lines.extend(
-            [
-                title_line,
-                "-" * len(title_line),
-                "",
-                f"*{item['work']}*. {item['locus']}. {item['publisher']}.",
-                "",
-                item["note"],
-                "",
-            ]
-        )
-    bib_path = out_dir / "bibliography.rst"
-    bib_path.write_text("\n".join(bib_lines).rstrip() + "\n", encoding="utf-8")
-    written.append(bib_path)
-
-    # 3. persons.rst
-    pers_lines = [
-        ":navigation: header",
-        ":order: 5",
-        ":nav_title: People",
-        ":layout: book",
-        "",
-        ".. _persons:",
-        "",
-        "======",
-        "People",
-        "======",
-        "",
-        ".. rubric:: Prosopographical Registry of Geometers, Physicists, and Philosophers",
-        "",
-    ]
-    for key, p in persons.items():
-        hdr = f"{p['name']} ({p['dates']})"
-        pers_lines.extend(
-            [
-                f".. _person-{key}:",
-                "",
-                hdr,
-                "-" * len(hdr),
-                "",
-                f"**Role:** {p['role']}",
-                "",
-                p["bio"],
-                "",
-            ]
-        )
-    pers_path = out_dir / "persons.rst"
-    pers_path.write_text("\n".join(pers_lines).rstrip() + "\n", encoding="utf-8")
-    written.append(pers_path)
-
-    # 4. glossary.rst
+    # 2. glossary.rst
     gloss_lines = [
         ":navigation: footer",
         ":order: 93",

@@ -1,0 +1,8 @@
+:folio: 0003
+:page: endpaper
+:kind: cover
+
+Folio 0003 Notes (Endpaper)
+===========================
+
+Archival scan ``0003.png`` (leaf n2): front endpaper bearing the lower-right bookbinder's stamp *Handbound at the University of Toronto Press*.

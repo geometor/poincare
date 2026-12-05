@@ -1,0 +1,8 @@
+:folio: 0268
+:page: 235
+:kind: body
+
+Folio 0268 Notes (p. 235)
+=========================
+
+Concludes Section ``I`` (subsection ``5. Induction``) and opens Section ``II. Helmholtz's Theory.``. Preserves 1905 printed text verbatim including ``electro-motive`` and ``induced in the current C`` (line 11, followed by ``circuit C`` on line 12).

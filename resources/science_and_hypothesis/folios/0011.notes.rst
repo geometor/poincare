@@ -1,0 +1,8 @@
+:folio: 0011
+:page: vi
+:kind: frontmatter
+
+Folio 0011 Notes (p. vi)
+========================
+
+Archival scan ``0011.png`` (leaf n10, printed p. vi): second page of the 1905 printed Table of Contents covering Chapters IV–V (Part II), Part III (Chapters VI–VIII), and the opening of Part IV (Chapter IX). Pencil checkmarks beside Chapters IV and IX.

@@ -1,0 +1,13 @@
+:folio: 0002
+:page: cover
+:book: science_and_hypothesis
+:unit: 
+:section: Binding & Cover
+:title: Inside Front Cover (Library Barcode)
+:language: en
+:kind: cover
+:status: cover
+
+.. rubric:: Inside Front Cover
+
+University of Toronto Library cloth binding inside front cover bearing barcode label ``3 1761 00193441 3``.

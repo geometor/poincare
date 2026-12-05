@@ -1,0 +1,17 @@
+:folio: 0046
+:page: 13
+:book: science_and_hypothesis
+:unit: part_01/ch_01
+:section: Chapter I: On the Nature of Mathematical Reasoning
+:title: Page 13 (Chapter I)
+:language: en
+:kind: body
+:status: transcribed
+
+synthetic intuition. On the other hand, we cannot see in it a convention as in the case of the postulates of geometry.
+
+Why then is this view imposed upon us with such an irresistible weight of evidence? It is because it is only the affirmation of the power of the mind which knows it can conceive of the indefinite repetition of the same act, when the act is once possible. The mind has a direct intuition of this power, and experiment can only be for it an opportunity of using it, and thereby of becoming conscious of it.
+
+But it will be said, if the legitimacy of reasoning by recurrence cannot be established by experiment alone, is it so with experiment aided by induction? We see successively that a theorem is true of the number 1, of the number 2, of the number 3, and so on—the law is manifest, we say, and it is so on the same ground that every physical law is true which is based on a very large but limited number of observations.
+
+It cannot escape our notice that here is a striking analogy with the usual processes of induction. But an essential difference exists. Induction applied to the physical sciences is always uncertain, because it is based on the belief in a general order of the universe, an order which is external to us. Mathematical induction—*i.e.*, proof by recurrence—is, on the contrary, necessarily imposed on us, because it is only the affirmation of a property of the mind itself.

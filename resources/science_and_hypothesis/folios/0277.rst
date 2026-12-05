@@ -1,0 +1,32 @@
+:folio: 0277
+:page: 244
+:book: science_and_hypothesis
+:unit: part_04/ch_13
+:section: Chapter XIII: Electro-dynamics
+:title: Page 244 (Chapter XIII)
+:language: en
+:kind: body
+:status: transcribed
+
+absolute velocity, but their relative velocity *with respect to the
+ether*, so that the principle of relativity is safe." Whatever there
+may be in these objections, the edifice of electro-dynamics seemed, at
+any rate in its broad lines, definitively constructed. Everything was
+presented under the most satisfactory aspect. The theories of Ampère
+and Helmholtz, which were made for the open currents that no longer
+existed, seem to have no more than purely historic interest, and the
+inextricable complications to which these theories led have been almost
+forgotten. This quiescence has been recently disturbed by the
+experiments of M. Crémieu, which have contradicted, or at least have
+seemed to contradict, the results formerly obtained by Rowland.
+Numerous investigators have endeavoured to solve the question, and
+fresh experiments have been undertaken. What result will they give? I
+shall take care not to risk a prophecy which might be falsified between
+the day this book is ready for the press and the day on which it is
+placed before the public.
+
+.. rubric:: THE END.
+
+----
+
+THE WALTER SCOTT PUBLISHING CO., LIMITED, FELLING-ON-TYNE.

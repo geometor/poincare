@@ -1,0 +1,11 @@
+:folio: 0151
+:page: 118
+:book: science_and_hypothesis
+:unit: part_03/ch_07
+:section: Chapter VII: Relative and Absolute Motion
+:title: Page 118 (Chapter VII)
+:language: en
+:kind: body
+:status: transcribed
+
+better take a simple example. I assume a system analogous to our solar system, but in which fixed stars foreign to this system cannot be perceived, so that astronomers can only observe the mutual distances of planets and the sun, and not the absolute longitudes of the planets. If we deduce directly from Newton's law the differential equations which define the variation of these distances, these equations will not be of the second order. I mean that if, outside Newton's law, we knew the initial values of these distances and of their derivatives with respect to time—that would not be sufficient to determine the values of these same distances at an ulterior moment. A datum would be still lacking, and this datum might be, for example, what astronomers call the area-constant. But here we may look at it from two different points of view. We may consider two kinds of constants. In the eyes of the physicist the world reduces to a series of phenomena depending, on the one hand, solely on initial phenomena, and, on the other hand, on the laws connecting consequence and antecedent. If observation then teaches us that a certain quantity is a constant, we shall have a choice of two ways of looking at it. So let us admit that there is a law which requires that this quantity shall not vary, but that by chance it has been found to have had in the beginning of time this value rather than that, a value that it has kept ever since. This quantity might then be called an *accidental* constant. Or again, let us

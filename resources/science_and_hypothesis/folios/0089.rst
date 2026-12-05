@@ -1,0 +1,13 @@
+:folio: 0089
+:page: 56
+:book: science_and_hypothesis
+:unit: part_02/ch_04
+:section: Chapter IV: Space and Geometry
+:title: Page 56 (Chapter IV)
+:language: en
+:kind: body
+:status: transcribed
+
+the same direction are connected in my mind by a simple *association of ideas*. It is to this association that what we call the sense of direction is reduced. We cannot therefore discover this sense in a single sensation. This association is extremely complex, for the contraction of the same muscle may correspond, according to the position of the limbs, to very different movements of direction. Moreover, it is evidently acquired; it is like all associations of ideas, the result of a *habit*. This habit itself is the result of a very large number of *experiments*, and no doubt if the education of our senses had taken place in a different medium, where we would have been subjected to different impressions, then contrary habits would have been acquired, and our muscular sensations would have been associated according to other laws.
+
+*Characteristics of Representative Space.*—Thus representative space in its triple form—visual, tactile, and motor—differs essentially from geometrical space. It is neither homogeneous nor isotropic; we cannot even say that it is of three dimensions. It is often said that we "project" into geometrical space the objects of our external perception; that we "localise" them. Now, has that any meaning, and if so what is that meaning? Does it mean that we *represent* to ourselves external objects in geometrical space? Our representations are only the reproduction of our sensations; they cannot therefore be arranged in the same framework—that is to say, in representative

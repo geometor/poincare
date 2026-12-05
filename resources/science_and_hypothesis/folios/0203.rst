@@ -1,0 +1,13 @@
+:folio: 0203
+:page: 170
+:book: science_and_hypothesis
+:unit: part_04/ch_10
+:section: Chapter X: The Theories of Modern Physics
+:title: Page 170 (Chapter X)
+:language: en
+:kind: body
+:status: transcribed
+
+in ordinary mechanics, the state of the system under consideration depends only on its state at the moment immediately preceding; the system therefore satisfies certain differential equations. On the other hand, if we did not believe in the ether, the state of the material universe would depend not only on the state immediately preceding, but also on much older states; the system would satisfy equations of finite differences. The ether was invented to escape this breaking down of the laws of general mechanics.
+
+Still, this would only compel us to fill the interplanetary space with ether, but not to make it penetrate into the midst of the material media. Fizeau's experiment goes further. By the interference of rays which have passed through the air or water in motion, it seems to show us two different media penetrating each other, and yet being displaced with respect to each other. The ether is all but in our grasp. Experiments can be conceived in which we come closer still to it. Assume that Newton's principle of the equality of action and re-action is not true if applied to matter *alone*, and that this can be proved. The geometrical sum of all the forces applied to all the molecules would no longer be zero. If we did not wish to change the whole of the science of mechanics, we should have to introduce the ether, in order that the action which matter apparently undergoes should be counterbalanced by the re-action of matter on something.

@@ -1,0 +1,8 @@
+:folio: 0208
+:page: 175
+:kind: body
+
+Folio 0208 Notes (p. 175)
+=========================
+
+Continuation of Chapter X (*The Theories of Modern Physics*), assessing Lorentz's theory of electrodynamics, its contradiction with Newton's law of action and re-action (printed hyphenated as ``re-action`` twice), and its unification of Fizeau's optical results, dispersion, absorption, the Zeeman phenomenon, and Faraday's magnetic phenomena. Recto page with running header ``THE THEORIES OF MODERN PHYSICS.   175``, no subheadings, equations, signature marks, footnotes, or pencil marginalia (only a tiny ink speck at the left margin above "However"). Both the opening and closing paragraphs span across the page turns.

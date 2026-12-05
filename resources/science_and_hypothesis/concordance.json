@@ -18,7 +18,7 @@
       "hyperbolic_term": "Hyperbolic Reflection in Ω",
       "french_term": "Inversion par rapport au cercle fondamental",
       "euclidean_translation": "Euclidean circle inversion ``P <-> P* = P / ||P||^2`` satisfying ``OP · OP* = 1 = R_Ω^2``",
-      "symbolic_realization": "``construct_inversion_in_horizon(model, P)`` via Euclid VI.8 chord-and-tangent construction"
+      "symbolic_realization": "``construct_inversion_in_horizon(model, P)`` via :ref:`Euclid VI.8 <euclid:vi.8>` chord-and-tangent construction"
     },
     {
       "hyperbolic_term": "Hyperbolic Straight Line",

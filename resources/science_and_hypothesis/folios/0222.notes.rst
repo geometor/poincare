@@ -1,0 +1,8 @@
+:folio: 0222
+:page: 189
+:kind: body
+
+Folio 0222 Notes (p. 189)
+=========================
+
+Continuation of Section I of Chapter XI (p. 189, running head "THE CALCULUS OF PROBABILITIES."). Classifies the three degrees of generality (finite cases, points in a continuum, functions) and introduces classification by depth of ignorance, starting with the first degree of ignorance (the fifth decimal of a logarithm, printed with a period after "9." and "1-10th."). No footnotes, signature marks, or marginalia appear on the scan.

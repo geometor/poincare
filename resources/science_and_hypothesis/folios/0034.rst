@@ -1,0 +1,23 @@
+:folio: 0034
+:page: 1
+:book: science_and_hypothesis
+:unit: part_01/ch_01
+:section: Chapter I: On the Nature of Mathematical Reasoning
+:title: Page 1 (Chapter I)
+:language: en
+:kind: body
+:status: transcribed
+
+.. rubric:: SCIENCE AND HYPOTHESIS.
+
+.. rubric:: PART I.
+
+.. rubric:: NUMBER AND MAGNITUDE.
+
+.. rubric:: CHAPTER I.
+
+.. rubric:: ON THE NATURE OF MATHEMATICAL REASONING.
+
+.. rubric:: I.
+
+The very possibility of mathematical science seems an insoluble contradiction. If this science is only deductive in appearance, from whence is derived that perfect rigour which is challenged by none? If, on the contrary, all the propositions which it enunciates may be derived in order by the rules of formal logic, how is it that mathematics is not reduced to a gigantic tautology? The syllogism can teach us nothing essentially new, and if everything must spring from the principle of identity, then everything should be capable of being reduced to that principle. Are we then to admit that the enunciations of all the theorems

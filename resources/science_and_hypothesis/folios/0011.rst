@@ -1,0 +1,24 @@
+:folio: 0011
+:page: vi
+:book: science_and_hypothesis
+:unit: frontmatter
+:section: Contents
+:title: Contents (p. vi)
+:language: en
+:kind: frontmatter
+:status: transcribed
+
+.. rubric:: CONTENTS (p. vi)
+
+* **CHAPTER IV.** Space and Geometry — p. 51
+* **CHAPTER V.** Experiment and Geometry — p. 72
+
+**PART III. — FORCE.**
+
+* **CHAPTER VI.** The Classical Mechanics — p. 89
+* **CHAPTER VII.** Relative and Absolute Motion — p. 111
+* **CHAPTER VIII.** Energy and Thermo-dynamics — p. 123
+
+**PART IV. — NATURE.**
+
+* **CHAPTER IX.** Hypotheses in Physics — p. 140

@@ -1,0 +1,32 @@
+:folio: 0163
+:page: 130
+:book: science_and_hypothesis
+:unit: part_03/ch_08
+:section: Chapter VIII: Energy and Thermo-dynamics
+:title: Page 130 (Chapter VIII)
+:language: en
+:kind: body
+:status: transcribed
+
+would be reduced to a kind of inventory, to the ascertaining of isolated
+facts. It would not longer be to us of any value, since it could not
+satisfy our need of order and harmony, and because it would be at the
+same time incapable of prediction. As the circumstances which have
+preceded any fact whatever will never again, in all probability, be
+simultaneously reproduced, we already require a first generalisation to
+predict whether the fact will be renewed as soon as the least of these
+circumstances is changed. But every proposition may be generalised in an
+infinite number of ways. Among all possible generalisations we must
+choose, and we cannot but choose the simplest.
+We are therefore led to adopt the same course as if a simple law were,
+other things being equal, more probable than a complex law. A century
+ago it was frankly confessed and proclaimed abroad that Nature loves
+simplicity; but Nature has proved the contrary since then on more than
+one occasion. We no longer confess this tendency, and we only keep of it
+what is indispensable, so that science may not become impossible. In
+formulating a general, simple, and formal law, based on a comparatively
+small number of not altogether consistent experiments, we have only
+obeyed a necessity from which the human mind cannot free itself. But
+there is something more, and that is why I dwell on this topic. No one
+doubts that Mayer's principle is not called upon to survive all the
+particular laws from which it was deduced, in

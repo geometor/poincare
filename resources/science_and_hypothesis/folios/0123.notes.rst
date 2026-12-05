@@ -1,0 +1,8 @@
+:folio: 0123
+:page: 90
+:kind: body
+
+Folio 0123 Notes (p. 90)
+========================
+
+Primary witness scan ``0123.png`` (leaf n122, printed p. 90): Chapter VI: The Classical Mechanics in the 1905 London Walter Scott edition (trans. W. J. Greenstreet). Contains Poincaré's four theses opening Classical Mechanics and Footnote 1 citing *La Mesure du Temps* (1898), verified on ``0123.png``.

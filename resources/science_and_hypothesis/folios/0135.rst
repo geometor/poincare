@@ -1,0 +1,15 @@
+:folio: 0135
+:page: 102
+:book: science_and_hypothesis
+:unit: part_03/ch_06
+:section: Chapter VI: The Classical Mechanics
+:title: Page 102 (Chapter VI)
+:language: en
+:kind: body
+:status: transcribed
+
+attraction of two bodies is proportional to their masses; if *r* is their distance apart, *m* and *m*′ their masses, *k* a constant, then their attraction will be *kmm*′/*r*². What we are measuring is therefore not mass, the ratio of the force to the acceleration, but the attracting mass; not the inertia of the body, but its attracting power. It is an indirect process, the use of which is not indispensable theoretically. We might have said that the attraction is inversely proportional to the square of the distance, without being proportional to the product of the masses, that it is equal to *f*/*r*² and not to *kmm*′. If it were so, we should nevertheless, by observing the *relative* motion of the celestial bodies, be able to calculate the masses of these bodies.
+
+But have we any right to admit the hypothesis of central forces? Is this hypothesis rigorously accurate? Is it certain that it will never be falsified by experiment? Who will venture to make such an assertion? And if we must abandon this hypothesis, the building which has been so laboriously erected must fall to the ground.
+
+We have no longer any right to speak of the component of the acceleration of A which is due to the action of B. We have no means of distinguishing it from that which is due to the action of C or of any other body. The rule becomes inapplicable in the measurement of masses. What then is left of the principle of the equality of action and reaction? If we reject the hypothesis of central forces this

@@ -1,0 +1,8 @@
+:folio: 0264
+:page: 231
+:kind: body
+
+Folio 0264 Notes (p. 231)
+=========================
+
+Continuation of subsection ``3. Continuous Rotations.`` analysing Faraday's experiment and distinguishing simple contact from sliding contact for circuits ``C`` and :math:`C'`. Preserves 1905 London typography including *vice versâ* (with circumflex) and British spelling ``connexions``.

@@ -1,0 +1,8 @@
+:folio: 0254
+:page: 221
+:kind: body
+
+Folio 0254 Notes (p. 221)
+=========================
+
+Continues *The Mechanical Explanation of Physical Phenomena.*, stating Poincaré's celebrated theorem that whenever one mechanical explanation exists there is an unlimited number of them (referring to the preface of *Électricité et Optique*), and discussing the arbitrary partition of measurable quantities into parameters :math:`q` and their derivatives. Symbols :math:`T` and :math:`U` are set in upright roman in print while :math:`q` is italic; preserves ``co-ordinates``, ``*vis viva*``, and lowercase ``and`` following the mid-sentence question mark on line 28. Running head ``OPTICS AND ELECTRICITY.  221`` omitted; no footnotes, signature marks, or pencil marginalia appear on the scan.

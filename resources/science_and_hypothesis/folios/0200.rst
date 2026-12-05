@@ -1,0 +1,15 @@
+:folio: 0200
+:page: 167
+:book: science_and_hypothesis
+:unit: part_04/ch_10
+:section: Chapter X: The Theories of Modern Physics
+:title: Page 167 (Chapter X)
+:language: en
+:kind: body
+:status: transcribed
+
+when we can no longer use it to predict correctly new phenomena. We shall be certain in such a case that the relation affirmed is no longer real, for otherwise it would be fruitful; experiment without directly contradicting a new extension of the principle will nevertheless have condemned it.
+
+*Physics and Mechanism.*—Most theorists have a constant predilection for explanations borrowed from physics, mechanics, or dynamics. Some would be satisfied if they could account for all phenomena by the motion of molecules attracting one another according to certain laws. Others are more exact; they would suppress attractions acting at a distance; their molecules would follow rectilinear paths, from which they would only be deviated by impacts. Others again, such as Hertz, suppress the forces as well, but suppose their molecules subjected to geometrical connections analogous, for instance, to those of articulated systems; thus, they wish to reduce dynamics to a kind of kinematics. In a word, they all wish to bend nature into a certain form, and unless they can do this they cannot be satisfied. Is Nature flexible enough for this?
+
+We shall examine this question in Chapter XII., *àpropos* of Maxwell's theory. Every time that the principles of least action and energy are satisfied, we shall see that not only is there always a mechanical explanation possible, but that there is an unlimited number of such explanations. By means of a well-known theorem due to Königs,

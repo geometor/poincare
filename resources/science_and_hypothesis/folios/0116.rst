@@ -1,0 +1,11 @@
+:folio: 0116
+:page: 83
+:book: science_and_hypothesis
+:unit: part_02/ch_05
+:section: Chapter V: Experiment and Geometry
+:title: Page 83 (Chapter V)
+:language: en
+:kind: body
+:status: transcribed
+
+which have enabled me to show in one case that the bodies experimented upon move according to a group, the structure of which is Euclidean, and in the other case, that they move in a group, the structure of which is Lobatschewskian. It cannot be said that all the first observations would constitute an experiment proving that space is Euclidean, and the second an experiment proving that space is non-Euclidean; in fact, it might be imagined (note that I use the word *imagined*) that there are bodies moving in such a manner as to render possible the second series of observations: and the proof is that the first mechanic who came our way could construct it if he would only take the trouble. But you must not conclude, however, that space is non-Euclidean. In the same way, just as ordinary solid bodies would continue to exist when the mechanic had constructed the strange bodies I have just mentioned, he would have to conclude that space is both Euclidean and non-Euclidean. Suppose, for instance, that we have a large sphere of radius *R*, and that its temperature decreases from the centre to the surface of the sphere according to the law of which I spoke when I was describing the non-Euclidean world. We might have bodies whose dilatation is negligeable, and which would behave as ordinary invariable solids; and, on the other hand, we might have very dilatable bodies, which would behave as non-Euclidean solids. We might have two double pyramids *oabcdefgh* and

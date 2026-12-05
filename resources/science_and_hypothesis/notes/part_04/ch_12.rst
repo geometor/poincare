@@ -1,0 +1,21 @@
+:type: notes
+:layout: book
+
+.. _science-and-hypothesis-part-04-ch-12-notes:
+.. _science-and-hypothesis-ch-12-notes:
+
+Chapter XII: Optics and Electricity — Scholarly Notes
+=====================================================
+
+.. rubric:: Maxwell's Treatise, Lagrangian Non-Uniqueness & Scan-Vision Record
+
+1. Archival Transcription Provenance
+------------------------------------
+
+Chapter XII (*pp. 211–224*, folios ``0244``–``0257``) was transcribed **100% page-by-page via direct multimodal scan vision** from the 1905 London Walter Scott scans (`0244.png`–`0257.png`). Footnote 1 on the chapter title (p. 211, folio ``0244``) documents its origin in Poincaré's prefaces to *Théorie Mathématique de la lumière* (Paris: Naud, 1889) and *Électricité et Optique* (Paris: Naud, 1901); Footnote 1 on p. 219 (folio ``0252``) defines the Lagrangian functions :math:`U(q)` and quadratic kinetic energy :math:`T(q, \dot{q})`.
+
+2. Archival & Typographic Observations
+--------------------------------------
+
+* **Historical Reader Correction (p. 218, folio ``0251``)**: The 1905 compositor dropped the word *one* in *"In addition, there is only such path;"*—a University of Toronto reader inserted ``^ one`` in pencil directly above the gap, preserved verbatim in the folio transcription and documented in ``0251.notes.rst``.
+* **Uninked Margin Sort (p. 219, folio ``0252``)**: The terminal ``l`` of ``final`` at the flush-right margin failed to ink cleanly on ``0252.png`` (leaving exact sort-width spacing) and is restored with full archival transparency.

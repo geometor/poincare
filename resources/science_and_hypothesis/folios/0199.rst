@@ -1,0 +1,11 @@
+:folio: 0199
+:page: 166
+:book: science_and_hypothesis
+:unit: part_04/ch_10
+:section: Chapter X: The Theories of Modern Physics
+:title: Page 166 (Chapter X)
+:language: en
+:kind: body
+:status: transcribed
+
+I have just said throws some light at the same time on the rôle of general principles, such as those of the principle of least action or of the conservation of energy. These principles are of very great value. They were obtained in the search for what there was in common in the enunciation of numerous physical laws; they thus represent the quintessence of innumerable observations. However, from their very generality results a consequence to which I have called attention in Chapter VIII.—namely, that they are no longer capable of verification. As we cannot give a general definition of energy, the principle of the conservation of energy simply signifies that there is a *something* which remains constant. Whatever fresh notions of the world may be given us by future experiments, we are certain beforehand that there is something which remains constant, and which may be called *energy*. Does this mean that the principle has no meaning and vanishes into a tautology? Not at all. It means that the different things to which we give the name of *energy* are connected by a true relationship; it affirms between them a real relation. But then, if this principle has a meaning, it may be false; it may be that we have no right to extend indefinitely its applications, and yet it is certain beforehand to be verified in the strict sense of the word. How, then, shall we know when it has been extended as far as is legitimate? Simply when it ceases to be useful to us—*i.e.*,

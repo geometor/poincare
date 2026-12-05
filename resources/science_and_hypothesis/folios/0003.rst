@@ -1,0 +1,14 @@
+:folio: 0003
+:page: endpaper
+:book: science_and_hypothesis
+:unit: 
+:section: Binding & Cover
+:title: Front Endpaper (University of Toronto Press Bindery Stamp)
+:language: en
+:kind: cover
+:status: cover
+
+.. rubric:: Front Endpaper
+
+| HANDBOUND AT THE
+| UNIVERSITY OF TORONTO PRESS

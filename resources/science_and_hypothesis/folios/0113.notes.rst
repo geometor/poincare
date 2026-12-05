@@ -1,0 +1,8 @@
+:folio: 0113
+:page: 80
+:kind: body
+
+Folio 0113 Notes (p. 80)
+========================
+
+Primary witness scan ``0113.png`` (leaf n112, printed p. 80): Chapter V: Experiment and Geometry in the 1905 London Walter Scott edition (trans. W. J. Greenstreet).

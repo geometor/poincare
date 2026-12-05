@@ -1,0 +1,8 @@
+:folio: 0226
+:page: 193
+:kind: body
+
+Folio 0226 Notes (p. 193)
+=========================
+
+Continuation of Section II (*Probability in Mathematics*) of Chapter XI (p. 193, running head "THE CALCULUS OF PROBABILITIES."). Gathering signature mark ``13`` appears at bottom right (omitted from body text). Examines objective probability in the third decimals of the first 10,000 logarithms (with :math:`\frac{1}{2}`, :math:`+1`, :math:`-1`, and bound 0.003), citing Poincaré's article in *Revue générale des Sciences*, April 15th, 1899. No footnotes or marginalia appear on the scan.

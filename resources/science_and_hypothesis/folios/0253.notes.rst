@@ -1,0 +1,8 @@
+:folio: 0253
+:page: 220
+:kind: body
+
+Folio 0253 Notes (p. 220)
+=========================
+
+Continues *The Mechanical Explanation of Physical Phenomena.*, establishing that the existence of functions :math:`T` and :math:`U` satisfying the principles of least action and conservation of energy is both *necessary* and *sufficient* for a mechanical explanation. Symbols :math:`T` and :math:`U` are set in upright roman in the 1905 print while :math:`q` is italic; preserves ``co-ordinates`` and italicised ``*i.e.*``, ``*necessary*``, and ``*sufficient*``. Running head ``220  SCIENCE AND HYPOTHESIS.`` omitted; no footnotes, signature marks, or pencil marginalia appear on the scan.

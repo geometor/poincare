@@ -14,13 +14,15 @@
      - Bindings
    * - :doc:`Science and Hypothesis </science_and_hypothesis/index>`
      - 1902
-     - —
-     - 6
+     - 294
+     - 15
      - EN · FR · Summary · Notes
      - —
      - —
      - 155
 
-**Canonical IDs:** ``Chapter I`` … ``Chapter V`` (5 units)
+**Folio Breakdown:** 244 body · 23 frontmatter · 24 blank/archive · 3 cover (294 transcribed)
 
-**Apparatus Registry:** :doc:`Sources </sources/index>` (2) · :doc:`Bibliography </bibliography/index>` (21) · :doc:`Concordance </concordance/index>` (1)
+**Canonical IDs:** ``Prefaces`` … ``Chapter XIII`` (14 units)
+
+**Apparatus Registry:** :doc:`Sources </sources/index>` (3) · :doc:`Bibliography </bibliography/index>` (21) · :doc:`Concordance </concordance/index>` (1)

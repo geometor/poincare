@@ -1,0 +1,13 @@
+:folio: 0009
+:page: iv
+:book: science_and_hypothesis
+:unit: 
+:section: Title Page Verso
+:title: Title Page Verso (p. [iv], Library Call Number)
+:language: en
+:kind: blank
+:status: blank
+
+.. rubric:: Title Page Verso (p. [iv])
+
+Unprinted verso of the title page bearing embossed University of Toronto Library stamp and ink call number ``Q 175 P75``.

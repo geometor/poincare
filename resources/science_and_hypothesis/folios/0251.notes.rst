@@ -1,0 +1,8 @@
+:folio: 0251
+:page: 218
+:kind: body
+
+Folio 0251 Notes (p. 218)
+=========================
+
+Continues *The Mechanical Explanation of Physical Phenomena.*, defining kinetic energy :math:`T` (*vis viva*) and potential energy :math:`U` (set in upright roman in the 1905 print, while :math:`m`, :math:`t_0`, and :math:`t_1` are italic) and introducing the principle of least action and Lagrange's equations. On line 26, the 1905 print reads ``In addition, there is only such`` (omitting "one"), and a reader has added pencil marginalia ``^ one`` above the gap between ``only`` and ``such``; the transcription preserves the verbatim printed wording. Running head ``218  SCIENCE AND HYPOTHESIS.`` omitted; no footnotes or signature marks appear on the scan.

@@ -1,0 +1,8 @@
+:folio: 0158
+:page: 125
+:kind: body
+
+Folio 0158 Notes (p. 125)
+=========================
+
+Continuation of *Energetics* in Chapter VIII, distinguishing total energy :math:`T + U` from arbitrary functions :math:`\phi(T + U)`, defining mass via kinetic energy (*vis viva*), and noting Weber's velocity-dependent electrical action. No footnotes, signature marks, or pencil marginalia; the second paragraph breaks across the page turn onto p. 126.

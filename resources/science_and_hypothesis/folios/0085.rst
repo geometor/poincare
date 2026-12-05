@@ -1,0 +1,15 @@
+:folio: 0085
+:page: 52
+:book: science_and_hypothesis
+:unit: part_02/ch_04
+:section: Chapter IV: Space and Geometry
+:title: Page 52 (Chapter IV)
+:language: en
+:kind: body
+:status: transcribed
+
+geometers, having all the properties of that space. To all clear-headed men who think in this way, the preceding statement might well appear extraordinary; but it is as well to see if they are not the victims of some illusion which closer analysis may be able to dissipate. In the first place, what are the properties of space properly so called? I mean of that space which is the object of geometry, and which I shall call geometrical space. The following are some of the more essential:—
+
+1st, it is continuous; 2nd, it is infinite; 3rd, it is of three dimensions; 4th, it is homogeneous—that is to say, all its points are identical one with another; 5th, it is isotropic. Compare this now with the framework of our representations and sensations, which I may call *representative space*.
+
+*Visual Space.*—First of all let us consider a purely visual impression, due to an image formed on the back of the retina. A cursory analysis shows us this image as continuous, but as possessing only two dimensions, which already distinguishes purely visual from what may be called geometrical space. On the other hand, the image is enclosed within a limited framework; and there is a no less important difference: *this pure visual space is not homogeneous*. All the points on the retina, apart from the images which may be formed, do not play the same rôle. The yellow spot can in no way be regarded as identical with a point on the

@@ -1,0 +1,13 @@
+:folio: 0017
+:page: xii
+:book: science_and_hypothesis
+:unit: preface
+:section: Introduction (J. Larmor)
+:title: Page xii (Introduction (J. Larmor))
+:language: en
+:kind: frontmatter
+:status: transcribed
+
+hardly lends itself as a perfect medium for the rendering of the delicate shades of suggestion and allusion characteristic of M. Poincaré's play around his subject; notwithstanding the excellence of the translation, loss in this respect is inevitable.
+
+There has been of late a growing trend of opinion, prompted in part by general philosophical views, in the direction that the theoretical constructions of physical science are largely factitious, that instead of presenting a valid image of the relations of things on which further progress can be based, they are still little better than a mirage. The best method of abating this scepticism is to become acquainted with the real scope and modes of application of conceptions which, in the popular language of superficial exposition—and even in the unguarded and playful paradox of their authors, intended only for the instructed eye—often look bizarre enough. But much advantage will accrue if men of science become their own epistemologists, and show to the world by critical exposition in non-technical terms of the results and methods of their constructive work, that more than mere instinct is involved in it: the community has indeed a right to expect as much as this.

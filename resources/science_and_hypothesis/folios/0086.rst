@@ -1,0 +1,13 @@
+:folio: 0086
+:page: 53
+:book: science_and_hypothesis
+:unit: part_02/ch_04
+:section: Chapter IV: Space and Geometry
+:title: Page 53 (Chapter IV)
+:language: en
+:kind: body
+:status: transcribed
+
+edge of the retina. Not only does the same object produce on it much brighter impressions, but in the whole of the *limited* framework the point which occupies the centre will not appear identical with a point near one of the edges. Closer analysis no doubt would show us that this continuity of visual space and its two dimensions are but an illusion. It would make visual space even more different than before from geometrical space, but we may treat this remark as incidental.
+
+However, sight enables us to appreciate distance, and therefore to perceive a third dimension. But every one knows that this perception of the third dimension reduces to a sense of the effort of accommodation which must be made, and to a sense of the convergence of the two eyes, that must take place in order to perceive an object distinctly. These are muscular sensations quite different from the visual sensations which have given us the concept of the two first dimensions. The third dimension will therefore not appear to us as playing the same rôle as the two others. What may be called *complete visual space* is not therefore an isotropic space. It has, it is true, exactly three dimensions; which means that the elements of our visual sensations (those at least which concur in forming the concept of extension) will be completely defined if we know three of them; or, in mathematical language, they will be functions of three independent variables. But let us look at the matter a little closer. The third

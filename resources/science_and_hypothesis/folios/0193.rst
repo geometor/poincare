@@ -1,0 +1,19 @@
+:folio: 0193
+:page: 160
+:book: science_and_hypothesis
+:unit: part_04/ch_10
+:section: Chapter X: The Theories of Modern Physics
+:title: Page 160 (Chapter X)
+:language: en
+:kind: body
+:status: transcribed
+
+.. rubric:: CHAPTER X.
+
+.. rubric:: THE THEORIES OF MODERN PHYSICS.
+
+*Significance of Physical Theories.*—The ephemeral nature of scientific theories takes by surprise the man of the world. Their brief period of prosperity ended, he sees them abandoned one after another; he sees ruins piled upon ruins; he predicts that the theories in fashion to-day will in a short time succumb in their turn, and he concludes that they are absolutely in vain. This is what he calls the *bankruptcy of science*.
+
+His scepticism is superficial; he does not take into account the object of scientific theories and the part they play, or he would understand that the ruins may be still good for something. No theory seemed established on firmer ground than Fresnel's, which attributed light to the movements of the ether. Then if Maxwell's theory is to-day preferred, does that mean that Fresnel's work was in vain? No; for Fresnel's object was not to know whether there really is an ether, if it is or is not formed of atoms, if these atoms really move in this way or that; his object was to predict optical phenomena.
+
+This Fresnel's theory enables us to do to-

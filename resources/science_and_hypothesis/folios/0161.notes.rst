@@ -1,0 +1,8 @@
+:folio: 0161
+:page: 128
+:kind: body
+
+Folio 0161 Notes (p. 128)
+=========================
+
+Conclusion of the *Energetics* critique in Chapter VIII: why the conservation of energy can no longer be invalidated by experiment, followed by Poincaré's teleological objection to the principle of least action for irreversible phenomena and geodesic motion. No footnotes, signature marks, or pencil marginalia; the final paragraph breaks onto p. 129.

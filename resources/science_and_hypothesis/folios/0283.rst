@@ -1,0 +1,13 @@
+:folio: 0283
+:page: ad-6
+:book: science_and_hypothesis
+:unit: 
+:section: Publisher's Advertisements
+:title: Publisher's Advertisement 6: Great Writers: A New Series of Critical Biographies
+:language: en
+:kind: archive_boilerplate
+:status: archive_boilerplate
+
+.. rubric:: Publisher's Advertisement — Great Writers: A New Series of Critical Biographies
+
+Bound-in back catalogue leaf (6 of 14) issued by The Walter Scott Publishing Company, Limited, London and Felling-on-Tyne: *Great Writers: A New Series of Critical Biographies*.

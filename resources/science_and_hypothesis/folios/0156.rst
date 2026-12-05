@@ -1,0 +1,15 @@
+:folio: 0156
+:page: 123
+:book: science_and_hypothesis
+:unit: part_03/ch_08
+:section: Chapter VIII: Energy and Thermo-dynamics
+:title: Page 123 (Chapter VIII)
+:language: en
+:kind: body
+:status: transcribed
+
+.. rubric:: CHAPTER VIII.
+
+.. rubric:: ENERGY AND THERMO-DYNAMICS.
+
+*Energetics.*—The difficulties raised by the classical mechanics have led certain minds to prefer a new system which they call Energetics. Energetics took its rise in consequence of the discovery of the principle of the conservation of energy. Helmholtz gave it its definite form. We begin by defining two quantities which play a fundamental part in this theory. They are *kinetic energy*, or *vis viva*, and *potential energy*. Every change that the bodies of nature can undergo is regulated by two experimental laws. First, the sum of the kinetic and potential energies is constant. This is the principle of the conservation of energy. Second, if a system of bodies is at :math:`A` at the time :math:`t_0`, and at :math:`B` at the time :math:`t_1`, it always passes from the first position to the second by such a path that the *mean* value of the difference between the two kinds of energy in the interval of time which separates the two epochs :math:`t_0` and :math:`t_1` is a minimum. This is Hamilton's principle, and is one of the forms of the principle of least action. The energetic theory has the following advantages

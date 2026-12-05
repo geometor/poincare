@@ -1,0 +1,13 @@
+:folio: 0006
+:page: i
+:book: science_and_hypothesis
+:unit: frontmatter
+:section: Half-Title
+:title: Half-Title (p. [i])
+:language: en
+:kind: frontmatter
+:status: transcribed
+
+.. rubric:: Half-Title
+
+**SCIENCE AND HYPOTHESIS**

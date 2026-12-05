@@ -1,0 +1,8 @@
+:folio: 0273
+:page: 240
+:kind: body
+
+Folio 0273 Notes (p. 240)
+=========================
+
+Concludes Section ``IV. Maxwell's Theory.`` (discussing Hertz's confirmation of finite electro-magnetic propagation speed) and opens Section ``V. Rowland's Experiment.``, contrasting condenser-discharge open currents with conduction–convection circuits.

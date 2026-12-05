@@ -1,0 +1,8 @@
+:folio: 0227
+:page: 194
+:kind: body
+
+Folio 0227 Notes (p. 194)
+=========================
+
+Continuation of Section II (*Probability in Mathematics*) of Chapter XI (p. 194, running head "SCIENCE AND HYPOTHESIS."). Concludes the logarithm example by generalising to arbitrary continuous functions and introduces the third example—the mean value of :math:`\sin nu` under an arbitrary continuous density :math:`\phi(a)da` on an interval of length :math:`2\pi`. No footnotes, signature marks, or substantive marginalia appear on the scan.

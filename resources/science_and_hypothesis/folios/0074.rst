@@ -1,0 +1,19 @@
+:folio: 0074
+:page: 41
+:book: science_and_hypothesis
+:unit: part_02/ch_03
+:section: Chapter III: Non-Euclidean Geometries
+:title: Page 41 (Chapter III)
+:language: en
+:kind: body
+:status: transcribed
+
+a movement would appear absurd, on the other hand, to animals without thickness living on a surface of variable curvature. These surfaces of constant curvature are of two kinds. The curvature of some is *positive*, and they may be deformed so as to be applied to a sphere. The geometry of these surfaces is therefore reduced to spherical geometry—namely, Riemann's. The curvature of others is *negative*. Beltrami has shown that the geometry of these surfaces is identical with that of Lobatschewsky. Thus the two-dimensional geometries of Riemann and Lobatschewsky are connected with Euclidean geometry.
+
+*Interpretation of Non-Euclidean Geometries*.—Thus vanishes the objection so far as two-dimensional geometries are concerned. It would be easy to extend Beltrami's reasoning to three-dimensional geometries, and minds which do not recoil before space of four dimensions will see no difficulty in it; but such minds are few in number. I prefer, then, to proceed otherwise. Let us consider a certain plane, which I shall call the fundamental plane, and let us construct a kind of dictionary by making a double series of terms written in two columns, and corresponding each to each, just as in ordinary dictionaries the words in two languages which have the same signification correspond to one another:—
+
+.. list-table::
+   :widths: 32 68
+
+   * - *Space*
+     - The portion of space situated above the fundamental plane.

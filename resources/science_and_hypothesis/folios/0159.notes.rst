@@ -1,0 +1,8 @@
+:folio: 0159
+:page: 126
+:kind: body
+
+Folio 0159 Notes (p. 126)
+=========================
+
+Continuation of *Energetics* in Chapter VIII, examining velocity-dependent forces (Weber's law) and expanding the conservation of energy to :math:`T + U + Q = \text{a constant}` with internal molecular energy :math:`Q`. No footnotes, signature marks, or pencil marginalia; a single paragraph spans both page turns.

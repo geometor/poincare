@@ -1,0 +1,8 @@
+:folio: 0171
+:page: 138
+:kind: body
+
+Folio 0171 Notes (p. 138)
+=========================
+
+Continuation of *General Conclusions on Part III* in Chapter VIII, concluding the hyphenated word ``conven-tional`` from p. 137, arguing that the teaching of mechanics should remain experimental, critiquing Nominalism, and introducing the decomposition of a law relating two real terms :math:`A` and :math:`B`. Faint curved pencil stroke below "was" at the bottom right; no footnotes or signature marks.

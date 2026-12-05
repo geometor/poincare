@@ -1,0 +1,8 @@
+:folio: 0160
+:page: 127
+:kind: body
+
+Folio 0160 Notes (p. 127)
+=========================
+
+Continuation of *Energetics* in Chapter VIII, showing via electro-static and electro-dynamic energy why :math:`T + U + Q` cannot be uniquely separated from arbitrary functions :math:`\phi(T + U + Q)`, reducing the conservation of energy to the tautological enunciation *"There is something which remains constant."* Faint pencil vertical bracket in the right margin beside the second paragraph ("Among the functions ... rigorously the case."). No footnotes or signature marks.

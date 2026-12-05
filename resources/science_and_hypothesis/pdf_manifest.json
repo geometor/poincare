@@ -1,0 +1,1803 @@
+{
+  "edition": "science_and_hypothesis",
+  "source": "Internet Archive: scienceandhypoth00poinuoft",
+  "title": "Science and Hypothesis (London: Walter Scott, 1905)",
+  "total_scans": 294,
+  "total_mb": 78.46,
+  "skipped_leaves": [
+    {
+      "folio": "0001",
+      "leaf": 0,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$0/full/1600,/0/default.jpg",
+      "bytes": 0,
+      "error": "Failed to fetch https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$0/full/1600,/0/default.jpg: HTTP Error 500: Server Error"
+    },
+    {
+      "folio": "0296",
+      "leaf": 295,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$295/full/1600,/0/default.jpg",
+      "bytes": 0,
+      "error": "Failed to fetch https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$295/full/1600,/0/default.jpg: HTTP Error 500: Server Error"
+    },
+    {
+      "folio": "0297",
+      "leaf": 296,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$296/full/1600,/0/default.jpg",
+      "bytes": 0,
+      "error": "Failed to fetch https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$296/full/1600,/0/default.jpg: HTTP Error 403: Forbidden"
+    },
+    {
+      "folio": "0298",
+      "leaf": 297,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$297/full/1600,/0/default.jpg",
+      "bytes": 0,
+      "error": "Failed to fetch https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$297/full/1600,/0/default.jpg: HTTP Error 403: Forbidden"
+    }
+  ],
+  "scans": [
+    {
+      "folio": "0002",
+      "leaf": 1,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$1/full/1600,/0/default.jpg",
+      "bytes": 2112835
+    },
+    {
+      "folio": "0003",
+      "leaf": 2,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$2/full/1600,/0/default.jpg",
+      "bytes": 119196
+    },
+    {
+      "folio": "0004",
+      "leaf": 3,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$3/full/1600,/0/default.jpg",
+      "bytes": 113637
+    },
+    {
+      "folio": "0005",
+      "leaf": 4,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$4/full/1600,/0/default.jpg",
+      "bytes": 124812
+    },
+    {
+      "folio": "0006",
+      "leaf": 5,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$5/full/1600,/0/default.jpg",
+      "bytes": 111213
+    },
+    {
+      "folio": "0007",
+      "leaf": 6,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$6/full/1600,/0/default.jpg",
+      "bytes": 133269
+    },
+    {
+      "folio": "0008",
+      "leaf": 7,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$7/full/1600,/0/default.jpg",
+      "bytes": 381197
+    },
+    {
+      "folio": "0009",
+      "leaf": 8,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$8/full/1600,/0/default.jpg",
+      "bytes": 119616
+    },
+    {
+      "folio": "0010",
+      "leaf": 9,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$9/full/1600,/0/default.jpg",
+      "bytes": 73491
+    },
+    {
+      "folio": "0011",
+      "leaf": 10,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$10/full/1600,/0/default.jpg",
+      "bytes": 87536
+    },
+    {
+      "folio": "0012",
+      "leaf": 11,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$11/full/1600,/0/default.jpg",
+      "bytes": 86986
+    },
+    {
+      "folio": "0013",
+      "leaf": 12,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$12/full/1600,/0/default.jpg",
+      "bytes": 99939
+    },
+    {
+      "folio": "0014",
+      "leaf": 13,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$13/full/1600,/0/default.jpg",
+      "bytes": 106208
+    },
+    {
+      "folio": "0015",
+      "leaf": 14,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$14/full/1600,/0/default.jpg",
+      "bytes": 75948
+    },
+    {
+      "folio": "0016",
+      "leaf": 15,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$15/full/1600,/0/default.jpg",
+      "bytes": 181659
+    },
+    {
+      "folio": "0017",
+      "leaf": 16,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$16/full/1600,/0/default.jpg",
+      "bytes": 245832
+    },
+    {
+      "folio": "0018",
+      "leaf": 17,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$17/full/1600,/0/default.jpg",
+      "bytes": 248834
+    },
+    {
+      "folio": "0019",
+      "leaf": 18,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$18/full/1600,/0/default.jpg",
+      "bytes": 267036
+    },
+    {
+      "folio": "0020",
+      "leaf": 19,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$19/full/1600,/0/default.jpg",
+      "bytes": 262870
+    },
+    {
+      "folio": "0021",
+      "leaf": 20,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$20/full/1600,/0/default.jpg",
+      "bytes": 263163
+    },
+    {
+      "folio": "0022",
+      "leaf": 21,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$21/full/1600,/0/default.jpg",
+      "bytes": 258555
+    },
+    {
+      "folio": "0023",
+      "leaf": 22,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$22/full/1600,/0/default.jpg",
+      "bytes": 253140
+    },
+    {
+      "folio": "0024",
+      "leaf": 23,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$23/full/1600,/0/default.jpg",
+      "bytes": 261653
+    },
+    {
+      "folio": "0025",
+      "leaf": 24,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$24/full/1600,/0/default.jpg",
+      "bytes": 234365
+    },
+    {
+      "folio": "0026",
+      "leaf": 25,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$25/full/1600,/0/default.jpg",
+      "bytes": 193167
+    },
+    {
+      "folio": "0027",
+      "leaf": 26,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$26/full/1600,/0/default.jpg",
+      "bytes": 265181
+    },
+    {
+      "folio": "0028",
+      "leaf": 27,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$27/full/1600,/0/default.jpg",
+      "bytes": 255241
+    },
+    {
+      "folio": "0029",
+      "leaf": 28,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$28/full/1600,/0/default.jpg",
+      "bytes": 247431
+    },
+    {
+      "folio": "0030",
+      "leaf": 29,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$29/full/1600,/0/default.jpg",
+      "bytes": 271178
+    },
+    {
+      "folio": "0031",
+      "leaf": 30,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$30/full/1600,/0/default.jpg",
+      "bytes": 256837
+    },
+    {
+      "folio": "0032",
+      "leaf": 31,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$31/full/1600,/0/default.jpg",
+      "bytes": 168761
+    },
+    {
+      "folio": "0033",
+      "leaf": 32,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$32/full/1600,/0/default.jpg",
+      "bytes": 123179
+    },
+    {
+      "folio": "0034",
+      "leaf": 33,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$33/full/1600,/0/default.jpg",
+      "bytes": 164511
+    },
+    {
+      "folio": "0035",
+      "leaf": 34,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$34/full/1600,/0/default.jpg",
+      "bytes": 301619
+    },
+    {
+      "folio": "0036",
+      "leaf": 35,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$35/full/1600,/0/default.jpg",
+      "bytes": 268066
+    },
+    {
+      "folio": "0037",
+      "leaf": 36,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$36/full/1600,/0/default.jpg",
+      "bytes": 263849
+    },
+    {
+      "folio": "0038",
+      "leaf": 37,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$37/full/1600,/0/default.jpg",
+      "bytes": 262370
+    },
+    {
+      "folio": "0039",
+      "leaf": 38,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$38/full/1600,/0/default.jpg",
+      "bytes": 250707
+    },
+    {
+      "folio": "0040",
+      "leaf": 39,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$39/full/1600,/0/default.jpg",
+      "bytes": 250568
+    },
+    {
+      "folio": "0041",
+      "leaf": 40,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$40/full/1600,/0/default.jpg",
+      "bytes": 220214
+    },
+    {
+      "folio": "0042",
+      "leaf": 41,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$41/full/1600,/0/default.jpg",
+      "bytes": 270930
+    },
+    {
+      "folio": "0043",
+      "leaf": 42,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$42/full/1600,/0/default.jpg",
+      "bytes": 282487
+    },
+    {
+      "folio": "0044",
+      "leaf": 43,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$43/full/1600,/0/default.jpg",
+      "bytes": 264606
+    },
+    {
+      "folio": "0045",
+      "leaf": 44,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$44/full/1600,/0/default.jpg",
+      "bytes": 281629
+    },
+    {
+      "folio": "0046",
+      "leaf": 45,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$45/full/1600,/0/default.jpg",
+      "bytes": 273955
+    },
+    {
+      "folio": "0047",
+      "leaf": 46,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$46/full/1600,/0/default.jpg",
+      "bytes": 268320
+    },
+    {
+      "folio": "0048",
+      "leaf": 47,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$47/full/1600,/0/default.jpg",
+      "bytes": 292966
+    },
+    {
+      "folio": "0049",
+      "leaf": 48,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$48/full/1600,/0/default.jpg",
+      "bytes": 251199
+    },
+    {
+      "folio": "0050",
+      "leaf": 49,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$49/full/1600,/0/default.jpg",
+      "bytes": 198712
+    },
+    {
+      "folio": "0051",
+      "leaf": 50,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$50/full/1600,/0/default.jpg",
+      "bytes": 291149
+    },
+    {
+      "folio": "0052",
+      "leaf": 51,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$51/full/1600,/0/default.jpg",
+      "bytes": 274091
+    },
+    {
+      "folio": "0053",
+      "leaf": 52,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$52/full/1600,/0/default.jpg",
+      "bytes": 281749
+    },
+    {
+      "folio": "0054",
+      "leaf": 53,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$53/full/1600,/0/default.jpg",
+      "bytes": 274816
+    },
+    {
+      "folio": "0055",
+      "leaf": 54,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$54/full/1600,/0/default.jpg",
+      "bytes": 299945
+    },
+    {
+      "folio": "0056",
+      "leaf": 55,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$55/full/1600,/0/default.jpg",
+      "bytes": 286654
+    },
+    {
+      "folio": "0057",
+      "leaf": 56,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$56/full/1600,/0/default.jpg",
+      "bytes": 287015
+    },
+    {
+      "folio": "0058",
+      "leaf": 57,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$57/full/1600,/0/default.jpg",
+      "bytes": 273170
+    },
+    {
+      "folio": "0059",
+      "leaf": 58,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$58/full/1600,/0/default.jpg",
+      "bytes": 285783
+    },
+    {
+      "folio": "0060",
+      "leaf": 59,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$59/full/1600,/0/default.jpg",
+      "bytes": 276205
+    },
+    {
+      "folio": "0061",
+      "leaf": 60,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$60/full/1600,/0/default.jpg",
+      "bytes": 282367
+    },
+    {
+      "folio": "0062",
+      "leaf": 61,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$61/full/1600,/0/default.jpg",
+      "bytes": 275511
+    },
+    {
+      "folio": "0063",
+      "leaf": 62,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$62/full/1600,/0/default.jpg",
+      "bytes": 289990
+    },
+    {
+      "folio": "0064",
+      "leaf": 63,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$63/full/1600,/0/default.jpg",
+      "bytes": 276622
+    },
+    {
+      "folio": "0065",
+      "leaf": 64,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$64/full/1600,/0/default.jpg",
+      "bytes": 294774
+    },
+    {
+      "folio": "0066",
+      "leaf": 65,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$65/full/1600,/0/default.jpg",
+      "bytes": 295525
+    },
+    {
+      "folio": "0067",
+      "leaf": 66,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$66/full/1600,/0/default.jpg",
+      "bytes": 76218
+    },
+    {
+      "folio": "0068",
+      "leaf": 67,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$67/full/1600,/0/default.jpg",
+      "bytes": 188373
+    },
+    {
+      "folio": "0069",
+      "leaf": 68,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$68/full/1600,/0/default.jpg",
+      "bytes": 298143
+    },
+    {
+      "folio": "0070",
+      "leaf": 69,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$69/full/1600,/0/default.jpg",
+      "bytes": 292140
+    },
+    {
+      "folio": "0071",
+      "leaf": 70,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$70/full/1600,/0/default.jpg",
+      "bytes": 307009
+    },
+    {
+      "folio": "0072",
+      "leaf": 71,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$71/full/1600,/0/default.jpg",
+      "bytes": 298988
+    },
+    {
+      "folio": "0073",
+      "leaf": 72,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$72/full/1600,/0/default.jpg",
+      "bytes": 310801
+    },
+    {
+      "folio": "0074",
+      "leaf": 73,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$73/full/1600,/0/default.jpg",
+      "bytes": 266972
+    },
+    {
+      "folio": "0075",
+      "leaf": 74,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$74/full/1600,/0/default.jpg",
+      "bytes": 217599
+    },
+    {
+      "folio": "0076",
+      "leaf": 75,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$75/full/1600,/0/default.jpg",
+      "bytes": 290090
+    },
+    {
+      "folio": "0077",
+      "leaf": 76,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$76/full/1600,/0/default.jpg",
+      "bytes": 290710
+    },
+    {
+      "folio": "0078",
+      "leaf": 77,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$77/full/1600,/0/default.jpg",
+      "bytes": 293518
+    },
+    {
+      "folio": "0079",
+      "leaf": 78,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$78/full/1600,/0/default.jpg",
+      "bytes": 300942
+    },
+    {
+      "folio": "0080",
+      "leaf": 79,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$79/full/1600,/0/default.jpg",
+      "bytes": 289944
+    },
+    {
+      "folio": "0081",
+      "leaf": 80,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$80/full/1600,/0/default.jpg",
+      "bytes": 307286
+    },
+    {
+      "folio": "0082",
+      "leaf": 81,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$81/full/1600,/0/default.jpg",
+      "bytes": 296152
+    },
+    {
+      "folio": "0083",
+      "leaf": 82,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$82/full/1600,/0/default.jpg",
+      "bytes": 306826
+    },
+    {
+      "folio": "0084",
+      "leaf": 83,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$83/full/1600,/0/default.jpg",
+      "bytes": 219328
+    },
+    {
+      "folio": "0085",
+      "leaf": 84,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$84/full/1600,/0/default.jpg",
+      "bytes": 283413
+    },
+    {
+      "folio": "0086",
+      "leaf": 85,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$85/full/1600,/0/default.jpg",
+      "bytes": 287522
+    },
+    {
+      "folio": "0087",
+      "leaf": 86,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$86/full/1600,/0/default.jpg",
+      "bytes": 296289
+    },
+    {
+      "folio": "0088",
+      "leaf": 87,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$87/full/1600,/0/default.jpg",
+      "bytes": 287121
+    },
+    {
+      "folio": "0089",
+      "leaf": 88,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$88/full/1600,/0/default.jpg",
+      "bytes": 287317
+    },
+    {
+      "folio": "0090",
+      "leaf": 89,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$89/full/1600,/0/default.jpg",
+      "bytes": 278068
+    },
+    {
+      "folio": "0091",
+      "leaf": 90,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$90/full/1600,/0/default.jpg",
+      "bytes": 304895
+    },
+    {
+      "folio": "0092",
+      "leaf": 91,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$91/full/1600,/0/default.jpg",
+      "bytes": 281513
+    },
+    {
+      "folio": "0093",
+      "leaf": 92,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$92/full/1600,/0/default.jpg",
+      "bytes": 288895
+    },
+    {
+      "folio": "0094",
+      "leaf": 93,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$93/full/1600,/0/default.jpg",
+      "bytes": 290052
+    },
+    {
+      "folio": "0095",
+      "leaf": 94,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$94/full/1600,/0/default.jpg",
+      "bytes": 288966
+    },
+    {
+      "folio": "0096",
+      "leaf": 95,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$95/full/1600,/0/default.jpg",
+      "bytes": 276554
+    },
+    {
+      "folio": "0097",
+      "leaf": 96,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$96/full/1600,/0/default.jpg",
+      "bytes": 293147
+    },
+    {
+      "folio": "0098",
+      "leaf": 97,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$97/full/1600,/0/default.jpg",
+      "bytes": 316100
+    },
+    {
+      "folio": "0099",
+      "leaf": 98,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$98/full/1600,/0/default.jpg",
+      "bytes": 300335
+    },
+    {
+      "folio": "0100",
+      "leaf": 99,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$99/full/1600,/0/default.jpg",
+      "bytes": 304513
+    },
+    {
+      "folio": "0101",
+      "leaf": 100,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$100/full/1600,/0/default.jpg",
+      "bytes": 278919
+    },
+    {
+      "folio": "0102",
+      "leaf": 101,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$101/full/1600,/0/default.jpg",
+      "bytes": 290617
+    },
+    {
+      "folio": "0103",
+      "leaf": 102,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$102/full/1600,/0/default.jpg",
+      "bytes": 291843
+    },
+    {
+      "folio": "0104",
+      "leaf": 103,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$103/full/1600,/0/default.jpg",
+      "bytes": 117442
+    },
+    {
+      "folio": "0105",
+      "leaf": 104,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$104/full/1600,/0/default.jpg",
+      "bytes": 219185
+    },
+    {
+      "folio": "0106",
+      "leaf": 105,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$105/full/1600,/0/default.jpg",
+      "bytes": 291941
+    },
+    {
+      "folio": "0107",
+      "leaf": 106,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$106/full/1600,/0/default.jpg",
+      "bytes": 302794
+    },
+    {
+      "folio": "0108",
+      "leaf": 107,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$107/full/1600,/0/default.jpg",
+      "bytes": 292809
+    },
+    {
+      "folio": "0109",
+      "leaf": 108,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$108/full/1600,/0/default.jpg",
+      "bytes": 298283
+    },
+    {
+      "folio": "0110",
+      "leaf": 109,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$109/full/1600,/0/default.jpg",
+      "bytes": 303707
+    },
+    {
+      "folio": "0111",
+      "leaf": 110,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$110/full/1600,/0/default.jpg",
+      "bytes": 311372
+    },
+    {
+      "folio": "0112",
+      "leaf": 111,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$111/full/1600,/0/default.jpg",
+      "bytes": 290392
+    },
+    {
+      "folio": "0113",
+      "leaf": 112,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$112/full/1600,/0/default.jpg",
+      "bytes": 303318
+    },
+    {
+      "folio": "0114",
+      "leaf": 113,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$113/full/1600,/0/default.jpg",
+      "bytes": 284622
+    },
+    {
+      "folio": "0115",
+      "leaf": 114,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$114/full/1600,/0/default.jpg",
+      "bytes": 298608
+    },
+    {
+      "folio": "0116",
+      "leaf": 115,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$115/full/1600,/0/default.jpg",
+      "bytes": 285137
+    },
+    {
+      "folio": "0117",
+      "leaf": 116,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$116/full/1600,/0/default.jpg",
+      "bytes": 264958
+    },
+    {
+      "folio": "0118",
+      "leaf": 117,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$117/full/1600,/0/default.jpg",
+      "bytes": 290395
+    },
+    {
+      "folio": "0119",
+      "leaf": 118,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$118/full/1600,/0/default.jpg",
+      "bytes": 289971
+    },
+    {
+      "folio": "0120",
+      "leaf": 119,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$119/full/1600,/0/default.jpg",
+      "bytes": 296881
+    },
+    {
+      "folio": "0121",
+      "leaf": 120,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$120/full/1600,/0/default.jpg",
+      "bytes": 81449
+    },
+    {
+      "folio": "0122",
+      "leaf": 121,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$121/full/1600,/0/default.jpg",
+      "bytes": 178734
+    },
+    {
+      "folio": "0123",
+      "leaf": 122,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$122/full/1600,/0/default.jpg",
+      "bytes": 270375
+    },
+    {
+      "folio": "0124",
+      "leaf": 123,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$123/full/1600,/0/default.jpg",
+      "bytes": 281964
+    },
+    {
+      "folio": "0125",
+      "leaf": 124,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$124/full/1600,/0/default.jpg",
+      "bytes": 285704
+    },
+    {
+      "folio": "0126",
+      "leaf": 125,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$125/full/1600,/0/default.jpg",
+      "bytes": 268109
+    },
+    {
+      "folio": "0127",
+      "leaf": 126,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$126/full/1600,/0/default.jpg",
+      "bytes": 285314
+    },
+    {
+      "folio": "0128",
+      "leaf": 127,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$127/full/1600,/0/default.jpg",
+      "bytes": 276189
+    },
+    {
+      "folio": "0129",
+      "leaf": 128,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$128/full/1600,/0/default.jpg",
+      "bytes": 283561
+    },
+    {
+      "folio": "0130",
+      "leaf": 129,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$129/full/1600,/0/default.jpg",
+      "bytes": 281419
+    },
+    {
+      "folio": "0131",
+      "leaf": 130,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$130/full/1600,/0/default.jpg",
+      "bytes": 290626
+    },
+    {
+      "folio": "0132",
+      "leaf": 131,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$131/full/1600,/0/default.jpg",
+      "bytes": 281945
+    },
+    {
+      "folio": "0133",
+      "leaf": 132,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$132/full/1600,/0/default.jpg",
+      "bytes": 281593
+    },
+    {
+      "folio": "0134",
+      "leaf": 133,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$133/full/1600,/0/default.jpg",
+      "bytes": 280556
+    },
+    {
+      "folio": "0135",
+      "leaf": 134,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$134/full/1600,/0/default.jpg",
+      "bytes": 294308
+    },
+    {
+      "folio": "0136",
+      "leaf": 135,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$135/full/1600,/0/default.jpg",
+      "bytes": 291591
+    },
+    {
+      "folio": "0137",
+      "leaf": 136,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$136/full/1600,/0/default.jpg",
+      "bytes": 288786
+    },
+    {
+      "folio": "0138",
+      "leaf": 137,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$137/full/1600,/0/default.jpg",
+      "bytes": 288995
+    },
+    {
+      "folio": "0139",
+      "leaf": 138,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$138/full/1600,/0/default.jpg",
+      "bytes": 277414
+    },
+    {
+      "folio": "0140",
+      "leaf": 139,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$139/full/1600,/0/default.jpg",
+      "bytes": 268619
+    },
+    {
+      "folio": "0141",
+      "leaf": 140,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$140/full/1600,/0/default.jpg",
+      "bytes": 289853
+    },
+    {
+      "folio": "0142",
+      "leaf": 141,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$141/full/1600,/0/default.jpg",
+      "bytes": 275463
+    },
+    {
+      "folio": "0143",
+      "leaf": 142,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$142/full/1600,/0/default.jpg",
+      "bytes": 137211
+    },
+    {
+      "folio": "0144",
+      "leaf": 143,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$143/full/1600,/0/default.jpg",
+      "bytes": 209962
+    },
+    {
+      "folio": "0145",
+      "leaf": 144,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$144/full/1600,/0/default.jpg",
+      "bytes": 296609
+    },
+    {
+      "folio": "0146",
+      "leaf": 145,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$145/full/1600,/0/default.jpg",
+      "bytes": 295038
+    },
+    {
+      "folio": "0147",
+      "leaf": 146,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$146/full/1600,/0/default.jpg",
+      "bytes": 291560
+    },
+    {
+      "folio": "0148",
+      "leaf": 147,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$147/full/1600,/0/default.jpg",
+      "bytes": 302986
+    },
+    {
+      "folio": "0149",
+      "leaf": 148,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$148/full/1600,/0/default.jpg",
+      "bytes": 293693
+    },
+    {
+      "folio": "0150",
+      "leaf": 149,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$149/full/1600,/0/default.jpg",
+      "bytes": 289730
+    },
+    {
+      "folio": "0151",
+      "leaf": 150,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$150/full/1600,/0/default.jpg",
+      "bytes": 296600
+    },
+    {
+      "folio": "0152",
+      "leaf": 151,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$151/full/1600,/0/default.jpg",
+      "bytes": 289555
+    },
+    {
+      "folio": "0153",
+      "leaf": 152,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$152/full/1600,/0/default.jpg",
+      "bytes": 291109
+    },
+    {
+      "folio": "0154",
+      "leaf": 153,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$153/full/1600,/0/default.jpg",
+      "bytes": 299303
+    },
+    {
+      "folio": "0155",
+      "leaf": 154,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$154/full/1600,/0/default.jpg",
+      "bytes": 151359
+    },
+    {
+      "folio": "0156",
+      "leaf": 155,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$155/full/1600,/0/default.jpg",
+      "bytes": 220226
+    },
+    {
+      "folio": "0157",
+      "leaf": 156,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$156/full/1600,/0/default.jpg",
+      "bytes": 301381
+    },
+    {
+      "folio": "0158",
+      "leaf": 157,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$157/full/1600,/0/default.jpg",
+      "bytes": 299627
+    },
+    {
+      "folio": "0159",
+      "leaf": 158,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$158/full/1600,/0/default.jpg",
+      "bytes": 293874
+    },
+    {
+      "folio": "0160",
+      "leaf": 159,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$159/full/1600,/0/default.jpg",
+      "bytes": 282149
+    },
+    {
+      "folio": "0161",
+      "leaf": 160,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$160/full/1600,/0/default.jpg",
+      "bytes": 287832
+    },
+    {
+      "folio": "0162",
+      "leaf": 161,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$161/full/1600,/0/default.jpg",
+      "bytes": 284973
+    },
+    {
+      "folio": "0163",
+      "leaf": 162,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$162/full/1600,/0/default.jpg",
+      "bytes": 304868
+    },
+    {
+      "folio": "0164",
+      "leaf": 163,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$163/full/1600,/0/default.jpg",
+      "bytes": 297500
+    },
+    {
+      "folio": "0165",
+      "leaf": 164,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$164/full/1600,/0/default.jpg",
+      "bytes": 303655
+    },
+    {
+      "folio": "0166",
+      "leaf": 165,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$165/full/1600,/0/default.jpg",
+      "bytes": 290967
+    },
+    {
+      "folio": "0167",
+      "leaf": 166,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$166/full/1600,/0/default.jpg",
+      "bytes": 288886
+    },
+    {
+      "folio": "0168",
+      "leaf": 167,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$167/full/1600,/0/default.jpg",
+      "bytes": 277095
+    },
+    {
+      "folio": "0169",
+      "leaf": 168,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$168/full/1600,/0/default.jpg",
+      "bytes": 281066
+    },
+    {
+      "folio": "0170",
+      "leaf": 169,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$169/full/1600,/0/default.jpg",
+      "bytes": 289292
+    },
+    {
+      "folio": "0171",
+      "leaf": 170,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$170/full/1600,/0/default.jpg",
+      "bytes": 278843
+    },
+    {
+      "folio": "0172",
+      "leaf": 171,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$171/full/1600,/0/default.jpg",
+      "bytes": 123165
+    },
+    {
+      "folio": "0173",
+      "leaf": 172,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$172/full/1600,/0/default.jpg",
+      "bytes": 196813
+    },
+    {
+      "folio": "0174",
+      "leaf": 173,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$173/full/1600,/0/default.jpg",
+      "bytes": 282133
+    },
+    {
+      "folio": "0175",
+      "leaf": 174,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$174/full/1600,/0/default.jpg",
+      "bytes": 307285
+    },
+    {
+      "folio": "0176",
+      "leaf": 175,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$175/full/1600,/0/default.jpg",
+      "bytes": 296352
+    },
+    {
+      "folio": "0177",
+      "leaf": 176,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$176/full/1600,/0/default.jpg",
+      "bytes": 305682
+    },
+    {
+      "folio": "0178",
+      "leaf": 177,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$177/full/1600,/0/default.jpg",
+      "bytes": 281434
+    },
+    {
+      "folio": "0179",
+      "leaf": 178,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$178/full/1600,/0/default.jpg",
+      "bytes": 291954
+    },
+    {
+      "folio": "0180",
+      "leaf": 179,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$179/full/1600,/0/default.jpg",
+      "bytes": 288507
+    },
+    {
+      "folio": "0181",
+      "leaf": 180,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$180/full/1600,/0/default.jpg",
+      "bytes": 286595
+    },
+    {
+      "folio": "0182",
+      "leaf": 181,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$181/full/1600,/0/default.jpg",
+      "bytes": 285710
+    },
+    {
+      "folio": "0183",
+      "leaf": 182,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$182/full/1600,/0/default.jpg",
+      "bytes": 296958
+    },
+    {
+      "folio": "0184",
+      "leaf": 183,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$183/full/1600,/0/default.jpg",
+      "bytes": 280405
+    },
+    {
+      "folio": "0185",
+      "leaf": 184,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$184/full/1600,/0/default.jpg",
+      "bytes": 288314
+    },
+    {
+      "folio": "0186",
+      "leaf": 185,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$185/full/1600,/0/default.jpg",
+      "bytes": 276137
+    },
+    {
+      "folio": "0187",
+      "leaf": 186,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$186/full/1600,/0/default.jpg",
+      "bytes": 284554
+    },
+    {
+      "folio": "0188",
+      "leaf": 187,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$187/full/1600,/0/default.jpg",
+      "bytes": 288740
+    },
+    {
+      "folio": "0189",
+      "leaf": 188,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$188/full/1600,/0/default.jpg",
+      "bytes": 298580
+    },
+    {
+      "folio": "0190",
+      "leaf": 189,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$189/full/1600,/0/default.jpg",
+      "bytes": 284363
+    },
+    {
+      "folio": "0191",
+      "leaf": 190,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$190/full/1600,/0/default.jpg",
+      "bytes": 287600
+    },
+    {
+      "folio": "0192",
+      "leaf": 191,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$191/full/1600,/0/default.jpg",
+      "bytes": 233075
+    },
+    {
+      "folio": "0193",
+      "leaf": 192,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$192/full/1600,/0/default.jpg",
+      "bytes": 219090
+    },
+    {
+      "folio": "0194",
+      "leaf": 193,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$193/full/1600,/0/default.jpg",
+      "bytes": 292276
+    },
+    {
+      "folio": "0195",
+      "leaf": 194,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$194/full/1600,/0/default.jpg",
+      "bytes": 279401
+    },
+    {
+      "folio": "0196",
+      "leaf": 195,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$195/full/1600,/0/default.jpg",
+      "bytes": 279112
+    },
+    {
+      "folio": "0197",
+      "leaf": 196,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$196/full/1600,/0/default.jpg",
+      "bytes": 280828
+    },
+    {
+      "folio": "0198",
+      "leaf": 197,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$197/full/1600,/0/default.jpg",
+      "bytes": 272673
+    },
+    {
+      "folio": "0199",
+      "leaf": 198,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$198/full/1600,/0/default.jpg",
+      "bytes": 283081
+    },
+    {
+      "folio": "0200",
+      "leaf": 199,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$199/full/1600,/0/default.jpg",
+      "bytes": 279668
+    },
+    {
+      "folio": "0201",
+      "leaf": 200,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$200/full/1600,/0/default.jpg",
+      "bytes": 289696
+    },
+    {
+      "folio": "0202",
+      "leaf": 201,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$201/full/1600,/0/default.jpg",
+      "bytes": 271846
+    },
+    {
+      "folio": "0203",
+      "leaf": 202,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$202/full/1600,/0/default.jpg",
+      "bytes": 280228
+    },
+    {
+      "folio": "0204",
+      "leaf": 203,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$203/full/1600,/0/default.jpg",
+      "bytes": 275662
+    },
+    {
+      "folio": "0205",
+      "leaf": 204,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$204/full/1600,/0/default.jpg",
+      "bytes": 277340
+    },
+    {
+      "folio": "0206",
+      "leaf": 205,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$205/full/1600,/0/default.jpg",
+      "bytes": 281792
+    },
+    {
+      "folio": "0207",
+      "leaf": 206,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$206/full/1600,/0/default.jpg",
+      "bytes": 281722
+    },
+    {
+      "folio": "0208",
+      "leaf": 207,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$207/full/1600,/0/default.jpg",
+      "bytes": 277817
+    },
+    {
+      "folio": "0209",
+      "leaf": 208,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$208/full/1600,/0/default.jpg",
+      "bytes": 275155
+    },
+    {
+      "folio": "0210",
+      "leaf": 209,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$209/full/1600,/0/default.jpg",
+      "bytes": 273532
+    },
+    {
+      "folio": "0211",
+      "leaf": 210,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$210/full/1600,/0/default.jpg",
+      "bytes": 286876
+    },
+    {
+      "folio": "0212",
+      "leaf": 211,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$211/full/1600,/0/default.jpg",
+      "bytes": 269937
+    },
+    {
+      "folio": "0213",
+      "leaf": 212,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$212/full/1600,/0/default.jpg",
+      "bytes": 284250
+    },
+    {
+      "folio": "0214",
+      "leaf": 213,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$213/full/1600,/0/default.jpg",
+      "bytes": 294140
+    },
+    {
+      "folio": "0215",
+      "leaf": 214,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$214/full/1600,/0/default.jpg",
+      "bytes": 232168
+    },
+    {
+      "folio": "0216",
+      "leaf": 215,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$215/full/1600,/0/default.jpg",
+      "bytes": 224231
+    },
+    {
+      "folio": "0217",
+      "leaf": 216,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$216/full/1600,/0/default.jpg",
+      "bytes": 287495
+    },
+    {
+      "folio": "0218",
+      "leaf": 217,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$217/full/1600,/0/default.jpg",
+      "bytes": 296826
+    },
+    {
+      "folio": "0219",
+      "leaf": 218,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$218/full/1600,/0/default.jpg",
+      "bytes": 293318
+    },
+    {
+      "folio": "0220",
+      "leaf": 219,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$219/full/1600,/0/default.jpg",
+      "bytes": 290065
+    },
+    {
+      "folio": "0221",
+      "leaf": 220,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$220/full/1600,/0/default.jpg",
+      "bytes": 295256
+    },
+    {
+      "folio": "0222",
+      "leaf": 221,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$221/full/1600,/0/default.jpg",
+      "bytes": 288725
+    },
+    {
+      "folio": "0223",
+      "leaf": 222,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$222/full/1600,/0/default.jpg",
+      "bytes": 283986
+    },
+    {
+      "folio": "0224",
+      "leaf": 223,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$223/full/1600,/0/default.jpg",
+      "bytes": 289403
+    },
+    {
+      "folio": "0225",
+      "leaf": 224,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$224/full/1600,/0/default.jpg",
+      "bytes": 284178
+    },
+    {
+      "folio": "0226",
+      "leaf": 225,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$225/full/1600,/0/default.jpg",
+      "bytes": 294692
+    },
+    {
+      "folio": "0227",
+      "leaf": 226,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$226/full/1600,/0/default.jpg",
+      "bytes": 288630
+    },
+    {
+      "folio": "0228",
+      "leaf": 227,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$227/full/1600,/0/default.jpg",
+      "bytes": 263555
+    },
+    {
+      "folio": "0229",
+      "leaf": 228,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$228/full/1600,/0/default.jpg",
+      "bytes": 295705
+    },
+    {
+      "folio": "0230",
+      "leaf": 229,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$229/full/1600,/0/default.jpg",
+      "bytes": 287237
+    },
+    {
+      "folio": "0231",
+      "leaf": 230,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$230/full/1600,/0/default.jpg",
+      "bytes": 284283
+    },
+    {
+      "folio": "0232",
+      "leaf": 231,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$231/full/1600,/0/default.jpg",
+      "bytes": 257715
+    },
+    {
+      "folio": "0233",
+      "leaf": 232,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$232/full/1600,/0/default.jpg",
+      "bytes": 286503
+    },
+    {
+      "folio": "0234",
+      "leaf": 233,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$233/full/1600,/0/default.jpg",
+      "bytes": 279539
+    },
+    {
+      "folio": "0235",
+      "leaf": 234,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$234/full/1600,/0/default.jpg",
+      "bytes": 283731
+    },
+    {
+      "folio": "0236",
+      "leaf": 235,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$235/full/1600,/0/default.jpg",
+      "bytes": 274031
+    },
+    {
+      "folio": "0237",
+      "leaf": 236,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$236/full/1600,/0/default.jpg",
+      "bytes": 275546
+    },
+    {
+      "folio": "0238",
+      "leaf": 237,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$237/full/1600,/0/default.jpg",
+      "bytes": 277507
+    },
+    {
+      "folio": "0239",
+      "leaf": 238,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$238/full/1600,/0/default.jpg",
+      "bytes": 269227
+    },
+    {
+      "folio": "0240",
+      "leaf": 239,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$239/full/1600,/0/default.jpg",
+      "bytes": 264461
+    },
+    {
+      "folio": "0241",
+      "leaf": 240,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$240/full/1600,/0/default.jpg",
+      "bytes": 284066
+    },
+    {
+      "folio": "0242",
+      "leaf": 241,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$241/full/1600,/0/default.jpg",
+      "bytes": 273647
+    },
+    {
+      "folio": "0243",
+      "leaf": 242,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$242/full/1600,/0/default.jpg",
+      "bytes": 212776
+    },
+    {
+      "folio": "0244",
+      "leaf": 243,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$243/full/1600,/0/default.jpg",
+      "bytes": 213236
+    },
+    {
+      "folio": "0245",
+      "leaf": 244,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$244/full/1600,/0/default.jpg",
+      "bytes": 279885
+    },
+    {
+      "folio": "0246",
+      "leaf": 245,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$245/full/1600,/0/default.jpg",
+      "bytes": 269971
+    },
+    {
+      "folio": "0247",
+      "leaf": 246,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$246/full/1600,/0/default.jpg",
+      "bytes": 275262
+    },
+    {
+      "folio": "0248",
+      "leaf": 247,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$247/full/1600,/0/default.jpg",
+      "bytes": 277447
+    },
+    {
+      "folio": "0249",
+      "leaf": 248,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$248/full/1600,/0/default.jpg",
+      "bytes": 276596
+    },
+    {
+      "folio": "0250",
+      "leaf": 249,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$249/full/1600,/0/default.jpg",
+      "bytes": 273748
+    },
+    {
+      "folio": "0251",
+      "leaf": 250,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$250/full/1600,/0/default.jpg",
+      "bytes": 275321
+    },
+    {
+      "folio": "0252",
+      "leaf": 251,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$251/full/1600,/0/default.jpg",
+      "bytes": 266089
+    },
+    {
+      "folio": "0253",
+      "leaf": 252,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$252/full/1600,/0/default.jpg",
+      "bytes": 295615
+    },
+    {
+      "folio": "0254",
+      "leaf": 253,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$253/full/1600,/0/default.jpg",
+      "bytes": 278491
+    },
+    {
+      "folio": "0255",
+      "leaf": 254,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$254/full/1600,/0/default.jpg",
+      "bytes": 295641
+    },
+    {
+      "folio": "0256",
+      "leaf": 255,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$255/full/1600,/0/default.jpg",
+      "bytes": 277629
+    },
+    {
+      "folio": "0257",
+      "leaf": 256,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$256/full/1600,/0/default.jpg",
+      "bytes": 211234
+    },
+    {
+      "folio": "0258",
+      "leaf": 257,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$257/full/1600,/0/default.jpg",
+      "bytes": 212631
+    },
+    {
+      "folio": "0259",
+      "leaf": 258,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$258/full/1600,/0/default.jpg",
+      "bytes": 297107
+    },
+    {
+      "folio": "0260",
+      "leaf": 259,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$259/full/1600,/0/default.jpg",
+      "bytes": 271380
+    },
+    {
+      "folio": "0261",
+      "leaf": 260,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$260/full/1600,/0/default.jpg",
+      "bytes": 279202
+    },
+    {
+      "folio": "0262",
+      "leaf": 261,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$261/full/1600,/0/default.jpg",
+      "bytes": 263606
+    },
+    {
+      "folio": "0263",
+      "leaf": 262,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$262/full/1600,/0/default.jpg",
+      "bytes": 276724
+    },
+    {
+      "folio": "0264",
+      "leaf": 263,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$263/full/1600,/0/default.jpg",
+      "bytes": 280683
+    },
+    {
+      "folio": "0265",
+      "leaf": 264,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$264/full/1600,/0/default.jpg",
+      "bytes": 295006
+    },
+    {
+      "folio": "0266",
+      "leaf": 265,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$265/full/1600,/0/default.jpg",
+      "bytes": 262861
+    },
+    {
+      "folio": "0267",
+      "leaf": 266,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$266/full/1600,/0/default.jpg",
+      "bytes": 284429
+    },
+    {
+      "folio": "0268",
+      "leaf": 267,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$267/full/1600,/0/default.jpg",
+      "bytes": 277298
+    },
+    {
+      "folio": "0269",
+      "leaf": 268,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$268/full/1600,/0/default.jpg",
+      "bytes": 302902
+    },
+    {
+      "folio": "0270",
+      "leaf": 269,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$269/full/1600,/0/default.jpg",
+      "bytes": 275568
+    },
+    {
+      "folio": "0271",
+      "leaf": 270,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$270/full/1600,/0/default.jpg",
+      "bytes": 279940
+    },
+    {
+      "folio": "0272",
+      "leaf": 271,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$271/full/1600,/0/default.jpg",
+      "bytes": 290106
+    },
+    {
+      "folio": "0273",
+      "leaf": 272,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$272/full/1600,/0/default.jpg",
+      "bytes": 288155
+    },
+    {
+      "folio": "0274",
+      "leaf": 273,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$273/full/1600,/0/default.jpg",
+      "bytes": 282905
+    },
+    {
+      "folio": "0275",
+      "leaf": 274,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$274/full/1600,/0/default.jpg",
+      "bytes": 296307
+    },
+    {
+      "folio": "0276",
+      "leaf": 275,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$275/full/1600,/0/default.jpg",
+      "bytes": 280671
+    },
+    {
+      "folio": "0277",
+      "leaf": 276,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$276/full/1600,/0/default.jpg",
+      "bytes": 235132
+    },
+    {
+      "folio": "0278",
+      "leaf": 277,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$277/full/1600,/0/default.jpg",
+      "bytes": 259080
+    },
+    {
+      "folio": "0279",
+      "leaf": 278,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$278/full/1600,/0/default.jpg",
+      "bytes": 409224
+    },
+    {
+      "folio": "0280",
+      "leaf": 279,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$279/full/1600,/0/default.jpg",
+      "bytes": 422802
+    },
+    {
+      "folio": "0281",
+      "leaf": 280,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$280/full/1600,/0/default.jpg",
+      "bytes": 264093
+    },
+    {
+      "folio": "0282",
+      "leaf": 281,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$281/full/1600,/0/default.jpg",
+      "bytes": 303088
+    },
+    {
+      "folio": "0283",
+      "leaf": 282,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$282/full/1600,/0/default.jpg",
+      "bytes": 360358
+    },
+    {
+      "folio": "0284",
+      "leaf": 283,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$283/full/1600,/0/default.jpg",
+      "bytes": 224624
+    },
+    {
+      "folio": "0285",
+      "leaf": 284,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$284/full/1600,/0/default.jpg",
+      "bytes": 233017
+    },
+    {
+      "folio": "0286",
+      "leaf": 285,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$285/full/1600,/0/default.jpg",
+      "bytes": 218093
+    },
+    {
+      "folio": "0287",
+      "leaf": 286,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$286/full/1600,/0/default.jpg",
+      "bytes": 411060
+    },
+    {
+      "folio": "0288",
+      "leaf": 287,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$287/full/1600,/0/default.jpg",
+      "bytes": 301871
+    },
+    {
+      "folio": "0289",
+      "leaf": 288,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$288/full/1600,/0/default.jpg",
+      "bytes": 280638
+    },
+    {
+      "folio": "0290",
+      "leaf": 289,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$289/full/1600,/0/default.jpg",
+      "bytes": 470761
+    },
+    {
+      "folio": "0291",
+      "leaf": 290,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$290/full/1600,/0/default.jpg",
+      "bytes": 309777
+    },
+    {
+      "folio": "0292",
+      "leaf": 291,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$291/full/1600,/0/default.jpg",
+      "bytes": 125493
+    },
+    {
+      "folio": "0293",
+      "leaf": 292,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$292/full/1600,/0/default.jpg",
+      "bytes": 195372
+    },
+    {
+      "folio": "0294",
+      "leaf": 293,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$293/full/1600,/0/default.jpg",
+      "bytes": 70794
+    },
+    {
+      "folio": "0295",
+      "leaf": 294,
+      "url": "https://iiif.archive.org/iiif/scienceandhypoth00poinuoft$294/full/1600,/0/default.jpg",
+      "bytes": 2256184
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+:folio: 0164
+:page: 131
+:kind: body
+
+Folio 0164 Notes (p. 131)
+=========================
+
+Continuation of *Thermo-dynamics* in Chapter VIII, analysing why Mayer's principle occupies a privileged place among physical laws—comparing it with Newton's law, Kepler's laws, perpetual motion, and Mariotte's law. No footnotes, signature marks, or significant pencil marginalia; a single paragraph spans both page turns.

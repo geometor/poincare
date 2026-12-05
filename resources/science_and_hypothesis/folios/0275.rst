@@ -1,0 +1,33 @@
+:folio: 0275
+:page: 242
+:book: science_and_hypothesis
+:unit: part_04/ch_13
+:section: Chapter XIII: Electro-dynamics
+:title: Page 242 (Chapter XIII)
+:language: en
+:kind: body
+:status: transcribed
+
+On the other hand, it is also admitted that in an electrolyte the
+electricity is carried by the ions in motion. The current in an
+electrolyte would therefore also be a current of convection; but it acts
+on the magnetic needle. And in the same way for cathodic rays; Crooks
+attributed these rays to very subtle matter charged with negative
+electricity and moving with very high velocity. He looked upon them, in
+other words, as currents of convection. Now, these cathodic rays are
+deviated by the magnet. In virtue of the principle of action and
+re-action, they should in their turn deviate the magnetic needle. It is
+true that Hertz believed he had proved that the cathodic rays do not
+carry negative electricity, and that they do not act on the magnetic
+needle; but Hertz was wrong. First of all, Perrin succeeded in
+collecting the electricity carried by these rays—electricity of which
+Hertz denied the existence; the German scientist appears to have been
+deceived by the effects due to the action of the X-rays, which were not
+yet discovered. Afterwards, and quite recently, the action of the
+cathodic rays on the magnetic needle has been brought to light. Thus
+all these phenomena looked upon as currents of convection, electric
+sparks, electrolytic currents, cathodic rays, act in the same manner on
+the galvanometer and in conformity to Rowland's law.
+
+VI\. *Lorentz's Theory.*—We need not go much further. According to
+Lorentz's theory, currents

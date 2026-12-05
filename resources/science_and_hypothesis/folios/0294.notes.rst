@@ -1,0 +1,8 @@
+:folio: 0294
+:page: library_pocket
+:kind: archive_boilerplate
+
+Folio 0294 Notes (Library Pocket)
+=================================
+
+Archival scan ``0294.png`` (leaf n293): rear paste-down library circulation slip pocket stamped *University of Toronto Library*, bearing typed catalog header ``Q 175 P75 — Poincaré, Henri, Science and hypothesis.`` and top date stamp ``JUL 8 1968``.

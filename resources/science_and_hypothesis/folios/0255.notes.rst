@@ -1,0 +1,8 @@
+:folio: 0255
+:page: 222
+:kind: body
+
+Folio 0255 Notes (p. 222)
+=========================
+
+Continues *The Mechanical Explanation of Physical Phenomena.*, applying Lagrange's criterion to Maxwell's electro-magnetic field (identifying electro-static energy as :math:`U` and electro-dynamic energy as :math:`T`, set in upright roman in print) and illustrating non-uniqueness via Fresnel versus Neumann in Optics. Preserves 1905 hyphenated compounds ``electro-magnetic``, ``electro-static``, ``electro-dynamic``, British ``recognised`` and ``polarisation``, capitalised ``Optics``, italic ``*experimentum crucis*``, and verbatim singular verb ``electric phenomena satisfies`` (line 15). Running head ``222  SCIENCE AND HYPOTHESIS.`` omitted; no footnotes, signature marks, or pencil marginalia appear on the scan.

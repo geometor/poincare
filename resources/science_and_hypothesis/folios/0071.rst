@@ -1,0 +1,11 @@
+:folio: 0071
+:page: 38
+:book: science_and_hypothesis
+:unit: part_02/ch_03
+:section: Chapter III: Non-Euclidean Geometries
+:title: Page 38 (Chapter III)
+:language: en
+:kind: body
+:status: transcribed
+
+animals are all in one and the same plane, from which they cannot emerge. Let us further admit that this world is sufficiently distant from other worlds to be withdrawn from their influence, and while we are making these hypotheses it will not cost us much to endow these beings with reasoning power, and to believe them capable of making a geometry. In that case they will certainly attribute to space only two dimensions. But now suppose that these imaginary animals, while remaining without thickness, have the form of a spherical, and not of a plane figure, and are all on the same sphere, from which they cannot escape. What kind of a geometry will they construct? In the first place, it is clear that they will attribute to space only two dimensions. The straight line to them will be the shortest distance from one point on the sphere to another—that is to say, an arc of a great circle. In a word, their geometry will be spherical geometry. What they will call space will be the sphere on which they are confined, and on which take place all the phenomena with which they are acquainted. Their space will therefore be *unbounded*, since on a sphere one may always walk forward without ever being brought to a stop, and yet it will be *finite*; the end will never be found, but the complete tour can be made. Well, Riemann's geometry is spherical geometry extended to three dimensions. To construct it, the German mathematician had first of all to throw overboard, not only Euclid's postulate

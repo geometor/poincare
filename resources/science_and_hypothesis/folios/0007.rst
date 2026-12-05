@@ -1,0 +1,13 @@
+:folio: 0007
+:page: ii
+:book: science_and_hypothesis
+:unit: 
+:section: Half-Title Verso
+:title: Blank Verso of Half-Title (p. [ii])
+:language: en
+:kind: blank
+:status: blank
+
+.. rubric:: Blank Verso (p. [ii])
+
+Intentionally blank verso of the half-title leaf.

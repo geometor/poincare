@@ -1,0 +1,15 @@
+:folio: 0134
+:page: 101
+:book: science_and_hypothesis
+:unit: part_03/ch_06
+:section: Chapter VI: The Classical Mechanics
+:title: Page 101 (Chapter VI)
+:language: en
+:kind: body
+:status: transcribed
+
+acceleration of A, multiplied by the mass of A, is equal to the action of B on A; in the same way the acceleration of B, multiplied by the mass of B, is equal to the reaction of A on B. As, by definition, the action and the reaction are equal, the masses of A and B arc respectively in the inverse ratio of their masses. Thus is the ratio of the two masses defined, and it is for experiment to verify that the ratio is constant.
+
+This would do very well if the two bodies were alone and could be abstracted from the action of the rest of the world; but this is by no means the case. The acceleration of A is not solely due to the action of B, but to that of a multitude of other bodies, C, D, . . . To apply the preceding rule we must decompose the acceleration of A into many components, and find out which of these components is due to the action of B. The decomposition would still be possible if we suppose that the action of C on A is simply added to that of B on A, and that the presence of the body C does not in any way modify the action of B on A, or that the presence of B does not modify the action of C on A; that is, if we admit that any two bodies attract each other, that their mutual action is along their join, and is only dependent on their distance apart; if, in a word, we admit the *hypothesis of central forces*.
+
+We know that to determine the masses of the heavenly bodies we adopt quite a different principle. The law of gravitation teaches us that the

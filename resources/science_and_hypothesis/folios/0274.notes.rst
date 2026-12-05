@@ -1,0 +1,8 @@
+:folio: 0274
+:page: 241
+:kind: body
+
+Folio 0274 Notes (p. 241)
+=========================
+
+Continues Section ``V. Rowland's Experiment.``, recounting Rowland's Berlin and Baltimore rotating-disc experiments, Himstedt's repetition, and electric-spark evidence. Preserves 1905 British spellings (``skilful``, ``recognise``) and Greenstreet's verbatim final phrase ``current of induction`` (for Poincaré's *courant de convection*).

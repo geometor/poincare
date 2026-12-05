@@ -1,0 +1,20 @@
+:type: notes
+:layout: book
+
+.. _science-and-hypothesis-part-03-ch-07-notes:
+.. _science-and-hypothesis-ch-07-notes:
+
+Chapter VII: Relative and Absolute Motion — Scholarly Notes
+===========================================================
+
+.. rubric:: Newton's Bucket, Foucault's Pendulum & Relational Dynamics
+
+1. Epistemological Context
+--------------------------
+
+Chapter VII (*pp. 111–122 / FR pp. 135–147*) directly addresses Isaac Newton's *Principia* scholium on absolute rotation (the rotating bucket and globes) alongside Ernst Mach's relational critique. Poincaré's famous dictum on p. 117 (folio ``0150``)—that *"the earth turns round"* and *"it is more convenient to suppose that the earth turns round"* have the exact same meaning—provoked intense public controversy in France (leading Poincaré to clarify his position in *La Valeur de la Science*, 1905).
+
+2. Synchronized Bilingual Witness
+---------------------------------
+
+Both the 1905 London Greenstreet English text (folios ``0144``–``0155``) and the 1902 Flammarion French text (*Le mouvement relatif et le mouvement absolu*, FR pp. 135–147) are presented in full parallel tracks.

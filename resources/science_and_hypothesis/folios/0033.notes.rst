@@ -1,0 +1,8 @@
+:folio: 0033
+:page: xxviii
+:kind: blank
+
+Folio 0033 Notes (p. xxviii)
+============================
+
+Archival scan ``0033.png`` (leaf n32, p. [xxviii]): blank verso separating the Roman-numbered frontmatter from the start of the main text on p. 1 (``0034.png``).

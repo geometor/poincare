@@ -1,0 +1,8 @@
+:folio: 0029
+:page: xxiv
+:kind: frontmatter
+
+Folio 0029 Notes (p. xxiv)
+==========================
+
+Primary witness scan ``0029.png`` (leaf n28, printed p. xxiv): Author's Preface in the 1905 London Walter Scott edition (trans. W. J. Greenstreet), aligned page-by-page with Internet Archive ``scienceandhypoth00poinuoft``. Contains Footnote 1 citing Édouard Le Roy (*Revue de Métaphysique et de Morale*, 1901), verified on ``0029.png``.

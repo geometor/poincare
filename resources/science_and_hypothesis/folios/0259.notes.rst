@@ -1,0 +1,8 @@
+:folio: 0259
+:page: 226
+:kind: body
+
+Folio 0259 Notes (p. 226)
+=========================
+
+Continuation of Section ``I. Ampère's Theory.`` distinguishing conduction currents (along fixed wire ``AMB``) from convection currents (carried along ``BNA``). The page ends mid-word with ``convec-``, hyphenated across to p. 227; minor stray ink flecks appear after ``open`` (line 7) and in the outer right margin beside line 14.

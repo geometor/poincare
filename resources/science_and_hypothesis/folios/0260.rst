@@ -1,0 +1,34 @@
+:folio: 0260
+:page: 227
+:book: science_and_hypothesis
+:unit: part_04/ch_13
+:section: Chapter XIII: Electro-dynamics
+:title: Page 227 (Chapter XIII)
+:language: en
+:kind: body
+:status: transcribed
+
+tion current is not a "true current," and, for instance, does not act on
+the magnet, there is only the conduction current AMB, which is *open*.
+For example, if we connect by a wire the poles of a Holtz machine, the
+charged rotating disc transfers the electricity by convection from one
+pole to the other, and it returns to the first pole by conduction
+through the wire. But currents of this kind are very difficult to
+produce with appreciable intensity; in fact, with the means at Ampère's
+disposal we may almost say it was impossible.
+
+To sum up, Ampère could conceive of the existence of two kinds of open
+currents, but he could experiment on neither, because they were not
+strong enough, or because their duration was too short. Experiment
+therefore could only show him the action of a closed current on a closed
+current—or more accurately, the action of a closed current on a portion
+of current, because a current can be made to describe a *closed*
+circuit, of which part may be in motion and the other part fixed. The
+displacements of the moving part may be studied under the action of
+another closed current. On the other hand, Ampère had no means of
+studying the action of an open current either on a closed or on another
+open current.
+
+1\. *The Case of Closed Currents.*—In the case of the mutual action of
+two closed currents, experiment revealed to Ampère remarkably simple
+laws. The following will be useful to us in the sequel:—

@@ -1,0 +1,13 @@
+:folio: 0147
+:page: 114
+:book: science_and_hypothesis
+:unit: part_03/ch_07
+:section: Chapter VII: Relative and Absolute Motion
+:title: Page 114 (Chapter VII)
+:language: en
+:kind: body
+:status: transcribed
+
+of any external force, the train has experienced an external impact. There can be nothing paradoxical in the relative motion of two bodies being disturbed when the motion of one or the other is modified by an external cause. Nor need I dwell on the case of relative motion referring to axes which rotate uniformly. If the sky were for ever covered with clouds, and if we had no means of observing the stars, we might, nevertheless, conclude that the earth turns round. We should be warned of this fact by the flattening at the poles, or by the experiment of Foucault's pendulum. And yet, would there in this case be any meaning in saying that the earth turns round? If there is no absolute space, can a thing turn without turning with respect to something; and, on the other hand, how can we admit Newton's conclusion and believe in absolute space? But it is not sufficient to state that all possible solutions are equally unpleasant to us. We must analyse in each case the reason of our dislike, in order to make our choice with the knowledge of the cause. The long discussion which follows must, therefore, be excused.
+
+Let us resume our imaginary story. Thick clouds hide the stars from men who cannot observe them, and even are ignorant of their existence. How will those men know that the earth turns round? No doubt, for a longer period than did our ancestors, they will regard the soil on which they stand as fixed and immovable! They will

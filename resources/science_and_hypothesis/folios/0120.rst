@@ -1,0 +1,11 @@
+:folio: 0120
+:page: 87
+:book: science_and_hypothesis
+:unit: part_02/ch_05
+:section: Chapter V: Experiment and Geometry
+:title: Page 87 (Chapter V)
+:language: en
+:kind: body
+:status: transcribed
+
+each point a class. Yet it may be said that what we get from this experiment is not the point, but the class of changes, or, better still, the corresponding class of muscular sensations. Thus, when we say that space has three dimensions, we merely mean that the aggregate of these classes appears to us with the characteristics of a physical continuum of three dimensions. Then if, instead of defining the points in space with the aid of the first finger, I use, for example, another finger, would the results be the same? That is by no means *à priori* evident. But, as we have seen, experiment has shown us that all our criteria are in agreement, and this enables us to answer in the affirmative. If we recur to what we have called displacements, the aggregate of which forms, as we have seen, a group, we shall be brought to distinguish those in which a finger does not move; and by what has preceded, those are the displacements which characterise a point in space, and their aggregate will form a sub-group of our group. To each sub-group of this kind, then, will correspond a point in space. We might be tempted to conclude that experiment has taught us the number of dimensions of space; but in reality our experiments have referred not to space, but to our body and its relations with neighbouring objects. What is more, our experiments are exceeding crude. In our mind the latent idea of a certain number of groups pre-existed; these are the groups with which Lie's theory is

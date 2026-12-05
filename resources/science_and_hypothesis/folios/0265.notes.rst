@@ -1,0 +1,8 @@
+:folio: 0265
+:page: 232
+:kind: body
+
+Folio 0265 Notes (p. 232)
+=========================
+
+Concludes subsection ``3. Continuous Rotations.`` (with *vice versâ* carrying a circumflex) and opens subsection ``4. Mutual Action of Two Open Currents.`` (italic numeral ``4.``), presenting Ampère's two unconscious hypotheses on elements of current acting along their *join*. Minor ink fleck appears above ``nor`` near the bottom right.

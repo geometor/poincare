@@ -1,0 +1,14 @@
+:folio: 0234
+:page: 201
+:book: science_and_hypothesis
+:unit: part_04/ch_11
+:section: Chapter XI: The Calculus of Probabilities
+:title: Page 201 (Chapter XI)
+:language: en
+:kind: body
+:status: transcribed
+
+in a straight line. We might admit that they were irregularly distributed. But it seems to us that there is no sufficient reason for the unknown cause that gave them birth to have acted along a curve so regular and yet so complicated, which would appear to have been expressly chosen so that the distribution at the present day would not be uniform.
+
+IV\. *Rouge et Noir.*—The questions raised by games of chance, such as roulette, are, fundamentally, quite analogous to those we have just treated. For example, a wheel is divided into thirty-seven equal compartments, alternately red and black. A ball is spun round the wheel, and after having moved round a number of times, it stops in front of one of these sub-divisions. The probability that the division is red is obviously :math:`\frac{1}{2}`. 
+The needle describes an angle :math:`\theta`, including several complete revolutions. I do not know what is the probability that the ball is spun with such a force that this angle should lie between :math:`\theta` and :math:`\theta + d\theta`, but I can make a convention. I can suppose that this probability is :math:`\phi(\theta)d\theta`. As for the function :math:`\phi(\theta)`, I can choose it in an entirely arbitrary manner. I have nothing to guide me in my choice, but I am naturally induced to suppose the function to be continuous. Let :math:`\epsilon` be a length (measured on the circumference of the circle of radius unity) of each red and black compartment. We have to calculate the integral of :math:`\phi(\theta)d\theta`, extending it on the one hand to all the red, and on the other hand to all

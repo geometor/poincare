@@ -1,0 +1,8 @@
+:folio: 0266
+:page: 233
+:kind: body
+
+Folio 0266 Notes (p. 233)
+=========================
+
+Continues subsection ``4. Mutual Action of Two Open Currents.``, detailing the three ways in which the unity of magnetic force breaks down in Ampère's theory of open currents. Gathering signature mark ``15*`` appears at the lower right (omitted from the body transcription); preserves ``orientates`` and the exact capitalisation ``(1) By ...; (2) by ...; (3) by ...``.

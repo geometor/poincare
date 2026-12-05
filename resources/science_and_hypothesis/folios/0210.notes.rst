@@ -1,0 +1,8 @@
+:folio: 0210
+:page: 177
+:kind: body
+
+Folio 0210 Notes (p. 177)
+=========================
+
+Continuation of Chapter X (*The Theories of Modern Physics*), arguing that unity rather than mechanism is the true aim of physics and reviewing the confirmation of the conservation of energy, the principle of least action, Lagrange's equations for reversible phenomena, and Carnot's principle in ``thermo-dynamics`` for irreversible phenomena (retaining ``co-ordinated`` and ``thermo-dynamics``). Recto page with running header ``THE THEORIES OF MODERN PHYSICS.   177`` and gathering signature mark ``12`` printed at the foot of the page below the final line (omitted from body text). No subheadings, equations, footnotes, or pencil marginalia; both the opening and closing paragraphs span across the page turns.

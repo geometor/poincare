@@ -1,5 +1,5 @@
-:navigation: header
-:order: 14
+:navigation: footer
+:order: 90
 :nav_title: Concordance
 :layout: book
 
@@ -32,7 +32,7 @@ I. Poincaré's Hyperbolic Translation Dictionary (*Ch. III, pp. 56–58*)
      - Boundary locus quadrance(O, U) == 1; rational Pythagorean points U = ((1-t^2)/(1+t^2), 2t/(1+t^2))
    * - **Hyperbolic Reflection in Ω** (*Inversion par rapport au cercle fondamental*)
      - Euclidean circle inversion ``P <-> P* = P / ||P||^2`` satisfying ``OP · OP* = 1 = R_Ω^2``
-     - ``construct_inversion_in_horizon(model, P)`` via Euclid VI.8 chord-and-tangent construction
+     - ``construct_inversion_in_horizon(model, P)`` via :ref:`Euclid VI.8 <euclid:vi.8>` chord-and-tangent construction
    * - **Hyperbolic Straight Line** (*La droite non-euclidienne*)
      - Euclidean diameter through ``O`` or unique Euclidean circle through ``(P, Q, P*)`` cutting Ω orthogonally (``||OC||^2 - r^2 = 1``)
      - ``construct_hyperbolic_geodesic(model, P, Q) -> HyperbolicGeodesic(carrier, U, V)``

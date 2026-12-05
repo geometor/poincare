@@ -1,0 +1,15 @@
+:folio: 0031
+:page: xxvi
+:book: science_and_hypothesis
+:unit: preface
+:section: Author's Preface
+:title: Page xxvi (Author's Preface)
+:language: en
+:kind: frontmatter
+:status: transcribed
+
+endeavour to describe), we shall find ourselves compelled to adopt more of them.
+
+In mechanics we shall be led to analogous conclusions, and we shall see that the principles of this science, although more directly based on experience, still share the conventional character of the geometrical postulates. So far, nominalism triumphs; but we now come to the physical sciences, properly so called, and here the scene changes. We meet with hypotheses of another kind, and we fully grasp how fruitful they are. No doubt at the outset theories seem unsound, and the history of science shows us how ephemeral they are; but they do not entirely perish, and of each of them some traces still remain. It is these traces which we must try to discover, because in them and in them alone is the true reality.
+
+The method of the physical sciences is based upon the induction which leads us to expect the recurrence of a phenomenon when the circumstances which give rise to it are repeated. If all the circumstances could be simultaneously reproduced, this principle could be fearlessly applied; but this never happens; some of the circumstances will always be missing. Are we absolutely certain that they are unimportant? Evidently not! It may be probable, but it cannot be rigorously

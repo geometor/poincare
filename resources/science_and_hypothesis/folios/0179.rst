@@ -1,0 +1,11 @@
+:folio: 0179
+:page: 146
+:book: science_and_hypothesis
+:unit: part_04/ch_09
+:section: Chapter IX: Hypotheses in Physics
+:title: Page 146 (Chapter IX)
+:language: en
+:kind: body
+:status: transcribed
+
+to act as if they did believe it. They cannot entirely dispense with this necessity without making all generalisation, and therefore all science, impossible. It is clear that any fact can be generalised in an infinite number of ways, and it is a question of choice. The choice can only be guided by considerations of simplicity. Let us take the most ordinary case, that of interpolation. We draw a continuous line as regularly as possible between the points given by observation. Why do we avoid angular points and inflexions that are too sharp? Why do we not make our curve describe the most capricious zigzags? It is because we know beforehand, or think we know, that the law we have to express cannot be so complicated as all that. The mass of Jupiter may be deduced either from the movements of his satellites, or from the perturbations of the major planets, or from those of the minor planets. If we take the mean of the determinations obtained by these three methods, we find three numbers very close together, but not quite identical. This result might be interpreted by supposing that the gravitation constant is not the same in the three cases; the observations would be certainly much better represented. Why do we reject this interpretation? Not because it is absurd, but because it is uselessly complicated. We shall only accept it when we are forced to, and it is not imposed upon us yet. To sum up, in most cases every law is held to be simple until the contrary is proved.

@@ -1,0 +1,15 @@
+:folio: 0196
+:page: 163
+:book: science_and_hypothesis
+:unit: part_04/ch_10
+:section: Chapter X: The Theories of Modern Physics
+:title: Page 163 (Chapter X)
+:language: en
+:kind: body
+:status: transcribed
+
+hidden—the relation between gaseous and osmotic pressures. In this sense, then, it may be said to be true.
+
+When a physicist finds a contradiction between two theories which are equally dear to him, he sometimes says: "Let us not be troubled, but let us hold fast to the two ends of the chain, lest we lose the intermediate links." This argument of the embarrassed theologian would be ridiculous if we were to attribute to physical theories the interpretation given them by the man of the world. In case of contradiction one of them at least should be considered false. But this is no longer the case if we only seek in them what should be sought. It is quite possible that they both express true relations, and that the contradictions only exist in the images we have formed to ourselves of reality. To those who feel that we are going too far in our limitations of the domain accessible to the scientist, I reply: These questions which we forbid you to investigate, and which you so regret, are not only insoluble, they are illusory and devoid of meaning.
+
+Such a philosopher claims that all physics can be explained by the mutual impact of atoms. If he simply means that the same relations obtain between physical phenomena as between the mutual impact of a large number of billiard balls—well and good! this is verifiable, and perhaps is true. But he means something more, and we think we understand him, because we

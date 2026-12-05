@@ -1,0 +1,13 @@
+:folio: 0108
+:page: 75
+:book: science_and_hypothesis
+:unit: part_02/ch_05
+:section: Chapter V: Experiment and Geometry
+:title: Page 75 (Chapter V)
+:language: en
+:kind: body
+:status: transcribed
+
+alone; it is a property of the straight line and of distance. For it to serve as an absolute criterion, we must be able to show, not only that it does not also belong to any other line than the straight line and to distance, but also that it does not belong to any other line than the straight line, and to any other magnitude than distance. Now, that is not true, and if we are not convinced by these considerations, I challenge any one to give me a concrete experiment which can be interpreted in the Euclidean system, and which cannot be interpreted in the system of Lobatschewsky. As I am well aware that this challenge will never be accepted, I may conclude that no experiment will ever be in contradiction with Euclid's postulate; but, on the other hand, no experiment will ever be in contradiction with Lobatschewsky's postulate.
+
+5\. But it is not sufficient that the Euclidean (or non-Euclidean) geometry can ever be directly contradicted by experiment. Nor could it happen that it can only agree with experiment by a violation of the principle of sufficient reason, and of that of the relativity of space. Let me explain myself. Consider any material system whatever. We have to consider on the one hand the "state" of the various bodies of this system—for example, their temperature, their electric potential, etc.; and on the other hand their position in space. And among the data which enable us to define this position we distinguish the mutual distances of these bodies that define their relative positions,

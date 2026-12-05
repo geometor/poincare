@@ -1,0 +1,13 @@
+:folio: 0183
+:page: 150
+:book: science_and_hypothesis
+:unit: part_04/ch_09
+:section: Chapter IX: Hypotheses in Physics
+:title: Page 150 (Chapter IX)
+:language: en
+:kind: body
+:status: transcribed
+
+therefore always be able to reason in the same fashion, and if a simple law has been observed in several particular cases, we may legitimately suppose that it still will be true in analogous cases. To refuse to admit this would be to attribute an inadmissible rôle to chance. However, there is a difference. If the simplicity were real and profound it would bear the test of the increasing precision of our methods of measurement. If, then, we believe Nature to be profoundly simple, we must conclude that it is an approximate and not a rigorous simplicity. This is what was formerly done, but it is what we have no longer the right to do. The simplicity of Kepler's laws, for instance, is only apparent; but that does not prevent them from being applied to almost all systems analogous to the solar system, though that prevents them from being rigorously exact.
+
+*Rôle of Hypothesis*.—Every generalisation is a hypothesis. Hypothesis therefore plays a necessary rôle, which no one has ever contested. Only, it should always be as soon as possible submitted to verification. It goes without saying that, if it cannot stand this test, it must be abandoned without any hesitation. This is, indeed, what is generally done; but sometimes with a certain impatience. Ah well! this impatience is not justified. The physicist who has just given up one of his hypotheses should, on the contrary, rejoice, for he found an unexpected opportunity of discovery. His hypothesis, I imagine, had not

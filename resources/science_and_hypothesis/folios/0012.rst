@@ -1,0 +1,16 @@
+:folio: 0012
+:page: vii
+:book: science_and_hypothesis
+:unit: frontmatter
+:section: Contents
+:title: Contents (p. vii)
+:language: en
+:kind: frontmatter
+:status: transcribed
+
+.. rubric:: CONTENTS (p. vii)
+
+* **CHAPTER X.** The Theories of Modern Physics — p. 160
+* **CHAPTER XI.** The Calculus of Probabilities — p. 183
+* **CHAPTER XII.** Optics and Electricity — p. 211
+* **CHAPTER XIII.** Electro-dynamics — p. 225

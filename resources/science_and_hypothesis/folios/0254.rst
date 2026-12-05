@@ -1,0 +1,17 @@
+:folio: 0254
+:page: 221
+:book: science_and_hypothesis
+:unit: part_04/ch_12
+:section: Chapter XII: Optics and Electricity
+:title: Page 221 (Chapter XII)
+:language: en
+:kind: body
+:status: transcribed
+
+experiment. How can we deduce from this a mechanical explanation? :math:`U` must be regarded as the potential energy of a system of which :math:`T` is the kinetic energy. There is no difficulty as far as :math:`U` is concerned, but can :math:`T` be regarded as the *vis viva* of a material system?
+
+It is easily shown that this is always possible, and in an unlimited number of ways. I will be content with referring the reader to the pages of the preface of my *Électricité et Optique* for further details. Thus, if the principle of least action cannot be satisfied, no mechanical explanation is possible; if it can be satisfied, there is not only one explanation, but an unlimited number, whence it follows that since there is one there must be an unlimited number.
+
+One more remark. Among the quantities that may be reached by experiment directly we shall consider some as the co-ordinates of our hypothetical molecules, some will be our parameters :math:`q`, and the rest will be regarded as dependent not only on the co-ordinates but on the velocities—or what comes to the same thing, we look on them as derivatives of the parameters :math:`q`, or as combinations of these parameters and their derivatives.
+
+Here then a question occurs: among all these quantities measured experimentally which shall we choose to represent the parameters :math:`q`? and which shall we prefer to regard as the derivatives of these parameters? This choice remains arbitrary to a large extent, but a mechanical explanation will be

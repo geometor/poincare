@@ -1,0 +1,15 @@
+:folio: 0027
+:page: xxii
+:book: science_and_hypothesis
+:unit: preface
+:section: Author's Preface
+:title: Page xxii (Author's Preface)
+:language: en
+:kind: frontmatter
+:status: transcribed
+
+experiment and mathematics. And thus, too, it was understood a hundred years ago by many men of science who dreamed of constructing the world with the aid of the smallest possible amount of material borrowed from experiment.
+
+But upon more mature reflection the position held by hypothesis was seen; it was recognised that it is as necessary to the experimenter as it is to the mathematician. And then the doubt arose if all these constructions are built on solid foundations. The conclusion was drawn that a breath would bring them to the ground. This sceptical attitude does not escape the charge of superficiality. To doubt everything or to believe everything are two equally convenient solutions; both dispense with the necessity of reflection.
+
+Instead of a summary condemnation we should examine with the utmost care the rôle of hypothesis; we shall then recognise not only that it is necessary, but that in most cases it is legitimate. We shall also see that there are several kinds of hypotheses; that some are verifiable, and when once confirmed by experiment become truths of great fertility; that others may be useful to us in fixing our ideas; and finally, that others are hypotheses only in appearance, and reduce to definitions or to conventions in disguise. The

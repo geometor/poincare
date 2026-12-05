@@ -1,0 +1,8 @@
+:folio: 0250
+:page: 217
+:kind: body
+
+Folio 0250 Notes (p. 217)
+=========================
+
+Introduces the italic run-in subheading *The Mechanical Explanation of Physical Phenomena.*, defining directly measurable experimental parameters :math:`q` and hypothetical fluid molecules :math:`m`. Preserves British ``endeavour`` and ``co-ordinates``. Running head ``OPTICS AND ELECTRICITY.  217`` omitted; no footnotes, signature marks, or pencil marginalia appear on the scan.

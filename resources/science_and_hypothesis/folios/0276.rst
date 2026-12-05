@@ -1,0 +1,32 @@
+:folio: 0276
+:page: 243
+:book: science_and_hypothesis
+:unit: part_04/ch_13
+:section: Chapter XIII: Electro-dynamics
+:title: Page 243 (Chapter XIII)
+:language: en
+:kind: body
+:status: transcribed
+
+of conduction would themselves be true convection currents. Electricity
+would remain indissolubly connected with certain material particles
+called *electrons*. The circulation of these electrons through bodies
+would produce voltaic currents, and what would distinguish conductors
+from insulators would be that the one could be traversed by these
+electrons, while the others would check the movement of the electrons.
+Lorentz's theory is very attractive. It gives a very simple explanation
+of certain phenomena, which the earlier theories—even Maxwell's in its
+primitive form—could only deal with in an unsatisfactory manner; for
+example, the aberration of light, the partial impulse of luminous waves,
+magnetic polarisation, and Zeeman's experiment.
+
+A few objections still remained. The phenomena of an electric system
+seemed to depend on the absolute velocity of translation of the centre
+of gravity of this system, which is contrary to the idea that we have of
+the relativity of space. Supported by M. Crémieu, M. Lippman has
+presented this objection in a very striking form. Imagine two charged
+conductors with the same velocity of translation. They are relatively
+at rest. However, each of them being equivalent to a current of
+convection, they ought to attract one another, and by measuring this
+attraction we could measure their absolute velocity. "No!" replied the
+partisans of Lorentz. "What we could measure in that way is not their

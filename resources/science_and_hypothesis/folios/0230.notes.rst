@@ -1,0 +1,8 @@
+:folio: 0230
+:page: 197
+:kind: body
+
+Folio 0230 Notes (p. 197)
+=========================
+
+Continuation of Chapter XI, Section III ("Probability in Mathematics"), introducing the concrete analogy of continuously spread imaginary matter to model the distribution of representative points of the minor planets in the plane. Clean page with running header "THE CALCULUS OF PROBABILITIES." and no footnotes, signature marks, or pencil marginalia; the final word breaks across the page turn ("im-" / "possible").

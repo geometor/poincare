@@ -1,0 +1,8 @@
+:folio: 0172
+:page: 139
+:kind: body
+
+Folio 0172 Notes (p. 139)
+=========================
+
+Closing page of Chapter VIII ("Energy and Thermo-dynamics") and of Part III ("Force"), completing the decomposition of an approximate law between :math:`A` and :math:`B` via an intermediate term :math:`C` into an absolute principle (:math:`A` to :math:`C`) and a revisable experimental law (:math:`C` to :math:`B`), transitioning to Part IV ("Nature"). Tiny faint diagonal pencil mark in the right margin beside line 11; no footnotes or signature marks.

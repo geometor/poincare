@@ -1,0 +1,3174 @@
+{
+  "schema_version": "1.0.0",
+  "edition": "science_and_hypothesis",
+  "book_docsrc": "science_and_hypothesis",
+  "title": "Science and Hypothesis",
+  "author": "Henri Poincaré",
+  "year": 1902,
+  "edition_year": 1905,
+  "publisher": "London & Newcastle-on-Tyne: The Walter Scott Publishing Co., Ltd.",
+  "source_ia": "scienceandhypoth00poinuoft",
+  "total_scans": 294,
+  "folios": {
+    "0002": {
+      "page": "cover",
+      "leaf": 1,
+      "kind": "cover",
+      "status": "cover",
+      "unit": "",
+      "note": "Inside Front Cover (Library Barcode)"
+    },
+    "0003": {
+      "page": "endpaper",
+      "leaf": 2,
+      "kind": "cover",
+      "status": "cover",
+      "unit": "",
+      "note": "Front Endpaper (University of Toronto Press Bindery Stamp)"
+    },
+    "0004": {
+      "page": "blank",
+      "leaf": 3,
+      "kind": "blank",
+      "status": "blank",
+      "unit": "",
+      "note": "Blank Front Flyleaf (recto)"
+    },
+    "0005": {
+      "page": "blank",
+      "leaf": 4,
+      "kind": "blank",
+      "status": "blank",
+      "unit": "",
+      "note": "Blank Front Flyleaf (verso)"
+    },
+    "0006": {
+      "page": "i",
+      "leaf": 5,
+      "kind": "frontmatter",
+      "status": "transcribed",
+      "unit": "frontmatter",
+      "note": "Half-Title (p. [i])"
+    },
+    "0007": {
+      "page": "ii",
+      "leaf": 6,
+      "kind": "blank",
+      "status": "blank",
+      "unit": "",
+      "note": "Blank Verso of Half-Title (p. [ii])"
+    },
+    "0008": {
+      "page": "iii",
+      "leaf": 7,
+      "kind": "frontmatter",
+      "status": "transcribed",
+      "unit": "frontmatter",
+      "note": "Title Page (London: Walter Scott, 1905)"
+    },
+    "0009": {
+      "page": "iv",
+      "leaf": 8,
+      "kind": "blank",
+      "status": "blank",
+      "unit": "",
+      "note": "Title Page Verso (p. [iv], Library Call Number)"
+    },
+    "0010": {
+      "page": "v",
+      "leaf": 9,
+      "kind": "frontmatter",
+      "status": "transcribed",
+      "unit": "frontmatter",
+      "note": "Contents (p. [v])"
+    },
+    "0011": {
+      "page": "vi",
+      "leaf": 10,
+      "kind": "frontmatter",
+      "status": "transcribed",
+      "unit": "frontmatter",
+      "note": "Contents (p. vi)"
+    },
+    "0012": {
+      "page": "vii",
+      "leaf": 11,
+      "kind": "frontmatter",
+      "status": "transcribed",
+      "unit": "frontmatter",
+      "note": "Contents (p. vii)"
+    },
+    "0013": {
+      "page": "viii",
+      "leaf": 12,
+      "kind": "blank",
+      "status": "blank",
+      "unit": "",
+      "note": "Blank Verso (p. [viii])"
+    },
+    "0014": {
+      "page": "ix",
+      "leaf": 13,
+      "kind": "frontmatter",
+      "status": "transcribed",
+      "unit": "preface",
+      "note": "Translator's Note (p. [ix])"
+    },
+    "0015": {
+      "page": "x",
+      "leaf": 14,
+      "kind": "blank",
+      "status": "blank",
+      "unit": "",
+      "note": "Blank Verso (p. [x])"
+    },
+    "0016": {
+      "page": "xi",
+      "leaf": 15,
+      "kind": "frontmatter",
+      "status": "transcribed",
+      "unit": "preface",
+      "note": "Page xi (Introduction (J. Larmor))"
+    },
+    "0017": {
+      "page": "xii",
+      "leaf": 16,
+      "kind": "frontmatter",
+      "status": "transcribed",
+      "unit": "preface",
+      "note": "Page xii (Introduction (J. Larmor))"
+    },
+    "0018": {
+      "page": "xiii",
+      "leaf": 17,
+      "kind": "frontmatter",
+      "status": "transcribed",
+      "unit": "preface",
+      "note": "Page xiii (Introduction (J. Larmor))"
+    },
+    "0019": {
+      "page": "xiv",
+      "leaf": 18,
+      "kind": "frontmatter",
+      "status": "transcribed",
+      "unit": "preface",
+      "note": "Page xiv (Introduction (J. Larmor))"
+    },
+    "0020": {
+      "page": "xv",
+      "leaf": 19,
+      "kind": "frontmatter",
+      "status": "transcribed",
+      "unit": "preface",
+      "note": "Page xv (Introduction (J. Larmor))"
+    },
+    "0021": {
+      "page": "xvi",
+      "leaf": 20,
+      "kind": "frontmatter",
+      "status": "transcribed",
+      "unit": "preface",
+      "note": "Page xvi (Introduction (J. Larmor))"
+    },
+    "0022": {
+      "page": "xvii",
+      "leaf": 21,
+      "kind": "frontmatter",
+      "status": "transcribed",
+      "unit": "preface",
+      "note": "Page xvii (Introduction (J. Larmor))"
+    },
+    "0023": {
+      "page": "xviii",
+      "leaf": 22,
+      "kind": "frontmatter",
+      "status": "transcribed",
+      "unit": "preface",
+      "note": "Page xviii (Introduction (J. Larmor))"
+    },
+    "0024": {
+      "page": "xix",
+      "leaf": 23,
+      "kind": "frontmatter",
+      "status": "transcribed",
+      "unit": "preface",
+      "note": "Page xix (Introduction (J. Larmor))"
+    },
+    "0025": {
+      "page": "xx",
+      "leaf": 24,
+      "kind": "frontmatter",
+      "status": "transcribed",
+      "unit": "preface",
+      "note": "Page xx (Introduction (J. Larmor))"
+    },
+    "0026": {
+      "page": "xxi",
+      "leaf": 25,
+      "kind": "frontmatter",
+      "status": "transcribed",
+      "unit": "preface",
+      "note": "Page xxi (Author's Preface)"
+    },
+    "0027": {
+      "page": "xxii",
+      "leaf": 26,
+      "kind": "frontmatter",
+      "status": "transcribed",
+      "unit": "preface",
+      "note": "Page xxii (Author's Preface)"
+    },
+    "0028": {
+      "page": "xxiii",
+      "leaf": 27,
+      "kind": "frontmatter",
+      "status": "transcribed",
+      "unit": "preface",
+      "note": "Page xxiii (Author's Preface)"
+    },
+    "0029": {
+      "page": "xxiv",
+      "leaf": 28,
+      "kind": "frontmatter",
+      "status": "transcribed",
+      "unit": "preface",
+      "note": "Page xxiv (Author's Preface)"
+    },
+    "0030": {
+      "page": "xxv",
+      "leaf": 29,
+      "kind": "frontmatter",
+      "status": "transcribed",
+      "unit": "preface",
+      "note": "Page xxv (Author's Preface)"
+    },
+    "0031": {
+      "page": "xxvi",
+      "leaf": 30,
+      "kind": "frontmatter",
+      "status": "transcribed",
+      "unit": "preface",
+      "note": "Page xxvi (Author's Preface)"
+    },
+    "0032": {
+      "page": "xxvii",
+      "leaf": 31,
+      "kind": "frontmatter",
+      "status": "transcribed",
+      "unit": "preface",
+      "note": "Page xxvii (Author's Preface)"
+    },
+    "0033": {
+      "page": "xxviii",
+      "leaf": 32,
+      "kind": "blank",
+      "status": "blank",
+      "unit": "",
+      "note": "Blank Verso (p. [xxviii])"
+    },
+    "0034": {
+      "page": "1",
+      "leaf": 33,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_01/ch_01",
+      "note": "Page 1 (Chapter I)"
+    },
+    "0035": {
+      "page": "2",
+      "leaf": 34,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_01/ch_01",
+      "note": "Page 2 (Chapter I)"
+    },
+    "0036": {
+      "page": "3",
+      "leaf": 35,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_01/ch_01",
+      "note": "Page 3 (Chapter I)"
+    },
+    "0037": {
+      "page": "4",
+      "leaf": 36,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_01/ch_01",
+      "note": "Page 4 (Chapter I)"
+    },
+    "0038": {
+      "page": "5",
+      "leaf": 37,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_01/ch_01",
+      "note": "Page 5 (Chapter I)"
+    },
+    "0039": {
+      "page": "6",
+      "leaf": 38,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_01/ch_01",
+      "note": "Page 6 (Chapter I)"
+    },
+    "0040": {
+      "page": "7",
+      "leaf": 39,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_01/ch_01",
+      "note": "Page 7 (Chapter I)"
+    },
+    "0041": {
+      "page": "8",
+      "leaf": 40,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_01/ch_01",
+      "note": "Page 8 (Chapter I)"
+    },
+    "0042": {
+      "page": "9",
+      "leaf": 41,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_01/ch_01",
+      "note": "Page 9 (Chapter I)"
+    },
+    "0043": {
+      "page": "10",
+      "leaf": 42,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_01/ch_01",
+      "note": "Page 10 (Chapter I)"
+    },
+    "0044": {
+      "page": "11",
+      "leaf": 43,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_01/ch_01",
+      "note": "Page 11 (Chapter I)"
+    },
+    "0045": {
+      "page": "12",
+      "leaf": 44,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_01/ch_01",
+      "note": "Page 12 (Chapter I)"
+    },
+    "0046": {
+      "page": "13",
+      "leaf": 45,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_01/ch_01",
+      "note": "Page 13 (Chapter I)"
+    },
+    "0047": {
+      "page": "14",
+      "leaf": 46,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_01/ch_01",
+      "note": "Page 14 (Chapter I)"
+    },
+    "0048": {
+      "page": "15",
+      "leaf": 47,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_01/ch_01",
+      "note": "Page 15 (Chapter I)"
+    },
+    "0049": {
+      "page": "16",
+      "leaf": 48,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_01/ch_01",
+      "note": "Page 16 (Chapter I)"
+    },
+    "0050": {
+      "page": "17",
+      "leaf": 49,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_01/ch_02",
+      "note": "Page 17 (Chapter II)"
+    },
+    "0051": {
+      "page": "18",
+      "leaf": 50,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_01/ch_02",
+      "note": "Page 18 (Chapter II)"
+    },
+    "0052": {
+      "page": "19",
+      "leaf": 51,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_01/ch_02",
+      "note": "Page 19 (Chapter II)"
+    },
+    "0053": {
+      "page": "20",
+      "leaf": 52,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_01/ch_02",
+      "note": "Page 20 (Chapter II)"
+    },
+    "0054": {
+      "page": "21",
+      "leaf": 53,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_01/ch_02",
+      "note": "Page 21 (Chapter II)"
+    },
+    "0055": {
+      "page": "22",
+      "leaf": 54,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_01/ch_02",
+      "note": "Page 22 (Chapter II)"
+    },
+    "0056": {
+      "page": "23",
+      "leaf": 55,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_01/ch_02",
+      "note": "Page 23 (Chapter II)"
+    },
+    "0057": {
+      "page": "24",
+      "leaf": 56,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_01/ch_02",
+      "note": "Page 24 (Chapter II)"
+    },
+    "0058": {
+      "page": "25",
+      "leaf": 57,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_01/ch_02",
+      "note": "Page 25 (Chapter II)"
+    },
+    "0059": {
+      "page": "26",
+      "leaf": 58,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_01/ch_02",
+      "note": "Page 26 (Chapter II)"
+    },
+    "0060": {
+      "page": "27",
+      "leaf": 59,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_01/ch_02",
+      "note": "Page 27 (Chapter II)"
+    },
+    "0061": {
+      "page": "28",
+      "leaf": 60,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_01/ch_02",
+      "note": "Page 28 (Chapter II)"
+    },
+    "0062": {
+      "page": "29",
+      "leaf": 61,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_01/ch_02",
+      "note": "Page 29 (Chapter II)"
+    },
+    "0063": {
+      "page": "30",
+      "leaf": 62,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_01/ch_02",
+      "note": "Page 30 (Chapter II)"
+    },
+    "0064": {
+      "page": "31",
+      "leaf": 63,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_01/ch_02",
+      "note": "Page 31 (Chapter II)"
+    },
+    "0065": {
+      "page": "32",
+      "leaf": 64,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_01/ch_02",
+      "note": "Page 32 (Chapter II)"
+    },
+    "0066": {
+      "page": "33",
+      "leaf": 65,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_01/ch_02",
+      "note": "Page 33 (Chapter II)"
+    },
+    "0067": {
+      "page": "34",
+      "leaf": 66,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_01/ch_02",
+      "note": "Page 34 (Chapter II)"
+    },
+    "0068": {
+      "page": "35",
+      "leaf": 67,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_02/ch_03",
+      "note": "Page 35 (Chapter III)"
+    },
+    "0069": {
+      "page": "36",
+      "leaf": 68,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_02/ch_03",
+      "note": "Page 36 (Chapter III)"
+    },
+    "0070": {
+      "page": "37",
+      "leaf": 69,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_02/ch_03",
+      "note": "Page 37 (Chapter III)"
+    },
+    "0071": {
+      "page": "38",
+      "leaf": 70,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_02/ch_03",
+      "note": "Page 38 (Chapter III)"
+    },
+    "0072": {
+      "page": "39",
+      "leaf": 71,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_02/ch_03",
+      "note": "Page 39 (Chapter III)"
+    },
+    "0073": {
+      "page": "40",
+      "leaf": 72,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_02/ch_03",
+      "note": "Page 40 (Chapter III)"
+    },
+    "0074": {
+      "page": "41",
+      "leaf": 73,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_02/ch_03",
+      "note": "Page 41 (Chapter III)"
+    },
+    "0075": {
+      "page": "42",
+      "leaf": 74,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_02/ch_03",
+      "note": "Page 42 (Chapter III)"
+    },
+    "0076": {
+      "page": "43",
+      "leaf": 75,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_02/ch_03",
+      "note": "Page 43 (Chapter III)"
+    },
+    "0077": {
+      "page": "44",
+      "leaf": 76,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_02/ch_03",
+      "note": "Page 44 (Chapter III)"
+    },
+    "0078": {
+      "page": "45",
+      "leaf": 77,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_02/ch_03",
+      "note": "Page 45 (Chapter III)"
+    },
+    "0079": {
+      "page": "46",
+      "leaf": 78,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_02/ch_03",
+      "note": "Page 46 (Chapter III)"
+    },
+    "0080": {
+      "page": "47",
+      "leaf": 79,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_02/ch_03",
+      "note": "Page 47 (Chapter III)"
+    },
+    "0081": {
+      "page": "48",
+      "leaf": 80,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_02/ch_03",
+      "note": "Page 48 (Chapter III)"
+    },
+    "0082": {
+      "page": "49",
+      "leaf": 81,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_02/ch_03",
+      "note": "Page 49 (Chapter III)"
+    },
+    "0083": {
+      "page": "50",
+      "leaf": 82,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_02/ch_03",
+      "note": "Page 50 (Chapter III)"
+    },
+    "0084": {
+      "page": "51",
+      "leaf": 83,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_02/ch_04",
+      "note": "Page 51 (Chapter IV)"
+    },
+    "0085": {
+      "page": "52",
+      "leaf": 84,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_02/ch_04",
+      "note": "Page 52 (Chapter IV)"
+    },
+    "0086": {
+      "page": "53",
+      "leaf": 85,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_02/ch_04",
+      "note": "Page 53 (Chapter IV)"
+    },
+    "0087": {
+      "page": "54",
+      "leaf": 86,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_02/ch_04",
+      "note": "Page 54 (Chapter IV)"
+    },
+    "0088": {
+      "page": "55",
+      "leaf": 87,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_02/ch_04",
+      "note": "Page 55 (Chapter IV)"
+    },
+    "0089": {
+      "page": "56",
+      "leaf": 88,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_02/ch_04",
+      "note": "Page 56 (Chapter IV)"
+    },
+    "0090": {
+      "page": "57",
+      "leaf": 89,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_02/ch_04",
+      "note": "Page 57 (Chapter IV)"
+    },
+    "0091": {
+      "page": "58",
+      "leaf": 90,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_02/ch_04",
+      "note": "Page 58 (Chapter IV)"
+    },
+    "0092": {
+      "page": "59",
+      "leaf": 91,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_02/ch_04",
+      "note": "Page 59 (Chapter IV)"
+    },
+    "0093": {
+      "page": "60",
+      "leaf": 92,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_02/ch_04",
+      "note": "Page 60 (Chapter IV)"
+    },
+    "0094": {
+      "page": "61",
+      "leaf": 93,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_02/ch_04",
+      "note": "Page 61 (Chapter IV)"
+    },
+    "0095": {
+      "page": "62",
+      "leaf": 94,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_02/ch_04",
+      "note": "Page 62 (Chapter IV)"
+    },
+    "0096": {
+      "page": "63",
+      "leaf": 95,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_02/ch_04",
+      "note": "Page 63 (Chapter IV)"
+    },
+    "0097": {
+      "page": "64",
+      "leaf": 96,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_02/ch_04",
+      "note": "Page 64 (Chapter IV)"
+    },
+    "0098": {
+      "page": "65",
+      "leaf": 97,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_02/ch_04",
+      "note": "Page 65 (Chapter IV)"
+    },
+    "0099": {
+      "page": "66",
+      "leaf": 98,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_02/ch_04",
+      "note": "Page 66 (Chapter IV)"
+    },
+    "0100": {
+      "page": "67",
+      "leaf": 99,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_02/ch_04",
+      "note": "Page 67 (Chapter IV)"
+    },
+    "0101": {
+      "page": "68",
+      "leaf": 100,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_02/ch_04",
+      "note": "Page 68 (Chapter IV)"
+    },
+    "0102": {
+      "page": "69",
+      "leaf": 101,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_02/ch_04",
+      "note": "Page 69 (Chapter IV)"
+    },
+    "0103": {
+      "page": "70",
+      "leaf": 102,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_02/ch_04",
+      "note": "Page 70 (Chapter IV)"
+    },
+    "0104": {
+      "page": "71",
+      "leaf": 103,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_02/ch_04",
+      "note": "Page 71 (Chapter IV)"
+    },
+    "0105": {
+      "page": "72",
+      "leaf": 104,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_02/ch_05",
+      "note": "Page 72 (Chapter V)"
+    },
+    "0106": {
+      "page": "73",
+      "leaf": 105,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_02/ch_05",
+      "note": "Page 73 (Chapter V)"
+    },
+    "0107": {
+      "page": "74",
+      "leaf": 106,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_02/ch_05",
+      "note": "Page 74 (Chapter V)"
+    },
+    "0108": {
+      "page": "75",
+      "leaf": 107,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_02/ch_05",
+      "note": "Page 75 (Chapter V)"
+    },
+    "0109": {
+      "page": "76",
+      "leaf": 108,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_02/ch_05",
+      "note": "Page 76 (Chapter V)"
+    },
+    "0110": {
+      "page": "77",
+      "leaf": 109,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_02/ch_05",
+      "note": "Page 77 (Chapter V)"
+    },
+    "0111": {
+      "page": "78",
+      "leaf": 110,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_02/ch_05",
+      "note": "Page 78 (Chapter V)"
+    },
+    "0112": {
+      "page": "79",
+      "leaf": 111,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_02/ch_05",
+      "note": "Page 79 (Chapter V)"
+    },
+    "0113": {
+      "page": "80",
+      "leaf": 112,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_02/ch_05",
+      "note": "Page 80 (Chapter V)"
+    },
+    "0114": {
+      "page": "81",
+      "leaf": 113,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_02/ch_05",
+      "note": "Page 81 (Chapter V)"
+    },
+    "0115": {
+      "page": "82",
+      "leaf": 114,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_02/ch_05",
+      "note": "Page 82 (Chapter V)"
+    },
+    "0116": {
+      "page": "83",
+      "leaf": 115,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_02/ch_05",
+      "note": "Page 83 (Chapter V)"
+    },
+    "0117": {
+      "page": "84",
+      "leaf": 116,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_02/ch_05",
+      "note": "Page 84 (Chapter V)"
+    },
+    "0118": {
+      "page": "85",
+      "leaf": 117,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_02/ch_05",
+      "note": "Page 85 (Chapter V)"
+    },
+    "0119": {
+      "page": "86",
+      "leaf": 118,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_02/ch_05",
+      "note": "Page 86 (Chapter V)"
+    },
+    "0120": {
+      "page": "87",
+      "leaf": 119,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_02/ch_05",
+      "note": "Page 87 (Chapter V)"
+    },
+    "0121": {
+      "page": "88",
+      "leaf": 120,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_02/ch_05",
+      "note": "Page 88 (Chapter V)"
+    },
+    "0122": {
+      "page": "89",
+      "leaf": 121,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_03/ch_06",
+      "note": "Page 89 (Chapter VI)"
+    },
+    "0123": {
+      "page": "90",
+      "leaf": 122,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_03/ch_06",
+      "note": "Page 90 (Chapter VI)"
+    },
+    "0124": {
+      "page": "91",
+      "leaf": 123,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_03/ch_06",
+      "note": "Page 91 (Chapter VI)"
+    },
+    "0125": {
+      "page": "92",
+      "leaf": 124,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_03/ch_06",
+      "note": "Page 92 (Chapter VI)"
+    },
+    "0126": {
+      "page": "93",
+      "leaf": 125,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_03/ch_06",
+      "note": "Page 93 (Chapter VI)"
+    },
+    "0127": {
+      "page": "94",
+      "leaf": 126,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_03/ch_06",
+      "note": "Page 94 (Chapter VI)"
+    },
+    "0128": {
+      "page": "95",
+      "leaf": 127,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_03/ch_06",
+      "note": "Page 95 (Chapter VI)"
+    },
+    "0129": {
+      "page": "96",
+      "leaf": 128,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_03/ch_06",
+      "note": "Page 96 (Chapter VI)"
+    },
+    "0130": {
+      "page": "97",
+      "leaf": 129,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_03/ch_06",
+      "note": "Page 97 (Chapter VI)"
+    },
+    "0131": {
+      "page": "98",
+      "leaf": 130,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_03/ch_06",
+      "note": "Page 98 (Chapter VI)"
+    },
+    "0132": {
+      "page": "99",
+      "leaf": 131,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_03/ch_06",
+      "note": "Page 99 (Chapter VI)"
+    },
+    "0133": {
+      "page": "100",
+      "leaf": 132,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_03/ch_06",
+      "note": "Page 100 (Chapter VI)"
+    },
+    "0134": {
+      "page": "101",
+      "leaf": 133,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_03/ch_06",
+      "note": "Page 101 (Chapter VI)"
+    },
+    "0135": {
+      "page": "102",
+      "leaf": 134,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_03/ch_06",
+      "note": "Page 102 (Chapter VI)"
+    },
+    "0136": {
+      "page": "103",
+      "leaf": 135,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_03/ch_06",
+      "note": "Page 103 (Chapter VI)"
+    },
+    "0137": {
+      "page": "104",
+      "leaf": 136,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_03/ch_06",
+      "note": "Page 104 (Chapter VI)"
+    },
+    "0138": {
+      "page": "105",
+      "leaf": 137,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_03/ch_06",
+      "note": "Page 105 (Chapter VI)"
+    },
+    "0139": {
+      "page": "106",
+      "leaf": 138,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_03/ch_06",
+      "note": "Page 106 (Chapter VI)"
+    },
+    "0140": {
+      "page": "107",
+      "leaf": 139,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_03/ch_06",
+      "note": "Page 107 (Chapter VI)"
+    },
+    "0141": {
+      "page": "108",
+      "leaf": 140,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_03/ch_06",
+      "note": "Page 108 (Chapter VI)"
+    },
+    "0142": {
+      "page": "109",
+      "leaf": 141,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_03/ch_06",
+      "note": "Page 109 (Chapter VI)"
+    },
+    "0143": {
+      "page": "110",
+      "leaf": 142,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_03/ch_06",
+      "note": "Page 110 (Chapter VI)"
+    },
+    "0144": {
+      "page": "111",
+      "leaf": 143,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_03/ch_07",
+      "note": "Page 111 (Chapter VII)"
+    },
+    "0145": {
+      "page": "112",
+      "leaf": 144,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_03/ch_07",
+      "note": "Page 112 (Chapter VII)"
+    },
+    "0146": {
+      "page": "113",
+      "leaf": 145,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_03/ch_07",
+      "note": "Page 113 (Chapter VII)"
+    },
+    "0147": {
+      "page": "114",
+      "leaf": 146,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_03/ch_07",
+      "note": "Page 114 (Chapter VII)"
+    },
+    "0148": {
+      "page": "115",
+      "leaf": 147,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_03/ch_07",
+      "note": "Page 115 (Chapter VII)"
+    },
+    "0149": {
+      "page": "116",
+      "leaf": 148,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_03/ch_07",
+      "note": "Page 116 (Chapter VII)"
+    },
+    "0150": {
+      "page": "117",
+      "leaf": 149,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_03/ch_07",
+      "note": "Page 117 (Chapter VII)"
+    },
+    "0151": {
+      "page": "118",
+      "leaf": 150,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_03/ch_07",
+      "note": "Page 118 (Chapter VII)"
+    },
+    "0152": {
+      "page": "119",
+      "leaf": 151,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_03/ch_07",
+      "note": "Page 119 (Chapter VII)"
+    },
+    "0153": {
+      "page": "120",
+      "leaf": 152,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_03/ch_07",
+      "note": "Page 120 (Chapter VII)"
+    },
+    "0154": {
+      "page": "121",
+      "leaf": 153,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_03/ch_07",
+      "note": "Page 121 (Chapter VII)"
+    },
+    "0155": {
+      "page": "122",
+      "leaf": 154,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_03/ch_07",
+      "note": "Page 122 (Chapter VII)"
+    },
+    "0156": {
+      "page": "123",
+      "leaf": 155,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_03/ch_08",
+      "note": "Page 123 (Chapter VIII)"
+    },
+    "0157": {
+      "page": "124",
+      "leaf": 156,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_03/ch_08",
+      "note": "Page 124 (Chapter VIII)"
+    },
+    "0158": {
+      "page": "125",
+      "leaf": 157,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_03/ch_08",
+      "note": "Page 125 (Chapter VIII)"
+    },
+    "0159": {
+      "page": "126",
+      "leaf": 158,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_03/ch_08",
+      "note": "Page 126 (Chapter VIII)"
+    },
+    "0160": {
+      "page": "127",
+      "leaf": 159,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_03/ch_08",
+      "note": "Page 127 (Chapter VIII)"
+    },
+    "0161": {
+      "page": "128",
+      "leaf": 160,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_03/ch_08",
+      "note": "Page 128 (Chapter VIII)"
+    },
+    "0162": {
+      "page": "129",
+      "leaf": 161,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_03/ch_08",
+      "note": "Page 129 (Chapter VIII)"
+    },
+    "0163": {
+      "page": "130",
+      "leaf": 162,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_03/ch_08",
+      "note": "Page 130 (Chapter VIII)"
+    },
+    "0164": {
+      "page": "131",
+      "leaf": 163,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_03/ch_08",
+      "note": "Page 131 (Chapter VIII)"
+    },
+    "0165": {
+      "page": "132",
+      "leaf": 164,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_03/ch_08",
+      "note": "Page 132 (Chapter VIII)"
+    },
+    "0166": {
+      "page": "133",
+      "leaf": 165,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_03/ch_08",
+      "note": "Page 133 (Chapter VIII)"
+    },
+    "0167": {
+      "page": "134",
+      "leaf": 166,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_03/ch_08",
+      "note": "Page 134 (Chapter VIII)"
+    },
+    "0168": {
+      "page": "135",
+      "leaf": 167,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_03/ch_08",
+      "note": "Page 135 (Chapter VIII)"
+    },
+    "0169": {
+      "page": "136",
+      "leaf": 168,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_03/ch_08",
+      "note": "Page 136 (Chapter VIII)"
+    },
+    "0170": {
+      "page": "137",
+      "leaf": 169,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_03/ch_08",
+      "note": "Page 137 (Chapter VIII)"
+    },
+    "0171": {
+      "page": "138",
+      "leaf": 170,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_03/ch_08",
+      "note": "Page 138 (Chapter VIII)"
+    },
+    "0172": {
+      "page": "139",
+      "leaf": 171,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_03/ch_08",
+      "note": "Page 139 (Chapter VIII)"
+    },
+    "0173": {
+      "page": "140",
+      "leaf": 172,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_04/ch_09",
+      "note": "Page 140 (Chapter IX)"
+    },
+    "0174": {
+      "page": "141",
+      "leaf": 173,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_04/ch_09",
+      "note": "Page 141 (Chapter IX)"
+    },
+    "0175": {
+      "page": "142",
+      "leaf": 174,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_04/ch_09",
+      "note": "Page 142 (Chapter IX)"
+    },
+    "0176": {
+      "page": "143",
+      "leaf": 175,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_04/ch_09",
+      "note": "Page 143 (Chapter IX)"
+    },
+    "0177": {
+      "page": "144",
+      "leaf": 176,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_04/ch_09",
+      "note": "Page 144 (Chapter IX)"
+    },
+    "0178": {
+      "page": "145",
+      "leaf": 177,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_04/ch_09",
+      "note": "Page 145 (Chapter IX)"
+    },
+    "0179": {
+      "page": "146",
+      "leaf": 178,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_04/ch_09",
+      "note": "Page 146 (Chapter IX)"
+    },
+    "0180": {
+      "page": "147",
+      "leaf": 179,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_04/ch_09",
+      "note": "Page 147 (Chapter IX)"
+    },
+    "0181": {
+      "page": "148",
+      "leaf": 180,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_04/ch_09",
+      "note": "Page 148 (Chapter IX)"
+    },
+    "0182": {
+      "page": "149",
+      "leaf": 181,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_04/ch_09",
+      "note": "Page 149 (Chapter IX)"
+    },
+    "0183": {
+      "page": "150",
+      "leaf": 182,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_04/ch_09",
+      "note": "Page 150 (Chapter IX)"
+    },
+    "0184": {
+      "page": "151",
+      "leaf": 183,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_04/ch_09",
+      "note": "Page 151 (Chapter IX)"
+    },
+    "0185": {
+      "page": "152",
+      "leaf": 184,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_04/ch_09",
+      "note": "Page 152 (Chapter IX)"
+    },
+    "0186": {
+      "page": "153",
+      "leaf": 185,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_04/ch_09",
+      "note": "Page 153 (Chapter IX)"
+    },
+    "0187": {
+      "page": "154",
+      "leaf": 186,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_04/ch_09",
+      "note": "Page 154 (Chapter IX)"
+    },
+    "0188": {
+      "page": "155",
+      "leaf": 187,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_04/ch_09",
+      "note": "Page 155 (Chapter IX)"
+    },
+    "0189": {
+      "page": "156",
+      "leaf": 188,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_04/ch_09",
+      "note": "Page 156 (Chapter IX)"
+    },
+    "0190": {
+      "page": "157",
+      "leaf": 189,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_04/ch_09",
+      "note": "Page 157 (Chapter IX)"
+    },
+    "0191": {
+      "page": "158",
+      "leaf": 190,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_04/ch_09",
+      "note": "Page 158 (Chapter IX)"
+    },
+    "0192": {
+      "page": "159",
+      "leaf": 191,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_04/ch_09",
+      "note": "Page 159 (Chapter IX)"
+    },
+    "0193": {
+      "page": "160",
+      "leaf": 192,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_04/ch_10",
+      "note": "Page 160 (Chapter X)"
+    },
+    "0194": {
+      "page": "161",
+      "leaf": 193,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_04/ch_10",
+      "note": "Page 161 (Chapter X)"
+    },
+    "0195": {
+      "page": "162",
+      "leaf": 194,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_04/ch_10",
+      "note": "Page 162 (Chapter X)"
+    },
+    "0196": {
+      "page": "163",
+      "leaf": 195,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_04/ch_10",
+      "note": "Page 163 (Chapter X)"
+    },
+    "0197": {
+      "page": "164",
+      "leaf": 196,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_04/ch_10",
+      "note": "Page 164 (Chapter X)"
+    },
+    "0198": {
+      "page": "165",
+      "leaf": 197,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_04/ch_10",
+      "note": "Page 165 (Chapter X)"
+    },
+    "0199": {
+      "page": "166",
+      "leaf": 198,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_04/ch_10",
+      "note": "Page 166 (Chapter X)"
+    },
+    "0200": {
+      "page": "167",
+      "leaf": 199,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_04/ch_10",
+      "note": "Page 167 (Chapter X)"
+    },
+    "0201": {
+      "page": "168",
+      "leaf": 200,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_04/ch_10",
+      "note": "Page 168 (Chapter X)"
+    },
+    "0202": {
+      "page": "169",
+      "leaf": 201,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_04/ch_10",
+      "note": "Page 169 (Chapter X)"
+    },
+    "0203": {
+      "page": "170",
+      "leaf": 202,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_04/ch_10",
+      "note": "Page 170 (Chapter X)"
+    },
+    "0204": {
+      "page": "171",
+      "leaf": 203,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_04/ch_10",
+      "note": "Page 171 (Chapter X)"
+    },
+    "0205": {
+      "page": "172",
+      "leaf": 204,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_04/ch_10",
+      "note": "Page 172 (Chapter X)"
+    },
+    "0206": {
+      "page": "173",
+      "leaf": 205,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_04/ch_10",
+      "note": "Page 173 (Chapter X)"
+    },
+    "0207": {
+      "page": "174",
+      "leaf": 206,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_04/ch_10",
+      "note": "Page 174 (Chapter X)"
+    },
+    "0208": {
+      "page": "175",
+      "leaf": 207,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_04/ch_10",
+      "note": "Page 175 (Chapter X)"
+    },
+    "0209": {
+      "page": "176",
+      "leaf": 208,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_04/ch_10",
+      "note": "Page 176 (Chapter X)"
+    },
+    "0210": {
+      "page": "177",
+      "leaf": 209,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_04/ch_10",
+      "note": "Page 177 (Chapter X)"
+    },
+    "0211": {
+      "page": "178",
+      "leaf": 210,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_04/ch_10",
+      "note": "Page 178 (Chapter X)"
+    },
+    "0212": {
+      "page": "179",
+      "leaf": 211,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_04/ch_10",
+      "note": "Page 179 (Chapter X)"
+    },
+    "0213": {
+      "page": "180",
+      "leaf": 212,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_04/ch_10",
+      "note": "Page 180 (Chapter X)"
+    },
+    "0214": {
+      "page": "181",
+      "leaf": 213,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_04/ch_10",
+      "note": "Page 181 (Chapter X)"
+    },
+    "0215": {
+      "page": "182",
+      "leaf": 214,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_04/ch_10",
+      "note": "Page 182 (Chapter X)"
+    },
+    "0216": {
+      "page": "183",
+      "leaf": 215,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_04/ch_11",
+      "note": "Page 183 (Chapter XI)"
+    },
+    "0217": {
+      "page": "184",
+      "leaf": 216,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_04/ch_11",
+      "note": "Page 184 (Chapter XI)"
+    },
+    "0218": {
+      "page": "185",
+      "leaf": 217,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_04/ch_11",
+      "note": "Page 185 (Chapter XI)"
+    },
+    "0219": {
+      "page": "186",
+      "leaf": 218,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_04/ch_11",
+      "note": "Page 186 (Chapter XI)"
+    },
+    "0220": {
+      "page": "187",
+      "leaf": 219,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_04/ch_11",
+      "note": "Page 187 (Chapter XI)"
+    },
+    "0221": {
+      "page": "188",
+      "leaf": 220,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_04/ch_11",
+      "note": "Page 188 (Chapter XI)"
+    },
+    "0222": {
+      "page": "189",
+      "leaf": 221,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_04/ch_11",
+      "note": "Page 189 (Chapter XI)"
+    },
+    "0223": {
+      "page": "190",
+      "leaf": 222,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_04/ch_11",
+      "note": "Page 190 (Chapter XI)"
+    },
+    "0224": {
+      "page": "191",
+      "leaf": 223,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_04/ch_11",
+      "note": "Page 191 (Chapter XI)"
+    },
+    "0225": {
+      "page": "192",
+      "leaf": 224,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_04/ch_11",
+      "note": "Page 192 (Chapter XI)"
+    },
+    "0226": {
+      "page": "193",
+      "leaf": 225,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_04/ch_11",
+      "note": "Page 193 (Chapter XI)"
+    },
+    "0227": {
+      "page": "194",
+      "leaf": 226,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_04/ch_11",
+      "note": "Page 194 (Chapter XI)"
+    },
+    "0228": {
+      "page": "195",
+      "leaf": 227,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_04/ch_11",
+      "note": "Page 195 (Chapter XI)"
+    },
+    "0229": {
+      "page": "196",
+      "leaf": 228,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_04/ch_11",
+      "note": "Page 196 (Chapter XI)"
+    },
+    "0230": {
+      "page": "197",
+      "leaf": 229,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_04/ch_11",
+      "note": "Page 197 (Chapter XI)"
+    },
+    "0231": {
+      "page": "198",
+      "leaf": 230,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_04/ch_11",
+      "note": "Page 198 (Chapter XI)"
+    },
+    "0232": {
+      "page": "199",
+      "leaf": 231,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_04/ch_11",
+      "note": "Page 199 (Chapter XI)"
+    },
+    "0233": {
+      "page": "200",
+      "leaf": 232,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_04/ch_11",
+      "note": "Page 200 (Chapter XI)"
+    },
+    "0234": {
+      "page": "201",
+      "leaf": 233,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_04/ch_11",
+      "note": "Page 201 (Chapter XI)"
+    },
+    "0235": {
+      "page": "202",
+      "leaf": 234,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_04/ch_11",
+      "note": "Page 202 (Chapter XI)"
+    },
+    "0236": {
+      "page": "203",
+      "leaf": 235,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_04/ch_11",
+      "note": "Page 203 (Chapter XI)"
+    },
+    "0237": {
+      "page": "204",
+      "leaf": 236,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_04/ch_11",
+      "note": "Page 204 (Chapter XI)"
+    },
+    "0238": {
+      "page": "205",
+      "leaf": 237,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_04/ch_11",
+      "note": "Page 205 (Chapter XI)"
+    },
+    "0239": {
+      "page": "206",
+      "leaf": 238,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_04/ch_11",
+      "note": "Page 206 (Chapter XI)"
+    },
+    "0240": {
+      "page": "207",
+      "leaf": 239,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_04/ch_11",
+      "note": "Page 207 (Chapter XI)"
+    },
+    "0241": {
+      "page": "208",
+      "leaf": 240,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_04/ch_11",
+      "note": "Page 208 (Chapter XI)"
+    },
+    "0242": {
+      "page": "209",
+      "leaf": 241,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_04/ch_11",
+      "note": "Page 209 (Chapter XI)"
+    },
+    "0243": {
+      "page": "210",
+      "leaf": 242,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_04/ch_11",
+      "note": "Page 210 (Chapter XI)"
+    },
+    "0244": {
+      "page": "211",
+      "leaf": 243,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_04/ch_12",
+      "note": "Page 211 (Chapter XII)"
+    },
+    "0245": {
+      "page": "212",
+      "leaf": 244,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_04/ch_12",
+      "note": "Page 212 (Chapter XII)"
+    },
+    "0246": {
+      "page": "213",
+      "leaf": 245,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_04/ch_12",
+      "note": "Page 213 (Chapter XII)"
+    },
+    "0247": {
+      "page": "214",
+      "leaf": 246,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_04/ch_12",
+      "note": "Page 214 (Chapter XII)"
+    },
+    "0248": {
+      "page": "215",
+      "leaf": 247,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_04/ch_12",
+      "note": "Page 215 (Chapter XII)"
+    },
+    "0249": {
+      "page": "216",
+      "leaf": 248,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_04/ch_12",
+      "note": "Page 216 (Chapter XII)"
+    },
+    "0250": {
+      "page": "217",
+      "leaf": 249,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_04/ch_12",
+      "note": "Page 217 (Chapter XII)"
+    },
+    "0251": {
+      "page": "218",
+      "leaf": 250,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_04/ch_12",
+      "note": "Page 218 (Chapter XII)"
+    },
+    "0252": {
+      "page": "219",
+      "leaf": 251,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_04/ch_12",
+      "note": "Page 219 (Chapter XII)"
+    },
+    "0253": {
+      "page": "220",
+      "leaf": 252,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_04/ch_12",
+      "note": "Page 220 (Chapter XII)"
+    },
+    "0254": {
+      "page": "221",
+      "leaf": 253,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_04/ch_12",
+      "note": "Page 221 (Chapter XII)"
+    },
+    "0255": {
+      "page": "222",
+      "leaf": 254,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_04/ch_12",
+      "note": "Page 222 (Chapter XII)"
+    },
+    "0256": {
+      "page": "223",
+      "leaf": 255,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_04/ch_12",
+      "note": "Page 223 (Chapter XII)"
+    },
+    "0257": {
+      "page": "224",
+      "leaf": 256,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_04/ch_12",
+      "note": "Page 224 (Chapter XII)"
+    },
+    "0258": {
+      "page": "225",
+      "leaf": 257,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_04/ch_13",
+      "note": "Page 225 (Chapter XIII)"
+    },
+    "0259": {
+      "page": "226",
+      "leaf": 258,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_04/ch_13",
+      "note": "Page 226 (Chapter XIII)"
+    },
+    "0260": {
+      "page": "227",
+      "leaf": 259,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_04/ch_13",
+      "note": "Page 227 (Chapter XIII)"
+    },
+    "0261": {
+      "page": "228",
+      "leaf": 260,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_04/ch_13",
+      "note": "Page 228 (Chapter XIII)"
+    },
+    "0262": {
+      "page": "229",
+      "leaf": 261,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_04/ch_13",
+      "note": "Page 229 (Chapter XIII)"
+    },
+    "0263": {
+      "page": "230",
+      "leaf": 262,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_04/ch_13",
+      "note": "Page 230 (Chapter XIII)"
+    },
+    "0264": {
+      "page": "231",
+      "leaf": 263,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_04/ch_13",
+      "note": "Page 231 (Chapter XIII)"
+    },
+    "0265": {
+      "page": "232",
+      "leaf": 264,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_04/ch_13",
+      "note": "Page 232 (Chapter XIII)"
+    },
+    "0266": {
+      "page": "233",
+      "leaf": 265,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_04/ch_13",
+      "note": "Page 233 (Chapter XIII)"
+    },
+    "0267": {
+      "page": "234",
+      "leaf": 266,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_04/ch_13",
+      "note": "Page 234 (Chapter XIII)"
+    },
+    "0268": {
+      "page": "235",
+      "leaf": 267,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_04/ch_13",
+      "note": "Page 235 (Chapter XIII)"
+    },
+    "0269": {
+      "page": "236",
+      "leaf": 268,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_04/ch_13",
+      "note": "Page 236 (Chapter XIII)"
+    },
+    "0270": {
+      "page": "237",
+      "leaf": 269,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_04/ch_13",
+      "note": "Page 237 (Chapter XIII)"
+    },
+    "0271": {
+      "page": "238",
+      "leaf": 270,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_04/ch_13",
+      "note": "Page 238 (Chapter XIII)"
+    },
+    "0272": {
+      "page": "239",
+      "leaf": 271,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_04/ch_13",
+      "note": "Page 239 (Chapter XIII)"
+    },
+    "0273": {
+      "page": "240",
+      "leaf": 272,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_04/ch_13",
+      "note": "Page 240 (Chapter XIII)"
+    },
+    "0274": {
+      "page": "241",
+      "leaf": 273,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_04/ch_13",
+      "note": "Page 241 (Chapter XIII)"
+    },
+    "0275": {
+      "page": "242",
+      "leaf": 274,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_04/ch_13",
+      "note": "Page 242 (Chapter XIII)"
+    },
+    "0276": {
+      "page": "243",
+      "leaf": 275,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_04/ch_13",
+      "note": "Page 243 (Chapter XIII)"
+    },
+    "0277": {
+      "page": "244",
+      "leaf": 276,
+      "kind": "body",
+      "status": "transcribed",
+      "unit": "part_04/ch_13",
+      "note": "Page 244 (Chapter XIII)"
+    },
+    "0278": {
+      "page": "ad-1",
+      "leaf": 277,
+      "kind": "archive_boilerplate",
+      "status": "archive_boilerplate",
+      "unit": "",
+      "note": "Publisher's Advertisement 1: The Makers of British Art"
+    },
+    "0279": {
+      "page": "ad-2",
+      "leaf": 278,
+      "kind": "archive_boilerplate",
+      "status": "archive_boilerplate",
+      "unit": "",
+      "note": "Publisher's Advertisement 2: The Scott Library (A–L)"
+    },
+    "0280": {
+      "page": "ad-3",
+      "leaf": 279,
+      "kind": "archive_boilerplate",
+      "status": "archive_boilerplate",
+      "unit": "",
+      "note": "Publisher's Advertisement 3: The Scott Library — continued (L–W)"
+    },
+    "0281": {
+      "page": "ad-4",
+      "leaf": 280,
+      "kind": "archive_boilerplate",
+      "status": "archive_boilerplate",
+      "unit": "",
+      "note": "Publisher's Advertisement 4: Walter Scott Publishing Co. Catalogue (p. 4)"
+    },
+    "0282": {
+      "page": "ad-5",
+      "leaf": 281,
+      "kind": "archive_boilerplate",
+      "status": "archive_boilerplate",
+      "unit": "",
+      "note": "Publisher's Advertisement 5: Walter Scott Publishing Co. Catalogue (p. 5)"
+    },
+    "0283": {
+      "page": "ad-6",
+      "leaf": 282,
+      "kind": "archive_boilerplate",
+      "status": "archive_boilerplate",
+      "unit": "",
+      "note": "Publisher's Advertisement 6: Great Writers: A New Series of Critical Biographies"
+    },
+    "0284": {
+      "page": "ad-7",
+      "leaf": 283,
+      "kind": "archive_boilerplate",
+      "status": "archive_boilerplate",
+      "unit": "",
+      "note": "Publisher's Advertisement 7: Walter Scott Publishing Co. Catalogue (p. 7)"
+    },
+    "0285": {
+      "page": "ad-8",
+      "leaf": 284,
+      "kind": "archive_boilerplate",
+      "status": "archive_boilerplate",
+      "unit": "",
+      "note": "Publisher's Advertisement 8: Walter Scott Publishing Co. Catalogue (p. 8)"
+    },
+    "0286": {
+      "page": "ad-9",
+      "leaf": 285,
+      "kind": "archive_boilerplate",
+      "status": "archive_boilerplate",
+      "unit": "",
+      "note": "Publisher's Advertisement 9: Walter Scott Publishing Co. Catalogue (p. 9)"
+    },
+    "0287": {
+      "page": "ad-10",
+      "leaf": 286,
+      "kind": "archive_boilerplate",
+      "status": "archive_boilerplate",
+      "unit": "",
+      "note": "Publisher's Advertisement 10: Every-Day Help Series of Useful Handbooks"
+    },
+    "0288": {
+      "page": "ad-11",
+      "leaf": 287,
+      "kind": "archive_boilerplate",
+      "status": "archive_boilerplate",
+      "unit": "",
+      "note": "Publisher's Advertisement 11: Walter Scott Publishing Co. Catalogue (p. 11)"
+    },
+    "0289": {
+      "page": "ad-12",
+      "leaf": 288,
+      "kind": "archive_boilerplate",
+      "status": "archive_boilerplate",
+      "unit": "",
+      "note": "Publisher's Advertisement 12: Walter Scott Publishing Co. Catalogue (p. 12)"
+    },
+    "0290": {
+      "page": "ad-13",
+      "leaf": 289,
+      "kind": "archive_boilerplate",
+      "status": "archive_boilerplate",
+      "unit": "",
+      "note": "Publisher's Advertisement 13: Walter Scott Publishing Co. Catalogue (p. 13)"
+    },
+    "0291": {
+      "page": "ad-14",
+      "leaf": 290,
+      "kind": "archive_boilerplate",
+      "status": "archive_boilerplate",
+      "unit": "",
+      "note": "Publisher's Advertisement 14: Count Tolstoy's Works & Booklets"
+    },
+    "0292": {
+      "page": "blank",
+      "leaf": 291,
+      "kind": "blank",
+      "status": "blank",
+      "unit": "",
+      "note": "Blank Rear Flyleaf (recto)"
+    },
+    "0293": {
+      "page": "blank",
+      "leaf": 292,
+      "kind": "blank",
+      "status": "blank",
+      "unit": "",
+      "note": "Blank Rear Flyleaf (verso)"
+    },
+    "0294": {
+      "page": "library_pocket",
+      "leaf": 293,
+      "kind": "archive_boilerplate",
+      "status": "archive_boilerplate",
+      "unit": "",
+      "note": "University of Toronto Library Card Pocket"
+    },
+    "0295": {
+      "page": "cover",
+      "leaf": 294,
+      "kind": "cover",
+      "status": "cover",
+      "unit": "",
+      "note": "Rear Inside Cloth Cover"
+    }
+  },
+  "collections": [
+    {
+      "path": "",
+      "navigation": "header",
+      "order": 1,
+      "type": "book",
+      "nav_title": "Science and Hypothesis",
+      "breadcrumb_title": "Science and Hypothesis",
+      "layout": "book",
+      "title": "Science and Hypothesis",
+      "book_title": "Science and Hypothesis",
+      "book_subtitle": "La Science et l'Hypothèse — Henri Poincaré (1902 / English 1905)",
+      "author": "Henri Poincaré",
+      "year": 1902,
+      "edition_year": 1905,
+      "tracks": "English: index | French: title-fr | Summary: summary",
+      "excerpt": "Poincaré's complete four-part 1902/1905 treatise on arithmetic recurrence, non-Euclidean geometry, conventionalism, classical mechanics, thermodynamics, probability, optics, and electrodynamics.",
+      "kicker": "Primary Edition · 1902 / 1905 · Complete 4 Parts (Chs. I–XIII) · 294 Scans",
+      "description": "Poincaré's foundational four-part treatise on mathematical induction, the continuum, non-Euclidean geometry, classical mechanics, probability, and electrodynamics—assembled directly from 294 archival 1905 scans.",
+      "card_image": "_static/figures/fig2_poincare_dictionary_inversion.svg",
+      "anchors": [
+        "science-and-hypothesis-index"
+      ],
+      "rubric": "*La Science et l'Hypothèse* — Henri Poincaré (1902 / 1905)",
+      "title_page_lines": [
+        "**Author**: :person:`Henri Poincaré <poincare>` (1854–1912)",
+        "**First French Edition (1902)**: *La Science et l'Hypothèse*, Bibliothèque de Philosophie scientifique (Paris: Ernest Flammarion, 1902)",
+        "**Primary Scanned English Edition (1905)**: Translated by :person:`W. J. Greenstreet <greenstreet>` with Preface by :person:`Sir Joseph Larmor <larmor>` (London: Walter Scott, 1905; 294 archival scans from Internet Archive ``scienceandhypoth00poinuoft``), collated with :person:`George Bruce Halsted <halsted>`'s 1905 American edition",
+        "**GEOMETOR Digital Edition**: Source-First Book Codex (*English · French · Summary · Notes*) with Exact Symbolic Conformal Disk Models"
+      ],
+      "epigraph": {
+        "quote": "“The geometrical axioms are therefore neither synthetic *a priori* intuitions nor experimental facts. They are *conventions*. Our choice among all possible conventions is *guided* by experimental facts; but it remains *free*, and is only limited by the necessity of avoiding every contradiction... In other words, *the axioms of geometry* (I do not speak of those of arithmetic) *are only definitions in disguise*.”",
+        "attribution": ":person:`Henri Poincaré <poincare>`, :cite:`*La Science et l'Hypothèse* <poincare-1902>`, Chapitre III (*pp. 66–67 / EN p. 50*)"
+      },
+      "collection_heading": "Table of Contents",
+      "collection": {
+        "sort": "order"
+      },
+      "extra_blocks": [
+        "----",
+        "Scholarly Apparatus\n-------------------\n\n* :ref:`Poincaré Translation Dictionary & Cross-Corpus Concordance <concordance>` — Two-column Euclidean-to-Lobachevskian dictionary and ``PC.01``–``PC.12`` cross-mappings across ``geometor/euclid``, ``geometor/elements``, ``geometor/hilbert``, ``geometor/bertrand-russell``, ``geometor/hoenen``, ``geometor/klein``, ``geometor/pappus``, ``geometor/casey``, ``geometor/lemoine``, and ``geometor/wildberger``.\n* :ref:`Bibliography <bibliography>` — Primary 1902/1905 public-domain editions, Poincaré's 1882–1902 memoirs, the 1898–1900 Russell–Poincaré debate, and Hoenen's 1954 critique.\n* :ref:`People <persons>` — Twenty-eight geometers, physicists, and philosophers cited across treatise and commentary.\n* :ref:`Technical Glossary <glossary>` — French (1902), German, Latin, and English terminology of geometric conventionalism, conformal disk inversion, and Rational Trigonometry.",
+        ".. toctree::\n   :maxdepth: 1\n   :hidden:\n   :caption: Scholarly Apparatus\n\n   concordance\n   people/index\n   glossary",
+        ".. toctree::\n   :maxdepth: 1\n   :hidden:\n   :caption: Title Pages\n\n   title-fr"
+      ]
+    },
+    {
+      "path": "part_01",
+      "layout": "book",
+      "order": 1,
+      "title": "Part I: Number and Magnitude",
+      "breadcrumb_title": "Part I",
+      "meta": {
+        "canonical_id": "Part I"
+      },
+      "excerpt": "Complete mathematical induction, reasoning by recurrence, Dedekind cuts vs. Fechner's perceptual continuum, and the topological origins of Analysis Situs.",
+      "anchors": [
+        "science-and-hypothesis-part-01"
+      ],
+      "rubric": "*Première Partie : Le Nombre et la Grandeur* — Henri Poincaré (1902 / 1905)",
+      "intro": "An examination of mathematical reasoning and the continuum across complete induction (reasoning by recurrence), Dedekind cuts, Fechner's perceptual continuum, and the topological foundations of Analysis Situs.",
+      "collection_heading": "Chapters",
+      "collection": {
+        "sort": "order"
+      }
+    },
+    {
+      "path": "part_02",
+      "layout": "book",
+      "order": 2,
+      "title": "Part II: Space",
+      "breadcrumb_title": "Part II",
+      "meta": {
+        "canonical_id": "Part II"
+      },
+      "excerpt": "Non-Euclidean geometries, Euclidean circle inversion, the translation dictionary, the heated-disk world, Lie transformation groups, stellar parallax, and geometric conventionalism.",
+      "anchors": [
+        "science-and-hypothesis-part-02"
+      ],
+      "rubric": "*Deuxième Partie : L'Espace* — Henri Poincaré (1902 / 1905)",
+      "intro": "Poincaré's celebrated exposition of non-Euclidean geometries, the Euclidean disk translation dictionary, visual and motor space, the heated-disk world, Lie transformation groups, stellar parallax, and geometric conventionalism.",
+      "collection_heading": "Chapters",
+      "collection": {
+        "sort": "order"
+      }
+    },
+    {
+      "path": "part_03",
+      "layout": "book",
+      "order": 3,
+      "title": "Part III: Force",
+      "breadcrumb_title": "Part III",
+      "meta": {
+        "canonical_id": "Part III"
+      },
+      "excerpt": "Classical mechanics, relativity of space and time, Kirchhoff's force-and-mass conventions, Newton's rotating-Earth argument, Helmholtzian energetics, and thermodynamics.",
+      "anchors": [
+        "science-and-hypothesis-part-03"
+      ],
+      "rubric": "*Troisième Partie : La Force* — Henri Poincaré (1902 / 1905)",
+      "intro": "Poincaré's critical examination of classical mechanics, generalized inertia, relative versus absolute rotation, conservation of energy, and Clausius's second law of thermodynamics.",
+      "collection_heading": "Chapters",
+      "collection": {
+        "sort": "order"
+      }
+    },
+    {
+      "path": "part_04",
+      "layout": "book",
+      "order": 4,
+      "title": "Part IV: Nature",
+      "breadcrumb_title": "Part IV",
+      "meta": {
+        "canonical_id": "Part IV"
+      },
+      "excerpt": "Experimental hypotheses in mathematical physics, structural continuity of physical theories, the calculus of probabilities, Fresnel-to-Maxwell optics, and Ampère-to-Lorentz electrodynamics.",
+      "anchors": [
+        "science-and-hypothesis-part-04"
+      ],
+      "rubric": "*Quatrième Partie : La Nature* — Henri Poincaré (1902 / 1905)",
+      "intro": "Poincaré's defense of mathematical physics and structural realism across experimental generalization, modern physical theories, the calculus of probabilities, optics, electricity, and electrodynamics.",
+      "collection_heading": "Chapters",
+      "collection": {
+        "sort": "order"
+      }
+    }
+  ],
+  "units": [
+    {
+      "slug": "preface",
+      "part": "",
+      "source_key": "preface",
+      "order": 0,
+      "canonical_id": "Prefaces",
+      "title": "Prefaces & Introduction",
+      "breadcrumb_title": "Prefaces",
+      "rubric": "Translator's Note (W. J. Greenstreet), Introduction (Sir Joseph Larmor) & Author's Preface (Henri Poincaré, 1905)",
+      "excerpt": "W. J. Greenstreet's Translator's Note (p. ix), Sir Joseph Larmor's Cambridge Introduction (pp. xi–xx), and Henri Poincaré's Author's Preface classifying the three kinds of scientific hypotheses (pp. xxi–xxvii).",
+      "folios": [
+        "0014",
+        "0016",
+        "0017",
+        "0018",
+        "0019",
+        "0020",
+        "0021",
+        "0022",
+        "0023",
+        "0024",
+        "0025",
+        "0026",
+        "0027",
+        "0028",
+        "0029",
+        "0030",
+        "0031",
+        "0032"
+      ],
+      "pages": "ix, xi–xxvii",
+      "page_first": "ix",
+      "has_fr": true,
+      "fr_title": "Introduction (Flammarion, 1902)",
+      "fr_canonical_id": "Introduction",
+      "fr_rubric": "Henri Poincaré — *La Science et l'Hypothèse* (Introduction, Flammarion 1902, pp. 1–7)",
+      "anchors": [
+        "science-and-hypothesis-preface",
+        "science-and-hypothesis-preface-en"
+      ],
+      "fr_anchors": [
+        "science-and-hypothesis-preface-fr"
+      ],
+      "inserts": []
+    },
+    {
+      "slug": "part_01/ch_01",
+      "part": "part_01",
+      "source_key": "part_01/ch_01",
+      "order": 1,
+      "canonical_id": "Chapter I",
+      "title": "Chapter I: On the Nature of Mathematical Reasoning",
+      "breadcrumb_title": "Chapter I",
+      "rubric": "Henri Poincaré — *Science and Hypothesis*, Part I (*Number and Magnitude*), Chapter I",
+      "excerpt": "How complete mathematical induction (reasoning by recurrence) reconciles absolute rigor with genuine creativity as arithmetic's true synthetic a priori intuition (pp. 1–16).",
+      "folios": [
+        "0034",
+        "0035",
+        "0036",
+        "0037",
+        "0038",
+        "0039",
+        "0040",
+        "0041",
+        "0042",
+        "0043",
+        "0044",
+        "0045",
+        "0046",
+        "0047",
+        "0048",
+        "0049"
+      ],
+      "pages": "1–16",
+      "page_first": "1",
+      "has_fr": true,
+      "fr_title": "Chapitre I : Sur la nature du raisonnement mathématique",
+      "fr_canonical_id": "Chapitre I",
+      "fr_rubric": "Henri Poincaré — *La Science et l'Hypothèse* (Première Partie, Chapitre I, Flammarion 1902, pp. 9–28)",
+      "anchors": [
+        "science-and-hypothesis-part-01-ch-01",
+        "science-and-hypothesis-ch-01",
+        "science-and-hypothesis-ch-01-en",
+        "science-and-hypothesis-unit-1-en"
+      ],
+      "fr_anchors": [
+        "science-and-hypothesis-part-01-ch-01-fr",
+        "science-and-hypothesis-ch-01-fr",
+        "science-and-hypothesis-unit-1-fr"
+      ],
+      "inserts": []
+    },
+    {
+      "slug": "part_01/ch_02",
+      "part": "part_01",
+      "source_key": "part_01/ch_02",
+      "order": 2,
+      "canonical_id": "Chapter II",
+      "title": "Chapter II: Mathematical Magnitude and Experiment",
+      "breadcrumb_title": "Chapter II",
+      "rubric": "Henri Poincaré — *Science and Hypothesis*, Part I (*Number and Magnitude*), Chapter II",
+      "excerpt": "From Fechner's perceptual continuum (A = B, B = C, A < C) to Kronecker/Dedekind cuts, multidimensional continua, and Analysis Situs (pp. 17–34).",
+      "folios": [
+        "0050",
+        "0051",
+        "0052",
+        "0053",
+        "0054",
+        "0055",
+        "0056",
+        "0057",
+        "0058",
+        "0059",
+        "0060",
+        "0061",
+        "0062",
+        "0063",
+        "0064",
+        "0065",
+        "0066",
+        "0067"
+      ],
+      "pages": "17–34",
+      "page_first": "17",
+      "has_fr": true,
+      "fr_title": "Chapitre II : La grandeur mathématique et l'expérience",
+      "fr_canonical_id": "Chapitre II",
+      "fr_rubric": "Henri Poincaré — *La Science et l'Hypothèse* (Première Partie, Chapitre II, Flammarion 1902, pp. 29–48)",
+      "anchors": [
+        "science-and-hypothesis-part-01-ch-02",
+        "science-and-hypothesis-ch-02",
+        "science-and-hypothesis-ch-02-en"
+      ],
+      "fr_anchors": [
+        "science-and-hypothesis-part-01-ch-02-fr",
+        "science-and-hypothesis-ch-02-fr"
+      ],
+      "inserts": [
+        {
+          "after_substring": "divided into two half-rays",
+          "rst": ".. picture:: /_static/figures/fig1_recurrence_continuum_cuts.svg\n   :alt: Dedekind cut at sqrt(2)/2 splitting the rational continuum compared with Fechner's perceptual threshold interval.\n   :caption: **Fig. 1 — Dedekind's Irrational Cut vs. the Perceptual Continuum.** On the quarter unit circle :g:`( Ex Ey ) <fig1_recurrence_continuum_cuts:( Ex Ey )>`, the unit-square diagonal :g:`OS <fig1_recurrence_continuum_cuts:/ O S />` meets the arc at :g:`D (√2/2, √2/2) <fig1_recurrence_continuum_cuts:D>`, projecting to the exact Dedekind cut :g:`Dₓ = √2/2 <fig1_recurrence_continuum_cuts:Dx>` via :g:`/ D Dx / <fig1_recurrence_continuum_cuts:/ D Dx />`, strictly bracketed within the perceptual threshold band :g:`[Q₁, Q₂] = [2/3, 3/4] <fig1_recurrence_continuum_cuts:/ Q1 Q2 />` illustrating Fechner's non-transitive triad (:math:`A = B`, :math:`B = C`, :math:`A < C`)."
+        }
+      ]
+    },
+    {
+      "slug": "part_02/ch_03",
+      "part": "part_02",
+      "source_key": "part_02/ch_03",
+      "order": 1,
+      "canonical_id": "Chapter III",
+      "title": "Chapter III: Non-Euclidean Geometries",
+      "breadcrumb_title": "Chapter III",
+      "rubric": "Henri Poincaré — *Science and Hypothesis*, Part II (*Space*), Chapter III",
+      "excerpt": "Lobachevsky, Bolyai, and Riemann's geometries, Poincaré's Euclidean disk translation dictionary, implicit axioms, the Fourth Geometry, Lie, Hilbert, and geometric conventionalism (pp. 35–50).",
+      "folios": [
+        "0068",
+        "0069",
+        "0070",
+        "0071",
+        "0072",
+        "0073",
+        "0074",
+        "0075",
+        "0076",
+        "0077",
+        "0078",
+        "0079",
+        "0080",
+        "0081",
+        "0082",
+        "0083"
+      ],
+      "pages": "35–50",
+      "page_first": "35",
+      "has_fr": true,
+      "fr_title": "Chapitre III : Les géométries non euclidiennes",
+      "fr_canonical_id": "Chapitre III",
+      "fr_rubric": "Henri Poincaré — *La Science et l'Hypothèse* (Deuxième Partie, Chapitre III, Flammarion 1902, pp. 49–67)",
+      "anchors": [
+        "science-and-hypothesis-part-02-ch-03",
+        "science-and-hypothesis-ch-03",
+        "science-and-hypothesis-ch-03-en",
+        "science-and-hypothesis-unit-2-en"
+      ],
+      "fr_anchors": [
+        "science-and-hypothesis-part-02-ch-03-fr",
+        "science-and-hypothesis-ch-03-fr",
+        "science-and-hypothesis-unit-2-fr"
+      ],
+      "inserts": [
+        {
+          "after_substring": "corresponding each to each, just as in ordinary dictionaries",
+          "rst": ".. picture:: /_static/figures/fig3_lobachevsky_parallels.svg\n   :alt: Lobachevsky limiting horoparallels and ultraparallels through P relative to base geodesic L_hyp.\n   :caption: **Fig. 3 — Independence of Euclid's Fifth Postulate.** Relative to the base hyperbolic line :g:`L_hyp <fig3_lobachevsky_parallels:L_hyp>` joining Pythagorean ideal endpoints :g:`U_L (4/5, -3/5) <fig3_lobachevsky_parallels:UL>` and :g:`V_L (-4/5, -3/5) <fig3_lobachevsky_parallels:VL>`, through the exterior point :g:`P (1/6, 2/5) <fig3_lobachevsky_parallels:P>` pass two asymptotic limiting horoparallels (:g:`l₁ <fig3_lobachevsky_parallels:l1>`, :g:`l₂ <fig3_lobachevsky_parallels:l2>`) and infinitely many strictly disjoint ultraparallels (:g:`m₁ <fig3_lobachevsky_parallels:m1>`, :g:`m₂ <fig3_lobachevsky_parallels:m2>`)."
+        },
+        {
+          "after_substring": "- *Etc.*\n     - *Etc.*",
+          "rst": ".. picture:: /_static/figures/fig2_poincare_dictionary_inversion.svg\n   :alt: Poincaré's Translation Dictionary showing Euclidean circle inversion OP * OP* = 1 and orthogonal hyperbolic geodesic through P and Q.\n   :caption: **Fig. 2 — Poincaré's Non-Euclidean Translation Dictionary.** Given interior points :g:`P (1/2, 1/4) <fig2_poincare_dictionary_inversion:P>` and :g:`Q (-2/5, 2/5) <fig2_poincare_dictionary_inversion:Q>` inside the fundamental horizon :g:`Ω <fig2_poincare_dictionary_inversion:Omega>`, Euclidean inversion along :g:`/ O Pstar / <fig2_poincare_dictionary_inversion:/ O Pstar />` yields :g:`P* (8/5, 4/5) <fig2_poincare_dictionary_inversion:Pstar>`. The unique circle :g:`( P Q Pstar ) <fig2_poincare_dictionary_inversion:( P Q Pstar )>` with rational center :g:`C (9/16, 33/16) <fig2_poincare_dictionary_inversion:C>` cuts :g:`Ω <fig2_poincare_dictionary_inversion:Omega>` orthogonally (:math:`|OC|^2 - r^2 = 1`) at ideal points :g:`U <fig2_poincare_dictionary_inversion:U>` and :g:`V <fig2_poincare_dictionary_inversion:V>`, defining the hyperbolic straight line :g:`( U V ) <fig2_poincare_dictionary_inversion:( U V )>`."
+        },
+        {
+          "after_substring": "analogous to those of Euclid.",
+          "rst": ".. picture:: /_static/figures/fig4_ideal_hyperbolic_triangle.svg\n   :alt: Rational Pythagorean ideal hyperbolic triangle U1 U2 U3 with zero interior angles and maximum angular defect pi.\n   :caption: **Fig. 4 — Rational Ideal Hyperbolic Triangle (Angle Sum** :math:`0^\\circ`, **Defect** :math:`\\pi`). Ideal vertices :g:`U₁ (1, 0) <fig4_ideal_hyperbolic_triangle:U1>`, :g:`U₂ (-3/5, 4/5) <fig4_ideal_hyperbolic_triangle:U2>`, and :g:`U₃ (-3/5, -4/5) <fig4_ideal_hyperbolic_triangle:U3>` on :g:`Ω <fig4_ideal_hyperbolic_triangle:Omega>` bound :g:`△U₁U₂U₃ <fig4_ideal_hyperbolic_triangle:< U1 U2 U3 >>` via orthogonal circles :g:`( U1 U2 ) <fig4_ideal_hyperbolic_triangle:( U1 U2 )>`, :g:`( U2 U3 ) <fig4_ideal_hyperbolic_triangle:( U2 U3 )>` (center :g:`C₂₃ (-5/3, 0) <fig4_ideal_hyperbolic_triangle:C23>`), and :g:`( U1 U3 ) <fig4_ideal_hyperbolic_triangle:( U1 U3 )>` whose tangents coincide at all three vertices (exact spreads :math:`(0, 0, 0)`).\n\n.. picture:: /_static/figures/fig5_saccheri_angular_defect.svg\n   :alt: Saccheri quadrilateral A1A2B2B1 with acute summit spread 64/145 < 1 and right hyperbolic triangle OAB with acute spreads 9/34 < 1/2.\n   :caption: **Fig. 5 — Saccheri's Acute Angle Hypothesis & Triangle Angular Defect.** Over base :g:`A₁A₂ <fig5_saccheri_angular_defect:/ A1 A2 />` (:g:`A₁ <fig5_saccheri_angular_defect:A1>`, :g:`A₂ <fig5_saccheri_angular_defect:A2>`) with equal perpendicular legs :g:`( A1 B1 ) <fig5_saccheri_angular_defect:( A1 B1 )>` and :g:`( A2 B2 ) <fig5_saccheri_angular_defect:( A2 B2 )>` (:math:`q_{\\mathrm{UHG}} = -225/64`), the summit :g:`( B1 B2 ) <fig5_saccheri_angular_defect:( B1 B2 )>` meets the legs at :g:`B₁ <fig5_saccheri_angular_defect:B1>` and :g:`B₂ <fig5_saccheri_angular_defect:B2>` with strictly acute rational spread :math:`s = 64/145 < 1`; likewise right triangle :math:`OAB` (:g:`O <fig5_saccheri_angular_defect:O>`, :g:`A <fig5_saccheri_angular_defect:A>`, :g:`B <fig5_saccheri_angular_defect:B>`, hypotenuse :g:`( A B ) <fig5_saccheri_angular_defect:( A B )>`) exhibits vertex spreads :math:`9/34 < 1/2`.\n\n.. note::\n\n   **Critical Restoration — Hilbert's Non-Archimedean Geometries (Flammarion 1902, FR pp. 63–64):** Because :person:`Greenstreet <greenstreet>`'s 1905 London translation of Chapter III followed Poincaré's 1891 *Revue générale des sciences* text prior to his 1902 insertion on :person:`Hilbert <hilbert>`, the paragraph *Les Géométries de Hilbert* (present on our synchronized French track) was omitted on EN p. 48 and is restored here directly from the 1902 Flammarion witness:\n\n   *Hilbert's Geometries.*—Finally, M. :person:`Veronese <veronese>` and M. :person:`Hilbert <hilbert>` have imagined new geometries stranger still, which they call *non-Archimedean*. They construct them by rejecting the *axiom of Archimedes*, in virtue of which any given length, multiplied by a sufficiently large integer, will eventually surpass any other given length however great it may be. Upon a non-Archimedean straight line, all the points of our ordinary geometry exist, yet there is an infinity of others which come to intercalate themselves among them, in such a way that between two segments which geometers of the old school would have regarded as contiguous, one can pack an infinity of new points. In a word, non-Archimedean space is no longer a continuum of the second order, to employ the language of the preceding chapter, but a :term:`continuum of the third order <continu-troisieme-ordre>`."
+        }
+      ]
+    },
+    {
+      "slug": "part_02/ch_04",
+      "part": "part_02",
+      "source_key": "part_02/ch_04",
+      "order": 2,
+      "canonical_id": "Chapter IV",
+      "title": "Chapter IV: Space and Geometry",
+      "breadcrumb_title": "Chapter IV",
+      "rubric": "Henri Poincaré — *Science and Hypothesis*, Part II (*Space*), Chapter IV",
+      "excerpt": "Visual, tactile, and motor space vs. geometrical space, voluntarily compensated displacements of rigid solids, Poincaré's heated-disk world, and transformation groups (pp. 51–71).",
+      "folios": [
+        "0084",
+        "0085",
+        "0086",
+        "0087",
+        "0088",
+        "0089",
+        "0090",
+        "0091",
+        "0092",
+        "0093",
+        "0094",
+        "0095",
+        "0096",
+        "0097",
+        "0098",
+        "0099",
+        "0100",
+        "0101",
+        "0102",
+        "0103",
+        "0104"
+      ],
+      "pages": "51–71",
+      "page_first": "51",
+      "has_fr": true,
+      "fr_title": "Chapitre IV : L'espace et la géométrie",
+      "fr_canonical_id": "Chapitre IV",
+      "fr_rubric": "Henri Poincaré — *La Science et l'Hypothèse* (Deuxième Partie, Chapitre IV, Flammarion 1902, pp. 68–91)",
+      "anchors": [
+        "science-and-hypothesis-part-02-ch-04",
+        "science-and-hypothesis-ch-04",
+        "science-and-hypothesis-ch-04-en",
+        "science-and-hypothesis-unit-3-en"
+      ],
+      "fr_anchors": [
+        "science-and-hypothesis-part-02-ch-04-fr",
+        "science-and-hypothesis-ch-04-fr",
+        "science-and-hypothesis-unit-3-fr"
+      ],
+      "inserts": [
+        {
+          "after_substring": "*this will be non-Euclidean geometry*",
+          "rst": ".. picture:: /_static/figures/fig6_heated_disk_refraction.svg\n   :alt: Poincaré's Heated-Disk thought experiment with concentric isothermals and circular refracted light rays orthogonal to the boundary.\n   :caption: **Fig. 6 — Poincaré's Heated-Disk Non-Euclidean World** (:math:`T \\propto R^2 - r^2`). Concentric isothermals :g:`iso1 <fig6_heated_disk_refraction:iso1>` (:math:`r=2/5`), :g:`iso2 <fig6_heated_disk_refraction:iso2>` (:math:`r=7/10`), and :g:`iso3 <fig6_heated_disk_refraction:iso3>` (:math:`r=9/10`) cool from :g:`O (T = T₀) <fig6_heated_disk_refraction:O>` to absolute zero on :g:`Ω <fig6_heated_disk_refraction:Omega>`. Under refractive index :math:`n(r) \\propto (R^2 - r^2)^{-1}`, optical rays (:g:`ray1 <fig6_heated_disk_refraction:ray1>`–:g:`ray4 <fig6_heated_disk_refraction:ray4>`) emitted from :g:`S (0, -2/5) <fig6_heated_disk_refraction:S>` bend along orthogonal circles to ideal endpoints :g:`U₁ <fig6_heated_disk_refraction:U1>`–:g:`U₄ <fig6_heated_disk_refraction:U4>`."
+        },
+        {
+          "at_end": true,
+          "rst": ".. picture:: /_static/figures/fig7_cayley_klein_beltrami_bridge.svg\n   :alt: Exact radial projection K(P) = 2P/(1 + ||P||^2) connecting the Poincaré conformal arc UV to the straight Beltrami-Klein chord UV.\n   :caption: **Fig. 7 — The Beltrami–Klein / Poincaré Radial Bridge.** For ideal endpoints :g:`U (1, 0) <fig7_cayley_klein_beltrami_bridge:U>` and :g:`V (0, 1) <fig7_cayley_klein_beltrami_bridge:V>` on :g:`Ω <fig7_cayley_klein_beltrami_bridge:Omega>`, Euclidean straightedge rays :g:`/ O K1 / <fig7_cayley_klein_beltrami_bridge:/ O K1 />` and :g:`/ O K2 / <fig7_cayley_klein_beltrami_bridge:/ O K2 />` from :g:`O <fig7_cayley_klein_beltrami_bridge:O>` through Poincaré points :g:`P₁ (2/5, 1/5) <fig7_cayley_klein_beltrami_bridge:P1>` and :g:`P₂ (1/5, 2/5) <fig7_cayley_klein_beltrami_bridge:P2>` on conformal arc :g:`( U V ) <fig7_cayley_klein_beltrami_bridge:( U V )>` intersect the straight Beltrami–Klein chord :g:`/ U V / <fig7_cayley_klein_beltrami_bridge:/ U V />` at exact Weierstrass images :g:`K₁ (2/3, 1/3) <fig7_cayley_klein_beltrami_bridge:K1>` and :g:`K₂ (1/3, 2/3) <fig7_cayley_klein_beltrami_bridge:K2>` where :math:`K(P) = 2P/(1 + \\|P\\|^2)`."
+        }
+      ]
+    },
+    {
+      "slug": "part_02/ch_05",
+      "part": "part_02",
+      "source_key": "part_02/ch_05",
+      "order": 3,
+      "canonical_id": "Chapter V",
+      "title": "Chapter V: Experiment and Geometry",
+      "breadcrumb_title": "Chapter V",
+      "rubric": "Henri Poincaré — *Science and Hypothesis*, Part II (*Space*), Chapter V",
+      "excerpt": "Stellar parallax holism, impossibility of an isolated criterion of rectilinearity, the law of relativity, eight-rod contact polyhedra, and ancestral adaptation (pp. 72–88).",
+      "folios": [
+        "0105",
+        "0106",
+        "0107",
+        "0108",
+        "0109",
+        "0110",
+        "0111",
+        "0112",
+        "0113",
+        "0114",
+        "0115",
+        "0116",
+        "0117",
+        "0118",
+        "0119",
+        "0120",
+        "0121"
+      ],
+      "pages": "72–88",
+      "page_first": "72",
+      "has_fr": true,
+      "fr_title": "Chapitre V : L'expérience et la géométrie",
+      "fr_canonical_id": "Chapitre V",
+      "fr_rubric": "Henri Poincaré — *La Science et l'Hypothèse* (Deuxième Partie, Chapitre V, Flammarion 1902, pp. 92–109)",
+      "anchors": [
+        "science-and-hypothesis-part-02-ch-05",
+        "science-and-hypothesis-ch-05",
+        "science-and-hypothesis-ch-05-en",
+        "science-and-hypothesis-unit-4-en"
+      ],
+      "fr_anchors": [
+        "science-and-hypothesis-part-02-ch-05-fr",
+        "science-and-hypothesis-ch-05-fr",
+        "science-and-hypothesis-unit-4-fr"
+      ],
+      "inserts": [
+        {
+          "after_substring": "Euclidean geometry, therefore, has nothing to fear from fresh experiments.",
+          "rst": ".. picture:: /_static/figures/fig8_stellar_parallax_conventionalism.svg\n   :alt: Stellar parallax triangle S1 S2 S3 comparing Lobachevskian geodesics against Euclidean chords with refracted light rays.\n   :caption: **Fig. 8 — Stellar Parallax & Geometric Conventionalism (Ch. V § 3).** Between astronomical stations :g:`S₁ (-3/5, -2/5) <fig8_stellar_parallax_conventionalism:S1>`, :g:`S₂ (3/5, -2/5) <fig8_stellar_parallax_conventionalism:S2>`, and :g:`S₃ (0, 3/4) <fig8_stellar_parallax_conventionalism:S3>` inside :g:`Ω <fig8_stellar_parallax_conventionalism:Omega>`, an observed angle sum :math:`\\alpha + \\beta + \\gamma < \\pi` along circular trajectories :g:`( S1 S2 ) <fig8_stellar_parallax_conventionalism:( S1 S2 )>`, :g:`( S2 S3 ) <fig8_stellar_parallax_conventionalism:( S2 S3 )>`, :g:`( S3 S1 ) <fig8_stellar_parallax_conventionalism:( S3 S1 )>` can be interpreted indifferently as rectilinear light in Lobachevskian space or gently curved optical rays in Euclidean space (reference chords :g:`/ S1 S2 / <fig8_stellar_parallax_conventionalism:/ S1 S2 />`, :g:`/ S2 S3 / <fig8_stellar_parallax_conventionalism:/ S2 S3 />`, :g:`/ S3 S1 / <fig8_stellar_parallax_conventionalism:/ S3 S1 />`)."
+        },
+        {
+          "at_end": true,
+          "rst": ".. note::\n\n   **Critical Restoration — Ancestral Experience (Flammarion 1902, FR p. 109):** The concluding section of Part II in Flammarion 1902 (*L'expérience ancestrale*, FR p. 109; translated in :person:`Halsted <halsted>` 1905) was omitted at the end of Greenstreet p. 88 and is restored here:\n\n   *Ancestral Experience.*—It has often been said that if individual experience could not create geometry, the same is not true of ancestral experience. But what is meant by that? Is it meant that we cannot experimentally demonstrate Euclid's postulate, but that our ancestors have been able to do so? Not in the least. It is meant that by natural selection our mind has *adapted* itself to the conditions of the external world, that it has adopted the geometry *most advantageous* to the species; or in other words *the most convenient*. That is entirely in conformity with our conclusions: geometry is not true, it is advantageous."
+        }
+      ]
+    },
+    {
+      "slug": "part_03/ch_06",
+      "part": "part_03",
+      "source_key": "part_03/ch_06",
+      "order": 1,
+      "canonical_id": "Chapter VI",
+      "title": "Chapter VI: The Classical Mechanics",
+      "breadcrumb_title": "Chapter VI",
+      "rubric": "Henri Poincaré — *Science and Hypothesis*, Part III (*Force*), Chapter VI",
+      "excerpt": "Denial of absolute space, time, and simultaneity; generalized inertia; Kirchhoff's conventional definitions of force and mass; and Andrade's anthropomorphic Thread School (pp. 89–110).",
+      "folios": [
+        "0122",
+        "0123",
+        "0124",
+        "0125",
+        "0126",
+        "0127",
+        "0128",
+        "0129",
+        "0130",
+        "0131",
+        "0132",
+        "0133",
+        "0134",
+        "0135",
+        "0136",
+        "0137",
+        "0138",
+        "0139",
+        "0140",
+        "0141",
+        "0142",
+        "0143"
+      ],
+      "pages": "89–110",
+      "page_first": "89",
+      "has_fr": true,
+      "fr_title": "Chapitre VI : La mécanique classique",
+      "fr_canonical_id": "Chapitre VI",
+      "fr_rubric": "Henri Poincaré — *La Science et l'Hypothèse* (Troisième Partie, Chapitre VI, Flammarion 1902, pp. 110–134)",
+      "anchors": [
+        "science-and-hypothesis-part-03-ch-06",
+        "science-and-hypothesis-ch-06",
+        "science-and-hypothesis-ch-06-en"
+      ],
+      "fr_anchors": [
+        "science-and-hypothesis-part-03-ch-06-fr",
+        "science-and-hypothesis-ch-06-fr"
+      ],
+      "inserts": []
+    },
+    {
+      "slug": "part_03/ch_07",
+      "part": "part_03",
+      "source_key": "part_03/ch_07",
+      "order": 2,
+      "canonical_id": "Chapter VII",
+      "title": "Chapter VII: Relative and Absolute Motion",
+      "breadcrumb_title": "Chapter VII",
+      "rubric": "Henri Poincaré — *Science and Hypothesis*, Part III (*Force*), Chapter VII",
+      "excerpt": "Galilean relativity, Newton's absolute-space argument, Foucault's pendulum on a cloud-covered Earth, and Copernican simplicity (pp. 111–122).",
+      "folios": [
+        "0144",
+        "0145",
+        "0146",
+        "0147",
+        "0148",
+        "0149",
+        "0150",
+        "0151",
+        "0152",
+        "0153",
+        "0154",
+        "0155"
+      ],
+      "pages": "111–122",
+      "page_first": "111",
+      "has_fr": true,
+      "fr_title": "Chapitre VII : Le mouvement relatif et le mouvement absolu",
+      "fr_canonical_id": "Chapitre VII",
+      "fr_rubric": "Henri Poincaré — *La Science et l'Hypothèse* (Troisième Partie, Chapitre VII, Flammarion 1902, pp. 135–147)",
+      "anchors": [
+        "science-and-hypothesis-part-03-ch-07",
+        "science-and-hypothesis-ch-07",
+        "science-and-hypothesis-ch-07-en"
+      ],
+      "fr_anchors": [
+        "science-and-hypothesis-part-03-ch-07-fr",
+        "science-and-hypothesis-ch-07-fr"
+      ],
+      "inserts": []
+    },
+    {
+      "slug": "part_03/ch_08",
+      "part": "part_03",
+      "source_key": "part_03/ch_08",
+      "order": 3,
+      "canonical_id": "Chapter VIII",
+      "title": "Chapter VIII: Energy and Thermo-dynamics",
+      "breadcrumb_title": "Chapter VIII",
+      "rubric": "Henri Poincaré — *Science and Hypothesis*, Part III (*Force*), Chapter VIII",
+      "excerpt": "Helmholtzian energetics, Hamilton's least-action principle, Mayer's conservation law, Clausius's entropy inequality, and General Conclusions on Part III (pp. 123–139).",
+      "folios": [
+        "0156",
+        "0157",
+        "0158",
+        "0159",
+        "0160",
+        "0161",
+        "0162",
+        "0163",
+        "0164",
+        "0165",
+        "0166",
+        "0167",
+        "0168",
+        "0169",
+        "0170",
+        "0171",
+        "0172"
+      ],
+      "pages": "123–139",
+      "page_first": "123",
+      "has_fr": false,
+      "anchors": [
+        "science-and-hypothesis-part-03-ch-08",
+        "science-and-hypothesis-ch-08",
+        "science-and-hypothesis-ch-08-en"
+      ],
+      "fr_anchors": [],
+      "inserts": []
+    },
+    {
+      "slug": "part_04/ch_09",
+      "part": "part_04",
+      "source_key": "part_04/ch_09",
+      "order": 1,
+      "canonical_id": "Chapter IX",
+      "title": "Chapter IX: Hypotheses in Physics",
+      "breadcrumb_title": "Chapter IX",
+      "rubric": "Henri Poincaré — *Science and Hypothesis*, Part IV (*Nature*), Chapter IX",
+      "excerpt": "Experiment and generalization (Bacon vs. Carlyle), natural, indifferent, and testable hypotheses, and the origin of mathematical physics in differential equations (pp. 140–159).",
+      "folios": [
+        "0173",
+        "0174",
+        "0175",
+        "0176",
+        "0177",
+        "0178",
+        "0179",
+        "0180",
+        "0181",
+        "0182",
+        "0183",
+        "0184",
+        "0185",
+        "0186",
+        "0187",
+        "0188",
+        "0189",
+        "0190",
+        "0191",
+        "0192"
+      ],
+      "pages": "140–159",
+      "page_first": "140",
+      "has_fr": true,
+      "fr_title": "Chapitre IX : Les hypothèses en physique",
+      "fr_canonical_id": "Chapitre IX",
+      "fr_rubric": "Henri Poincaré — *La Science et l'Hypothèse* (Quatrième Partie, Chapitre IX, Flammarion 1902, pp. 167–188)",
+      "anchors": [
+        "science-and-hypothesis-part-04-ch-09",
+        "science-and-hypothesis-ch-09",
+        "science-and-hypothesis-ch-09-en"
+      ],
+      "fr_anchors": [
+        "science-and-hypothesis-part-04-ch-09-fr",
+        "science-and-hypothesis-ch-09-fr"
+      ],
+      "inserts": []
+    },
+    {
+      "slug": "part_04/ch_10",
+      "part": "part_04",
+      "source_key": "part_04/ch_10",
+      "order": 2,
+      "canonical_id": "Chapter X",
+      "title": "Chapter X: The Theories of Modern Physics",
+      "breadcrumb_title": "Chapter X",
+      "rubric": "Henri Poincaré — *Science and Hypothesis*, Part IV (*Nature*), Chapter X",
+      "excerpt": "Refutation of the 'bankruptcy of science' via structural continuity of differential equations, mechanical vs. principle-based physics, Maxwell's demon, cathode rays, and X-rays (pp. 160–182).",
+      "folios": [
+        "0193",
+        "0194",
+        "0195",
+        "0196",
+        "0197",
+        "0198",
+        "0199",
+        "0200",
+        "0201",
+        "0202",
+        "0203",
+        "0204",
+        "0205",
+        "0206",
+        "0207",
+        "0208",
+        "0209",
+        "0210",
+        "0211",
+        "0212",
+        "0213",
+        "0214",
+        "0215"
+      ],
+      "pages": "160–182",
+      "page_first": "160",
+      "has_fr": false,
+      "anchors": [
+        "science-and-hypothesis-part-04-ch-10",
+        "science-and-hypothesis-ch-10",
+        "science-and-hypothesis-ch-10-en"
+      ],
+      "fr_anchors": [],
+      "inserts": []
+    },
+    {
+      "slug": "part_04/ch_11",
+      "part": "part_04",
+      "source_key": "part_04/ch_11",
+      "order": 3,
+      "canonical_id": "Chapter XI",
+      "title": "Chapter XI: The Calculus of Probabilities",
+      "breadcrumb_title": "Chapter XI",
+      "rubric": "Henri Poincaré — *Science and Hypothesis*, Part IV (*Nature*), Chapter XI",
+      "excerpt": "Classification of probability problems, Bertrand's paradox, minor-planet equidistribution and Rouge et Noir, inverse probability of causes, and Gauss's law of errors (pp. 183–210).",
+      "folios": [
+        "0216",
+        "0217",
+        "0218",
+        "0219",
+        "0220",
+        "0221",
+        "0222",
+        "0223",
+        "0224",
+        "0225",
+        "0226",
+        "0227",
+        "0228",
+        "0229",
+        "0230",
+        "0231",
+        "0232",
+        "0233",
+        "0234",
+        "0235",
+        "0236",
+        "0237",
+        "0238",
+        "0239",
+        "0240",
+        "0241",
+        "0242",
+        "0243"
+      ],
+      "pages": "183–210",
+      "page_first": "183",
+      "has_fr": false,
+      "anchors": [
+        "science-and-hypothesis-part-04-ch-11",
+        "science-and-hypothesis-ch-11",
+        "science-and-hypothesis-ch-11-en"
+      ],
+      "fr_anchors": [],
+      "inserts": []
+    },
+    {
+      "slug": "part_04/ch_12",
+      "part": "part_04",
+      "source_key": "part_04/ch_12",
+      "order": 4,
+      "canonical_id": "Chapter XII",
+      "title": "Chapter XII: Optics and Electricity",
+      "breadcrumb_title": "Chapter XII",
+      "rubric": "Henri Poincaré — *Science and Hypothesis*, Part IV (*Nature*), Chapter XII",
+      "excerpt": "Fresnel's undulation theory, Maxwell's electromagnetic synthesis of light and electricity, and Poincaré's theorem on the infinity of mechanical explanations (pp. 211–224).",
+      "folios": [
+        "0244",
+        "0245",
+        "0246",
+        "0247",
+        "0248",
+        "0249",
+        "0250",
+        "0251",
+        "0252",
+        "0253",
+        "0254",
+        "0255",
+        "0256",
+        "0257"
+      ],
+      "pages": "211–224",
+      "page_first": "211",
+      "has_fr": false,
+      "anchors": [
+        "science-and-hypothesis-part-04-ch-12",
+        "science-and-hypothesis-ch-12",
+        "science-and-hypothesis-ch-12-en"
+      ],
+      "fr_anchors": [],
+      "inserts": []
+    },
+    {
+      "slug": "part_04/ch_13",
+      "part": "part_04",
+      "source_key": "part_04/ch_13",
+      "order": 5,
+      "canonical_id": "Chapter XIII",
+      "title": "Chapter XIII: Electro-dynamics",
+      "breadcrumb_title": "Chapter XIII",
+      "rubric": "Henri Poincaré — *Science and Hypothesis*, Part IV (*Nature*), Chapter XIII",
+      "excerpt": "Ampère's hidden closed-current hypotheses, Helmholtz's general potential, Maxwell's displacement currents, Rowland's experiment, Lorentz's electron theory, and Crémieu's challenge (pp. 225–244).",
+      "folios": [
+        "0258",
+        "0259",
+        "0260",
+        "0261",
+        "0262",
+        "0263",
+        "0264",
+        "0265",
+        "0266",
+        "0267",
+        "0268",
+        "0269",
+        "0270",
+        "0271",
+        "0272",
+        "0273",
+        "0274",
+        "0275",
+        "0276",
+        "0277"
+      ],
+      "pages": "225–244",
+      "page_first": "225",
+      "has_fr": false,
+      "anchors": [
+        "science-and-hypothesis-part-04-ch-13",
+        "science-and-hypothesis-ch-13",
+        "science-and-hypothesis-ch-13-en"
+      ],
+      "fr_anchors": [],
+      "inserts": []
+    }
+  ]
+}

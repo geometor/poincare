@@ -1,0 +1,15 @@
+:folio: 0128
+:page: 95
+:book: science_and_hypothesis
+:unit: part_03/ch_06
+:section: Chapter VI: The Classical Mechanics
+:title: Page 95 (Chapter VI)
+:language: en
+:kind: body
+:status: transcribed
+
+planet is entirely determined by its initial position and initial velocity; this, indeed, is what our generalised law of inertia requires.
+
+For this principle to be only true in appearance—lest we should fear that some day it must be replaced by one of the analogous principles which I opposed to it just now—we must have been led astray by some amazing chance such as that which had led into error our imaginary astronomers. Such an hypothesis is so unlikely that it need not delay us. No one will believe that there can be such chances; no doubt the probability that two eccentricities are both exactly zero is not smaller than the probability that one is 0.1 and the other 0.2. The probability of a simple event is not smaller than that of a complex one. If, however, the former does occur, we shall not attribute its occurrence to chance; we shall not be inclined to believe that nature has done it deliberately to deceive us. The hypothesis of an error of this kind being discarded, we may admit that so far as astronomy is concerned our law has been verified by experiment.
+
+But Astronomy is not the whole of Physics. May we not fear that some day a new experiment will falsify the law in some domain of physics? An experimental law is always subject to revision; we may always expect to see it replaced by some other and more exact law. But no one seriously thinks that the law of which we speak will ever be abandoned or amended. Why?

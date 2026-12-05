@@ -1,0 +1,8 @@
+:folio: 0008
+:page: iii
+:kind: frontmatter
+
+Folio 0008 Notes (p. iii)
+=========================
+
+Archival scan ``0008.png`` (leaf n7, printed p. [iii] unnumbered): 1905 London & Newcastle-on-Tyne first English edition title page. Carries University of Toronto Library ink call number ``P7513sc`` at top left, faint pencil attribution ``[tr. by William John Greenstreet]`` below the author line, and accession date ``122271 / 10/5/12`` at lower right.

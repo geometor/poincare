@@ -1,0 +1,8 @@
+:folio: 0040
+:page: 7
+:kind: body
+
+Folio 0040 Notes (p. 7)
+=======================
+
+Primary witness scan ``0040.png`` (leaf n39, printed p. 7): Chapter I: On the Nature of Mathematical Reasoning in the 1905 London Walter Scott edition (trans. W. J. Greenstreet). Contains Greenstreet's translator Footnote 1 on commutativity of addition, verified on ``0040.png``.

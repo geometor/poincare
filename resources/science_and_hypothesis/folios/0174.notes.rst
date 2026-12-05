@@ -1,0 +1,8 @@
+:folio: 0174
+:page: 141
+:kind: body
+
+Folio 0174 Notes (p. 141)
+=========================
+
+Primary witness scan ``0174.png`` (leaf n173, printed p. 141): Chapter IX: Hypotheses in Physics in the 1905 London Walter Scott edition (trans. W. J. Greenstreet). Contains Footnote 1 citing Thomas Carlyle's *Past and Present*, verified on ``0174.png``.

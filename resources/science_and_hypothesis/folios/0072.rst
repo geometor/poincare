@@ -1,0 +1,13 @@
+:folio: 0072
+:page: 39
+:book: science_and_hypothesis
+:unit: part_02/ch_03
+:section: Chapter III: Non-Euclidean Geometries
+:title: Page 39 (Chapter III)
+:language: en
+:kind: body
+:status: transcribed
+
+but also the first axiom that *only one line can pass through two points*. On a sphere, through two given points, we can *in general* draw only one great circle which, as we have just seen, would be to our imaginary beings a straight line. But there was one exception. If the two given points are at the ends of a diameter, an infinite number of great circles can be drawn through them. In the same way, in Riemann's geometry—at least in one of its forms—through two points only one straight line can in general be drawn, but there are exceptional cases in which through two points an infinite number of straight lines can be drawn. So there is a kind of opposition between the geometries of Riemann and Lobatschewsky. For instance, the sum of the angles of a triangle is equal to two right angles in Euclid's geometry, less than two right angles in that of Lobatschewsky, and greater than two right angles in that of Riemann. The number of parallel lines that can be drawn through a given point to a given line is one in Euclid's geometry, none in Riemann's, and an infinite number in the geometry of Lobatschewsky. Let us add that Riemann's space is finite, although unbounded in the sense which we have above attached to these words.
+
+*Surfaces with Constant Curvature*.—One objection, however, remains possible. There is no contradiction between the theorems of Lobatschewsky and Riemann; but however numerous are the other consequences that these geometers have deduced

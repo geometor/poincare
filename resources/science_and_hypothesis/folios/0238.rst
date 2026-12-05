@@ -1,0 +1,16 @@
+:folio: 0238
+:page: 205
+:book: science_and_hypothesis
+:unit: part_04/ch_11
+:section: Chapter XI: The Calculus of Probabilities
+:title: Page 205 (Chapter XI)
+:language: en
+:kind: body
+:status: transcribed
+
+be represented by a curve. I make a certain number of isolated observations, each of which may be represented by a point. When I have obtained these different points, I draw a curve between them as carefully as possible, giving my curve a regular form, avoiding sharp angles, accentuated inflexions, and any sudden variation of the radius of curvature. 
+This curve will represent to me the probable law, and not only will it give me the values of the functions intermediary to those which have been observed, but it also gives me the observed values more accurately than direct observation does; that is why I make the curve pass near the points and not through the points themselves.
+
+Here, then, is a problem in the probability of causes. The effects are the measurements I have recorded; they depend on the combination of two causes—the true law of the phenomenon and errors of observation. 
+Knowing the effects, we have to find the probability that the phenomenon shall obey this law or that, and that the observations have been accompanied by this or that error. The most probable law, therefore, corresponds to the curve we have traced, and the most probable error is represented by the distance of the corresponding point from that curve. 
+But the problem has no meaning if before the observations I had an *à priori* idea of the probability of this law or that, or of the chances of error to which I am exposed. If my instruments are

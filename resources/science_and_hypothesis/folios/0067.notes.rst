@@ -1,0 +1,8 @@
+:folio: 0067
+:page: 34
+:kind: body
+
+Folio 0067 Notes (p. 34)
+========================
+
+Primary witness scan ``0067.png`` (leaf n66, printed p. 34): Chapter II: Mathematical Magnitude and Experiment in the 1905 London Walter Scott edition (trans. W. J. Greenstreet).

@@ -1,0 +1,8 @@
+:folio: 0224
+:page: 191
+:kind: body
+
+Folio 0224 Notes (p. 191)
+=========================
+
+Concludes Section I of Chapter XI (p. 191, running head "THE CALCULUS OF PROBABILITIES."), contrasting the probability of effects and the *probability of causes* (with the *écarté* example, :math:`\frac{1}{8}`, and variables :math:`n`, :math:`x`, :math:`y`), and opens Section II (*Probability in Mathematics.*) as a run-in heading. Preserves the printed date "1885" for the proof of the impossibility of squaring the circle and the spelling "divergencies". No footnotes, signature marks, or marginalia appear on the scan.

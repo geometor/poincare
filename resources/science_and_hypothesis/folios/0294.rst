@@ -1,0 +1,15 @@
+:folio: 0294
+:page: library_pocket
+:book: science_and_hypothesis
+:unit: 
+:section: Library Endmatter
+:title: University of Toronto Library Card Pocket
+:language: en
+:kind: archive_boilerplate
+:status: archive_boilerplate
+
+.. rubric:: University of Toronto Library Card Pocket
+
+| ``Q 175 P75`` — Poincaré, Henri, *Science and hypothesis.*
+| PLEASE DO NOT REMOVE CARDS OR SLIPS FROM THIS POCKET
+| UNIVERSITY OF TORONTO LIBRARY

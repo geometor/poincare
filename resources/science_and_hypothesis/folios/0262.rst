@@ -1,0 +1,37 @@
+:folio: 0262
+:page: 229
+:book: science_and_hypothesis
+:unit: part_04/ch_13
+:section: Chapter XIII: Electro-dynamics
+:title: Page 229 (Chapter XIII)
+:language: en
+:kind: body
+:status: transcribed
+
+of magnetic force" which passes through the circuit.
+
+*2. Action of a Closed Current on a Portion of Current.*—Ampère being
+unable to produce the open current properly so called, had only one way
+of studying the action of a closed current on a portion of current.
+This was by operating on a circuit C composed of two parts, one movable
+and the other fixed. The movable part was, for instance, a movable wire
+:math:`\alpha\beta`, the ends :math:`\alpha` and :math:`\beta` of which
+could slide along a fixed wire. In one of the positions of the movable
+wire the end :math:`\alpha` rested on the point A, and the end
+:math:`\beta` on the point B of the fixed wire. The current ran from
+:math:`\alpha` to :math:`\beta`—*i.e.*, from A to B along the movable
+wire, and then from B to A along the fixed wire. *This current was
+therefore closed.*
+
+In the second position, the movable wire having slipped, the points
+:math:`\alpha` and :math:`\beta` were respectively at :math:`A'` and
+:math:`B'` on the fixed wire. The current ran from :math:`\alpha` to
+:math:`\beta`—*i.e.*, from :math:`A'` to :math:`B'` on the movable
+wire, and returned from :math:`B'` to B, and then from B to A, and then
+from A to :math:`A'`—all on the fixed wire. This current was also
+closed. If a similar circuit be exposed to the action of a closed
+current C, the movable part will be displaced just as if it were acted
+on by a force. Ampère *admits* that the force, apparently acting on the
+movable part A B, representing the action of C on the portion
+:math:`\alpha\beta` of the current, remains the same whether an open
+current runs through :math:`\alpha\beta`,

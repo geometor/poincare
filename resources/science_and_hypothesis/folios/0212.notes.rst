@@ -1,0 +1,8 @@
+:folio: 0212
+:page: 179
+:kind: body
+
+Folio 0212 Notes (p. 179)
+=========================
+
+Continuation of Chapter X (*The Theories of Modern Physics*), discussing Maxwell's demon, the kinetic theory of gases, M. Gouy's ideas on Brownian movement in relation to Carnot's principle, and newly discovered phenomena (Zeeman effect, cathode rays, X-rays, uranium and radium rays). Recto page with running header ``THE THEORIES OF MODERN PHYSICS.   179`` and one translator's footnote (``1``) at the foot of the page explaining Clerk-Maxwell's demon, signed in small caps ``—[TR.]`` (encoded as ``[#sh_p179_fn1]_``). No subheadings, equations, signature marks, or pencil marginalia; both the opening and closing paragraphs continue across the page turns.

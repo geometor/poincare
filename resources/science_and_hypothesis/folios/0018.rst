@@ -1,0 +1,13 @@
+:folio: 0018
+:page: xiii
+:book: science_and_hypothesis
+:unit: preface
+:section: Introduction (J. Larmor)
+:title: Page xiii (Introduction (J. Larmor))
+:language: en
+:kind: frontmatter
+:status: transcribed
+
+It would be hard to find any one better qualified for this kind of exposition, either from the profundity of his own mathematical achievements, or from the extent and freshness of his interest in the theories of physical science, than the author of this book. If an appreciation might be ventured on as regards the later chapters, they are, perhaps, intended to present the stern logical analyst quizzing the cultivator of physical ideas as to what he is driving at, and whither he expects to go, rather than any responsible attempt towards a settled confession of faith. Thus, when M. Poincaré allows himself for a moment to indulge in a process of evaporation of the Principle of Energy, he is content to sum up: "Eh bien, quelles que soient les notions nouvelles que les expériences futures nous donneront sur le monde, nous sommes sûrs d'avance qu'il y aura quelque chose qui demeurera constant et que nous pourrons appeler *énergie*" (p. 166), and to leave the matter there for his readers to think it out. Though hardly necessary in the original French, it may not now be superfluous to point out that independent reflection and criticism on the part of the reader are tacitly implied here as elsewhere.
+
+An interesting passage is the one devoted to

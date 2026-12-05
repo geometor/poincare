@@ -1,0 +1,8 @@
+:folio: 0010
+:page: v
+:kind: frontmatter
+
+Folio 0010 Notes (p. v)
+=======================
+
+Archival scan ``0010.png`` (leaf n9, printed p. [v] unnumbered): opening page of the 1905 printed Table of Contents listing the frontmatter, Part I (Chapters I–II), and Part II (Chapter III). Pencil checkmark appears beside Chapter I.

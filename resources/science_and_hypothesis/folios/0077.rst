@@ -1,0 +1,19 @@
+:folio: 0077
+:page: 44
+:book: science_and_hypothesis
+:unit: part_02/ch_03
+:section: Chapter III: Non-Euclidean Geometries
+:title: Page 44 (Chapter III)
+:language: en
+:kind: body
+:status: transcribed
+
+geometers admit without enunciation. It is interesting to try and extract them from the classical proofs.
+
+John Stuart Mill asserted [#sh_p44_fn1]_ that every definition contains an axiom, because by defining we implicitly affirm the existence of the object defined. That is going rather too far. It is but rarely in mathematics that a definition is given without following it up by the proof of the existence of the object defined, and when this is not done it is generally because the reader can easily supply it; and it must not be forgotten that the word "existence" has not the same meaning when it refers to a mathematical entity as when it refers to a material object.
+
+A mathematical entity exists provided there is no contradiction implied in its definition, either in itself, or with the propositions previously admitted. But if the observation of John Stuart Mill cannot be applied to all definitions, it is none the less true for some of them. A plane is sometimes defined in the following manner:—The plane is a surface such that the line which joins any two points upon it lies wholly on that surface. Now, there is obviously a new axiom concealed in this definition. It is true we might change it, and that would be preferable, but then we should have to enunciate the axiom explicitly. Other definitions may give rise to no less important reflections, such as, for example, that of the equality of two figures. Two
+
+----
+
+.. [#sh_p44_fn1] *Logic*, c. viii., cf. Definitions, § 5-6.—Tr.

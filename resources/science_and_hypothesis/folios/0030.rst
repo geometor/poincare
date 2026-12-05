@@ -1,0 +1,13 @@
+:folio: 0030
+:page: xxv
+:book: science_and_hypothesis
+:unit: preface
+:section: Author's Preface
+:title: Page xxv (Author's Preface)
+:language: en
+:kind: frontmatter
+:status: transcribed
+
+magnitude. Do we find it in nature, or have we ourselves introduced it? And if the latter be the case, are we not running a risk of coming to incorrect conclusions all round? Comparing the rough data of our senses with that extremely complex and subtle conception which mathematicians call magnitude, we are compelled to recognise a divergence. The framework into which we wish to make everything fit is one of our own construction; but we did not construct it at random, we constructed it by measurement so to speak; and that is why we can fit the facts into it without altering their essential qualities.
+
+Space is another framework which we impose on the world. Whence are the first principles of geometry derived? Are they imposed on us by logic? Lobatschewsky, by inventing non-Euclidean geometries, has shown that this is not the case. Is space revealed to us by our senses? No; for the space revealed to us by our senses is absolutely different from the space of geometry. Is geometry derived from experience? Careful discussion will give the answer—no! We therefore conclude that the principles of geometry are only conventions; but these conventions are not arbitrary, and if transported into another world (which I shall call the non-Euclidean world, and which I shall

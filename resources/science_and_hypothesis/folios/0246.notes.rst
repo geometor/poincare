@@ -1,0 +1,8 @@
+:folio: 0246
+:page: 213
+:kind: body
+
+Folio 0246 Notes (p. 213)
+=========================
+
+Continues the section *Maxwell's Theory.*, contrasting Maxwell's style with the French tradition of mathematical physics from Laplace to Cauchy. Preserves British spellings ``acclimatised`` and ``rigour``. Running head ``OPTICS AND ELECTRICITY.  213`` omitted; no footnotes, signature marks, equations, or pencil marginalia appear on the scan.

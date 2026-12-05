@@ -1,0 +1,34 @@
+:folio: 0272
+:page: 239
+:book: science_and_hypothesis
+:unit: part_04/ch_13
+:section: Chapter XIII: Electro-dynamics
+:title: Page 239 (Chapter XIII)
+:language: en
+:kind: body
+:status: transcribed
+
+language and thought. There is something more. If we do not believe in
+actions at a distance, electro-dynamic phenomena must be explained by a
+modification of the medium. And this medium is precisely what we call
+"magnetic field," and then the electro-magnetic effects should only
+depend on that field. All these difficulties arise from the hypothesis
+of open currents.
+
+IV\. *Maxwell's Theory.*—Such were the difficulties raised by the
+current theories, when Maxwell with a stroke of the pen caused them to
+vanish. To his mind, in fact, all currents are closed currents. Maxwell
+admits that if in a dielectric, the electric field happens to vary, this
+dielectric becomes the seat of a particular phenomenon acting on the
+galvanometer like a current and called the *current of displacement*.
+If, then, two conductors bearing positive and negative charges are
+placed in connection by means of a wire, during the discharge there is
+an open current of conduction in that wire; but there are produced at
+the same time in the surrounding dielectric currents of displacement
+which close this current of conduction. We know that Maxwell's theory
+leads to the explanation of optical phenomena which would be due to
+extremely rapid electrical oscillations. At that period such a
+conception was only a daring hypothesis which could be supported by no
+experiment; but after twenty years Maxwell's ideas received the
+confirmation of experiment. Hertz succeeded in producing systems of
+electric oscillations which

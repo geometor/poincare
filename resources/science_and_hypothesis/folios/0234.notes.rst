@@ -1,0 +1,8 @@
+:folio: 0234
+:page: 201
+:kind: body
+
+Folio 0234 Notes (p. 201)
+=========================
+
+Conclusion of Chapter XI, Section III (sufficient reason against a complicated initial spiral) and opening of Section IV (*Rouge et Noir.*), analysing roulette with thirty-seven compartments, arbitrary continuous probability density :math:`\phi(\theta)d\theta`, and compartment arc-length :math:`\epsilon`. Clean page with running header "THE CALCULUS OF PROBABILITIES." and no footnotes, signature marks, or pencil marginalia.

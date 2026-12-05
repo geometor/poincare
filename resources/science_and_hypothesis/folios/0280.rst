@@ -1,0 +1,13 @@
+:folio: 0280
+:page: ad-3
+:book: science_and_hypothesis
+:unit: 
+:section: Publisher's Advertisements
+:title: Publisher's Advertisement 3: The Scott Library — continued (L–W)
+:language: en
+:kind: archive_boilerplate
+:status: archive_boilerplate
+
+.. rubric:: Publisher's Advertisement — The Scott Library — continued (L–W)
+
+Bound-in back catalogue leaf (3 of 14) issued by The Walter Scott Publishing Company, Limited, London and Felling-on-Tyne: *The Scott Library — continued (L–W)*.

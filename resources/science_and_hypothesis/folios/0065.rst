@@ -1,0 +1,13 @@
+:folio: 0065
+:page: 32
+:book: science_and_hypothesis
+:unit: part_01/ch_02
+:section: Chapter II: Mathematical Magnitude and Experiment
+:title: Page 32 (Chapter II)
+:language: en
+:kind: body
+:status: transcribed
+
+Before going further, I must explain what is meant by a *cut*. Let us consider a continuum C, and remove from it certain of its elements, which for a moment we shall regard as no longer belonging to the continuum. We shall call the aggregate of elements thus removed a *cut*. By means of this cut, the continuum C will be *subdivided* into several distinct continuums; the aggregate of elements which remain will cease to form a single continuum. There will then be on C two elements, A and B, which we must look upon as belonging to two distinct continuums; and we see that this must be so, because it will be impossible to find a linear series of consecutive elements of C (each of the elements indistinguishable from the preceding, the first being A and the last B), *unless one of the elements of this series is indistinguishable from one of the elements of the cut*.
+
+It may happen, on the contrary, that the cut may not be sufficient to subdivide the continuum C. To classify the physical continuums, we must first of all ascertain the nature of the cuts which must be made in order to subdivide them. If a physical continuum, C, may be subdivided by a cut reducing to a finite number of elements, all distinguishable the one from the other (and therefore forming neither one continuum nor several continuums), we shall call C a continuum *of one dimension*. If, on the contrary, C can only be subdivided by cuts which are themselves continuums, we shall say that C is of several dimensions; if

@@ -1,0 +1,15 @@
+:folio: 0063
+:page: 30
+:book: science_and_hypothesis
+:unit: part_01/ch_02
+:section: Chapter II: Mathematical Magnitude and Experiment
+:title: Page 30 (Chapter II)
+:language: en
+:kind: body
+:status: transcribed
+
+we protected from contradictions analogous to those which gave it birth? No, and the following is an instance:—
+
+He is a *savant* indeed who will not take it as evident that every curve has a tangent; and, in fact, if we think of a curve and a straight line as two narrow bands, we can always arrange them in such a way that they have a common part without intersecting. Suppose now that the breadth of the bands diminishes indefinitely: the common part will still remain, and in the limit, so to speak, the two lines will have a common point, although they do not intersect—*i.e.*, they will touch. The geometer who reasons in this way is only doing what we have done when we proved that two lines which intersect have a common point, and his intuition might also seem to be quite legitimate. But this is not the case. We can show that there are curves which have no tangent, if we define such a curve as an analytical continuum of the second order. No doubt some artifice analogous to those we have discussed above would enable us to get rid of this contradiction, but as the latter is only met with in very exceptional cases, we need not trouble to do so. Instead of endeavouring to reconcile intuition and analysis, we are content to sacrifice one of them, and as analysis must be flawless, intuition must go to the wall.
+
+*The Physical Continuum of several Dimensions*.—We have discussed above the physical continuum as it is derived from the immediate evidence of our

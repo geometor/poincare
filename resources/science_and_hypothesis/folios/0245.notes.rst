@@ -1,0 +1,8 @@
+:folio: 0245
+:page: 212
+:kind: body
+
+Folio 0245 Notes (p. 212)
+=========================
+
+Continues the discussion of Fresnel's undulatory theory and introduces the italic run-in subheading *Maxwell's Theory.* near the bottom of the page. Preserves the 1905 hyphenated compound ``electro-magnetic`` (confirmed mid-line on p. 215) and accented ``rôle``. Running head ``212  SCIENCE AND HYPOTHESIS.`` omitted; no footnotes, signature mark, or substantive pencil marginalia (only a faint stray hairline fiber in the left margin beside line 30).

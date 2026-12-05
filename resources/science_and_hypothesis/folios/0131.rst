@@ -1,0 +1,13 @@
+:folio: 0131
+:page: 98
+:book: science_and_hypothesis
+:unit: part_03/ch_06
+:section: Chapter VI: The Classical Mechanics
+:title: Page 98 (Chapter VI)
+:language: en
+:kind: body
+:status: transcribed
+
+tends to move a body." "It is," according to Kirchoff, "the product of the mass and the acceleration." Then why not say that mass is the quotient of the force by the acceleration? These difficulties are insurmountable.
+
+When we say force is the cause of motion, we are talking metaphysics; and this definition, if we had to be content with it, would be absolutely fruitless, would lead to absolutely nothing. For a definition to be of any use it must tell us how to measure force; and that is quite sufficient, for it is by no means necessary to tell what force is in itself, nor whether it is the cause or the effect of motion. We must therefore first define what is meant by the equality of two forces. When are two forces equal? We are told that it is when they give the same acceleration to the same mass, or when acting in opposite directions they are in equilibrium. This definition is a sham. A force applied to a body cannot be uncoupled and applied to another body as an engine is uncoupled from one train and coupled to another. It is therefore impossible to say what acceleration such a force, applied to such a body, would give to another body if it were applied to it. It is impossible to tell how two forces which are not acting in exactly opposite directions would behave if they were acting in opposite directions. It is this definition which we try to materialise, as it were, when we measure a force with a dynamometer or with a balance. Two forces, F and

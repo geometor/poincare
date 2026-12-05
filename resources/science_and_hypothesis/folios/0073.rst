@@ -1,0 +1,11 @@
+:folio: 0073
+:page: 40
+:book: science_and_hypothesis
+:unit: part_02/ch_03
+:section: Chapter III: Non-Euclidean Geometries
+:title: Page 40 (Chapter III)
+:language: en
+:kind: body
+:status: transcribed
+
+from their hypotheses, they had to arrest their course before they exhausted them all, for the number would be infinite; and who can say that if they had carried their deductions further they would not have eventually reached some contradiction? This difficulty does not exist for Riemann's geometry, provided it is limited to two dimensions. As we have seen, the two-dimensional geometry of Riemann, in fact, does not differ from spherical geometry, which is only a branch of ordinary geometry, and is therefore outside all contradiction. Beltrami, by showing that Lobatschewsky's two-dimensional geometry was only a branch of ordinary geometry, has equally refuted the objection as far as it is concerned. This is the course of his argument: Let us consider any figure whatever on a surface. Imagine this figure to be traced on a flexible and inextensible canvas applied to the surface, in such a way that when the canvas is displaced and deformed the different lines of the figure change their form without changing their length. As a rule, this flexible and inextensible figure cannot be displaced without leaving the surface. But there are certain surfaces for which such a movement would be possible. They are surfaces of constant curvature. If we resume the comparison that we made just now, and imagine beings without thickness living on one of these surfaces, they will regard as possible the motion of a figure all the lines of which remain of a constant length. Such

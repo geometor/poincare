@@ -1,0 +1,8 @@
+:folio: 0262
+:page: 229
+:kind: body
+
+Folio 0262 Notes (p. 229)
+=========================
+
+Completes property ``(c)`` from p. 228 and opens subsection ``2. Action of a Closed Current on a Portion of Current.`` (typeset with an italic numeral ``2.``). Uses Greek variables :math:`\alpha`, :math:`\beta`, :math:`\alpha\beta` and primed points :math:`A'`, :math:`B'` for the sliding wire on fixed circuit ``C`` (with ``A B`` printed spaced in the penultimate sentence).

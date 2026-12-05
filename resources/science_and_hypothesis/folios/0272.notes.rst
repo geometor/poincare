@@ -1,0 +1,8 @@
+:folio: 0272
+:page: 239
+:kind: body
+
+Folio 0272 Notes (p. 239)
+=========================
+
+Concludes Section ``III`` and opens Section ``IV. Maxwell's Theory.``, introducing the *current of displacement* and Hertz's experimental confirmation. A faint pencil mark appears in the outer right margin beside lines 7–8 (``depend on that field. All these difficulties arise / from the hypothesis of open currents.``); preserves ``electro-dynamic``, ``electro-magnetic``, and ``connection``.

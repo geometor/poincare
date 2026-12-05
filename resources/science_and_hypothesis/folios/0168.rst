@@ -1,0 +1,33 @@
+:folio: 0168
+:page: 135
+:book: science_and_hypothesis
+:unit: part_03/ch_08
+:section: Chapter VIII: Energy and Thermo-dynamics
+:title: Page 135 (Chapter VIII)
+:language: en
+:kind: body
+:status: transcribed
+
+for us to be able to put into it almost anything we like. I do not mean
+by that that it corresponds to no objective reality, nor that it is
+reduced to mere tautology; since, in each particular case, and provided
+we do not wish to extend it to the absolute, it has a perfectly clear
+meaning. This subtlety is a reason for believing that it will last long;
+and as, on the other hand, it will only disappear to be blended in a
+higher harmony, we may work with confidence and utilise it, certain
+beforehand that our work will not be lost.
+
+Almost everything that I have just said applies to the principle of
+Clausius. What distinguishes it is, that it is expressed by an
+inequality. It will be said perhaps that it is the same with all
+physical laws, since their precision is always limited by errors of
+observation. But they at least claim to be first approximations, and we
+hope to replace them little by little by more exact laws. If, on the
+other hand, the principle of Clausius reduces to an inequality, this is
+not caused by the imperfection of our means of observation, but by the
+very nature of the question.
+
+*General Conclusions on Part III.*—The principles of mechanics are
+therefore presented to us under two different aspects. On the one hand,
+there are truths founded on experiment, and verified approximately as
+far as almost isolated systems are concerned; on the other hand,

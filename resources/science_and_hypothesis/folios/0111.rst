@@ -1,0 +1,11 @@
+:folio: 0111
+:page: 78
+:book: science_and_hypothesis
+:unit: part_02/ch_05
+:section: Chapter V: Experiment and Geometry
+:title: Page 78 (Chapter V)
+:language: en
+:kind: body
+:status: transcribed
+
+of the different bodies of the system. I might also have spoken of those which define their velocities. I should then have to distinguish the velocity with which the mutual distances of the different bodies are changing, and on the other hand the velocities of translation and rotation of the system; that is to say, the velocities with which its absolute position and orientation are changing. For the mind to be fully satisfied, the law of relativity would have to be enunciated as follows:—The state of bodies and their mutual distances at any given moment, as well as the velocities with which those distances are changing at that moment, will depend only on the state of those bodies, on their mutual distances at the initial moment, and on the velocities with which those distances were changing at the initial moment. But they will not depend on the absolute initial position of the system nor on its absolute orientation, nor on the velocities with which that absolute position and orientation were changing at the initial moment. Unfortunately, the law thus enunciated does not agree with experiments—at least, as they are ordinarily interpreted. Suppose a man were translated to a planet, the sky of which was constantly covered with a thick curtain of clouds, so that he could never see the other stars. On that planet he would live as if it were isolated in space. But he would notice that it revolves, either by measuring its ellipticity (which is ordinarily done by means of astronomical observations, but which

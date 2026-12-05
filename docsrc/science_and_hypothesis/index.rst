@@ -1,24 +1,23 @@
+:layout: book
+:type: book
 :navigation: header
 :order: 1
-:type: book
 :nav_title: Science and Hypothesis
 :breadcrumb_title: Science and Hypothesis
-:layout: book
 :title: Science and Hypothesis
 :book_title: Science and Hypothesis
 :book_subtitle: La Science et l'Hypothèse — Henri Poincaré (1902 / English 1905)
 :author: Henri Poincaré
 :year: 1902
 :edition_year: 1905
-:tracks: English: index | French: title-fr
-:excerpt: Poincaré's foundational 1902 treatise on non-Euclidean geometry, the continuum, translation dictionaries, the heated-disk world, and geometric conventionalism.
-:kicker: Primary Edition · 1902 / 1905 · Parts I & II (Chs. I–V) · 4 Tracks
-:description: Poincaré's foundational treatise on mathematical induction (raisonnement par récurrence), the physical versus mathematical continuum, the Non-Euclidean Translation Dictionary, the heated-disk…
+:tracks: English: index | French: title-fr | Summary: summary
+:kicker: Primary Edition · 1902 / 1905 · Complete 4 Parts (Chs. I–XIII) · 294 Scans
+:description: Poincaré's foundational four-part treatise on mathematical induction, the continuum, non-Euclidean geometry, classical mechanics, probability, and electrodynamics—assembled directly from 294 archival 1905 scans.
+:excerpt: Poincaré's complete four-part 1902/1905 treatise on arithmetic recurrence, non-Euclidean geometry, conventionalism, classical mechanics, thermodynamics, probability, optics, and electrodynamics.
 :card_image: _static/figures/fig2_poincare_dictionary_inversion.svg
 
 .. _science-and-hypothesis-index:
 
-======================
 Science and Hypothesis
 ======================
 
@@ -28,8 +27,8 @@ Science and Hypothesis
 
    | **Author**: :person:`Henri Poincaré <poincare>` (1854–1912)
    | **First French Edition (1902)**: *La Science et l'Hypothèse*, Bibliothèque de Philosophie scientifique (Paris: Ernest Flammarion, 1902)
-   | **Authorized English Translations (1905)**: Translated by :person:`W. J. Greenstreet <greenstreet>` with Preface by :person:`Sir Joseph Larmor <larmor>` (London: Walter Scott, 1905), collated with the authorized American edition translated by :person:`George Bruce Halsted <halsted>` with :person:`Henri Poincaré's <poincare>` Special Preface (New York: The Science Press, 1905)
-   | **GEOMETOR Digital Edition**: Synchronized *English · French · Summary · Notes* Tracks with Exact Symbolic Conformal Disk Models
+   | **Primary Scanned English Edition (1905)**: Translated by :person:`W. J. Greenstreet <greenstreet>` with Preface by :person:`Sir Joseph Larmor <larmor>` (London: Walter Scott, 1905; 294 archival scans from Internet Archive ``scienceandhypoth00poinuoft``), collated with :person:`George Bruce Halsted <halsted>`'s 1905 American edition
+   | **GEOMETOR Digital Edition**: Source-First Book Codex (*English · French · Summary · Notes*) with Exact Symbolic Conformal Disk Models
 
 .. epigraph::
 

@@ -1,0 +1,8 @@
+:folio: 0157
+:page: 124
+:kind: body
+
+Folio 0157 Notes (p. 124)
+=========================
+
+Continuation of the opening *Energetics* discussion in Chapter VIII, contrasting energetic principles with classical mechanics and introducing potential energy :math:`U` for an isolated system of material points with velocity-independent forces. Faint pencil marginal mark (angled tick/arrow) in the left margin beside "A certain quantity, which may be determined by"; minor ink smudge over the final letter of "position" (line 16). No signature mark or footnotes; paragraph continues across both page turns.

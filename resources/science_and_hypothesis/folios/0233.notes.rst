@@ -1,0 +1,8 @@
+:folio: 0233
+:page: 200
+:kind: body
+
+Folio 0233 Notes (p. 200)
+=========================
+
+Continuation of Chapter XI, Section III, comparing discrete sums with integrals and presenting the exceptional spiral initial distribution :math:`b = \frac{\pi}{2} - at` (yielding longitude :math:`\frac{\pi}{2}` at time :math:`t`), rejected by appealing to the principle of sufficient reason. Clean page with running header "SCIENCE AND HYPOTHESIS." and no footnotes, signature marks, or pencil marginalia; the opening word completes the hyphenation from p. 199 ("repre-" / "sentative").

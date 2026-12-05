@@ -1,0 +1,8 @@
+:folio: 0105
+:page: 72
+:kind: body
+
+Folio 0105 Notes (p. 72)
+========================
+
+Primary witness scan ``0105.png`` (leaf n104, printed p. 72): Chapter V: Experiment and Geometry in the 1905 London Walter Scott edition (trans. W. J. Greenstreet). Opening page of Chapter V; reader pencil correction on ``0105.png`` strikes ``two`` and writes ``three`` above ``decide between the two geometries``.

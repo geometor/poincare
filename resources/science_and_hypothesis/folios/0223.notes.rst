@@ -1,0 +1,8 @@
+:folio: 0223
+:page: 190
+:kind: body
+
+Folio 0223 Notes (p. 190)
+=========================
+
+Continuation of Section I of Chapter XI (p. 190, running head "SCIENCE AND HYPOTHESIS."). Defines the second degree of ignorance (known laws, unknown initial state, exemplified by the minor planets and the kinetic theory of gases) and the third degree of ignorance (both laws and initial conditions unknown), and introduces inverse inference from effects to causes. A faint pencil arrow appears in the left margin pointing to line 2 ("on two things—its initial state..."); no footnotes or signature marks are present.

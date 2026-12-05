@@ -1,0 +1,8 @@
+:folio: 0129
+:page: 96
+:kind: body
+
+Folio 0129 Notes (p. 96)
+========================
+
+Primary witness scan ``0129.png`` (leaf n128, printed p. 96): Chapter VI: The Classical Mechanics in the 1905 London Walter Scott edition (trans. W. J. Greenstreet).

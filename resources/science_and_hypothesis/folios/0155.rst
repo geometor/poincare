@@ -1,0 +1,11 @@
+:folio: 0155
+:page: 122
+:book: science_and_hypothesis
+:unit: part_03/ch_07
+:section: Chapter VII: Relative and Absolute Motion
+:title: Page 122 (Chapter VII)
+:language: en
+:kind: body
+:status: transcribed
+
+this orientation does not exist. We may assume that this something else is the position or the velocity of some invisible body, and this is what is done by certain persons, who have even called the body Alpha, although we are destined to never know anything about this body except its name. This is an artifice entirely analogous to that of which I spoke at the end of the paragraph containing my reflections on the principle of inertia. But as a matter of fact the difficulty is artificial. Provided that the future indications of our instruments can only depend on the indications which they have given us, or that they might have formerly given us, such is all we want, and with these conditions we may rest satisfied.

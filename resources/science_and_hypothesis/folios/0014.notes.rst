@@ -1,0 +1,8 @@
+:folio: 0014
+:page: ix
+:kind: frontmatter
+
+Folio 0014 Notes (p. ix)
+========================
+
+Archival scan ``0014.png`` (leaf n13, printed p. [ix] unnumbered): W. J. Greenstreet's Translator's Note dated *February* 1905, visually verified directly against scan ``0014.png``.

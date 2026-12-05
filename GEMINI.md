@@ -23,24 +23,28 @@ Bilingual Digital Scriptorium Book Codex of **Henri Poincaré's** *La Science et
 ## 2. Repository Structure
 
 - `src/geometor/poincare/`
+  - `assemble.py` — Deterministic source-first Book Codex assembler (`assemble_edition()`, `assemble_all()`) compiling `docsrc/science_and_hypothesis/` directly from `resources/science_and_hypothesis/` via `publish assemble`.
   - `disk.py` — Exact symbolic hyperbolic disk constructions & Rational Hyperbolic Quadrances.
   - `render.py` — Exact-model `.euclid-graphic` SVG renderer for Figures 1–8.
   - `concordance.py` — SHA-256 archival witness verifier, 4-track parity auditor, and RST apparatus compiler.
   - `sphinx_ext.py` — Runtime `fr` track registration and offline local intersphinx configuration.
   - `cli.py` — `geometor-poincare` CLI (`status`, `verify`, `figures`, `compile-apparatus`).
 - `demos/` — Four standalone runnable demonstrations (`inversion_and_geodesics.py`, `ultraparallels_and_fifth_postulate.py`, `ideal_and_saccheri_triangles.py`, `cayley_klein_and_heated_disk.py`).
-- `resources/science_and_hypothesis/` — Verbatim 1902/1905 public-domain witnesses (`sources/`), `sources_manifest.json`, `concordance.json`, `persons.json`, `citations.json`, and `glossary.json` (mirrored to `resources/` for `:cite:`, `:person:`, and `:term:` resolution).
-- `docsrc/science_and_hypothesis/` — 4-track synchronized Book Codex (`unit-1` through `unit-4`) + compiled apparatus pages.
-- `tests/test_poincare.py` — Comprehensive pytest suite verifying zero-float algebra, geometric theorems, SVG XML validity, CLI, and codex parity.
+- `resources/science_and_hypothesis/` — Authoritative single source of truth: 294 archival 1905 scans (`folios/0002..0295.{png,rst,notes.rst,json}`), `pdf_manifest.json`, `folio_map.json`, `structure_map.json`, `fr/`, `summaries/`, `notes/`, verbatim 1902/1905 public-domain witnesses (`sources/`), `sources_manifest.json`, `concordance.json`, `persons.json`, `citations.json`, and `glossary.json` (mirrored to `resources/`).
+- `docsrc/science_and_hypothesis/` — Complete 4-part canonical Book Codex (`preface/` + `part_01/`–`part_04/`, Chapters I–XIII; 14 leaf units) + compiled apparatus pages (`concordance.rst`, `glossary.rst`) + `people/`.
+- `tests/` — `test_poincare.py` (zero-float algebra, geometric theorems, SVG XML validity, CLI, codex parity) and `test_assemble.py` (294-folio audit & cold-rebuild `tmp_path` byte-for-byte parity).
 
 ---
 
 ## 3. Offline Sandbox Verification Commands
 
 ```bash
+publish assemble --repo /home/phi/PROJECTS/geometor/poincare --check --json
+publish audit-book --repo /home/phi/PROJECTS/geometor/poincare --strict --json
+publish folio-links --repo /home/phi/PROJECTS/geometor/poincare --json
 /home/phi/PROJECTS/geometor/.venv/bin/python scripts/export_figures.py
 /home/phi/PROJECTS/geometor/.venv/bin/python scripts/verify_codex.py
-/home/phi/PROJECTS/geometor/.venv/bin/pytest
-ruff check src demos scripts tests
+uv run --directory /home/phi/PROJECTS/geometor/poincare --no-sync pytest
+ruff check --no-cache src demos scripts tests
 publish build
 ```

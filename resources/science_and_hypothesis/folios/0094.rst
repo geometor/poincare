@@ -1,0 +1,17 @@
+:folio: 0094
+:page: 61
+:book: science_and_hypothesis
+:unit: part_02/ch_04
+:section: Chapter IV: Space and Geometry
+:title: Page 61 (Chapter IV)
+:language: en
+:kind: body
+:status: transcribed
+
+variable, only in exceptional circumstances undergo similar displacement (change of position without change of form). When the displacement of a body takes place with deformation, we can no longer by appropriate movements place the organs of our body in the same *relative* situation with respect to this body; we can no longer, therefore, reconstruct the primitive aggregate of impressions.
+
+It is only later, and after a series of new experiments, that we learn how to decompose a body of variable form into smaller elements such that each is displaced approximately according to the same laws as solid bodies. We thus distinguish "deformations" from other changes of state. In these deformations each element undergoes a simple change of position which may be corrected; but the modification of the aggregate is more profound, and can no longer be corrected by a correlative movement. Such a concept is very complex even at this stage, and has been relatively slow in its appearance. It would not have been conceived at all had not the observation of solid bodies shown us beforehand how to distinguish changes of position.
+
+*If, then, there were no solid bodies in nature there would be no geometry.*
+
+Another remark deserves a moment's attention. Suppose a solid body to occupy successively the positions *α* and *β*; in the first position it will give us an aggregate of impressions A, and in the second position the aggregate of impressions B. Now let

@@ -1,0 +1,8 @@
+:folio: 0007
+:page: ii
+:kind: blank
+
+Folio 0007 Notes (p. ii)
+========================
+
+Archival scan ``0007.png`` (leaf n6, p. [ii]): blank verso of the half-title leaf.

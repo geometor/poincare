@@ -1,0 +1,19 @@
+:folio: 0172
+:page: 139
+:book: science_and_hypothesis
+:unit: part_03/ch_08
+:section: Chapter VIII: Energy and Thermo-dynamics
+:title: Page 139 (Chapter VIII)
+:language: en
+:kind: body
+:status: transcribed
+
+not rigorously true, it was only approximate. We introduce arbitrarily
+an intermediate term, :math:`C`, more or less imaginary, and :math:`C`
+is *by definition* that which has with :math:`A` *exactly* the relation
+expressed by the law. So our law is decomposed into an absolute and
+rigorous principle which expresses the relation of :math:`A` to
+:math:`C`, and an approximate experimental and revisable law which
+expresses the relation of :math:`C` to :math:`B`. But it is clear that
+however far this decomposition may be carried, laws will always remain.
+We shall now enter into the domain of laws properly so called.

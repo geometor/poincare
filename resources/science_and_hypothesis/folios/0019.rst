@@ -1,0 +1,11 @@
+:folio: 0019
+:page: xiv
+:book: science_and_hypothesis
+:unit: preface
+:section: Introduction (J. Larmor)
+:title: Page xiv (Introduction (J. Larmor))
+:language: en
+:kind: frontmatter
+:status: transcribed
+
+Maxwell's theory of the functions of the æther, and the comparison of the close-knit theories of the classical French mathematical physicists with the somewhat loosely-connected *corpus* of ideas by which Maxwell, the interpreter and successor of Faraday, has (posthumously) recast the whole face of physical science. How many times has that theory been re-written since Maxwell's day? and yet how little has it been altered in essence, except by further developments in the problem of moving bodies, from the form in which he left it! If, as M. Poincaré remarks, the French instinct for precision and lucid demonstration sometimes finds itself ill at ease with physical theories of the British school, he as readily admits (pp. 223, 224), and indeed fully appreciates, the advantages on the other side. Our own mental philosophers have been shocked at the point of view indicated by the proposition hazarded by Laplace, that a sufficiently developed intelligence, if it were made acquainted with the positions and motions of the atoms at any instant, could predict all future history: no amount of demur suffices sometimes to persuade them that this is not a conception universally entertained in physical science. It was not so even in Laplace's own day. From the point of view of the study of the evolution

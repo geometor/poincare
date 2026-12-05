@@ -1,0 +1,11 @@
+:folio: 0177
+:page: 144
+:book: science_and_hypothesis
+:unit: part_04/ch_09
+:section: Chapter IX: Hypotheses in Physics
+:title: Page 144 (Chapter IX)
+:language: en
+:kind: body
+:status: transcribed
+
+probable. However solidly founded a prediction may appear to us, we are never *absolutely* sure that experiment will not prove it to be baseless if we set to work to verify it. But the probability of its accuracy is often so great that practically we may be content with it. It is far better to predict without certainty, than never to have predicted at all. We should never, therefore, disdain to verify when the opportunity presents itself. But every experiment is long and difficult, and the labourers are few, and the number of facts which we require to predict is enormous; and besides this mass, the number of direct verifications that we can make will never be more than a negligible quantity. Of this little that we can directly attain we must choose the best. Every experiment must enable us to make a maximum number of predictions having the highest possible degree of probability. The problem is, so to speak, to increase the output of the scientific machine. I may be permitted to compare science to a library which must go on increasing indefinitely; the librarian has limited funds for his purchases, and he must, therefore, strain every nerve not to waste them. Experimental physics has to make the purchases, and experimental physics alone can enrich the library. As for mathematical physics, her duty is to draw up the catalogue. If the catalogue is well done the library is none the richer for it; but the reader will be enabled to utilise its riches; and also by showing the librarian the gaps in his

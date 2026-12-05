@@ -1,0 +1,8 @@
+:folio: 0235
+:page: 202
+:kind: body
+
+Folio 0235 Notes (p. 202)
+=========================
+
+Continuation of Chapter XI, Section IV (*Rouge et Noir.*), bounding the difference between the red and black compartment integrals by :math:`\Sigma (M - m)\epsilon` over intervals :math:`2\epsilon` to show the probability is very nearly :math:`\frac{1}{2}`, and exposing the gambler's fallacy after six consecutive red *coups*. Clean page with running header "SCIENCE AND HYPOTHESIS." and no footnotes, signature marks, or pencil marginalia.

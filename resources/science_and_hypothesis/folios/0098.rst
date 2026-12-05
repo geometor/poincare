@@ -1,0 +1,13 @@
+:folio: 0098
+:page: 65
+:book: science_and_hypothesis
+:unit: part_02/ch_04
+:section: Chapter IV: Space and Geometry
+:title: Page 65 (Chapter IV)
+:language: en
+:kind: body
+:status: transcribed
+
+may thus conceive that beings whose education has taken place in a medium in which those laws would be so different, might have a very different geometry from ours.
+
+Suppose, for example, a world enclosed in a large sphere and subject to the following laws:—The temperature is not uniform; it is greatest at the centre, and gradually decreases as we move towards the circumference of the sphere, where it is absolute zero. The law of this temperature is as follows: If *R* be the radius of the sphere, and *r* the distance of the point considered from the centre, the absolute temperature will be proportional to R²-r². Further, I shall suppose that in this world all bodies have the same co-efficient of dilatation, so that the linear dilatation of any body is proportional to its absolute temperature. Finally, I shall assume that a body transported from one point to another of different temperature is instantaneously in thermal equilibrium with its new environment. There is nothing in these hypotheses either contradictory or unimaginable. A moving object will become smaller and smaller as it approaches the circumference of the sphere. Let us observe, in the first place, that although from the point of view of our ordinary geometry this world is finite, to its inhabit ants it will appear infinite. As they approach the surface of the sphere they become colder, and at the same time smaller and smaller. The steps they take are therefore also smaller and smaller, so that they can never reach the boundary of the

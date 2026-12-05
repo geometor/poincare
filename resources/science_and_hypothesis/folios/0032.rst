@@ -1,0 +1,11 @@
+:folio: 0032
+:page: xxvii
+:book: science_and_hypothesis
+:unit: preface
+:section: Author's Preface
+:title: Page xxvii (Author's Preface)
+:language: en
+:kind: frontmatter
+:status: transcribed
+
+certain. Hence the importance of the rôle that is played in the physical sciences by the law of probability. The calculus of probabilities is therefore not merely a recreation, or a guide to the baccarat player; and we must thoroughly examine the principles on which it is based. In this connection I have but very incomplete results to lay before the reader, for the vague instinct which enables us to determine probability almost defies analysis. After a study of the conditions under which the work of the physicist is carried on, I have thought it best to show him at work. For this purpose I have taken instances from the history of optics and of electricity. We shall thus see how the ideas of Fresnel and Maxwell took their rise, and what unconscious hypotheses were made by Ampère and the other founders of electro-dynamics.

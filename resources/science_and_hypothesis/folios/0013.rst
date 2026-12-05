@@ -1,0 +1,13 @@
+:folio: 0013
+:page: viii
+:book: science_and_hypothesis
+:unit: 
+:section: Contents Verso
+:title: Blank Verso (p. [viii])
+:language: en
+:kind: blank
+:status: blank
+
+.. rubric:: Blank Verso (p. [viii])
+
+Intentionally blank verso following the Table of Contents.

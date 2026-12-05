@@ -1,0 +1,19 @@
+:folio: 0244
+:page: 211
+:book: science_and_hypothesis
+:unit: part_04/ch_12
+:section: Chapter XII: Optics and Electricity
+:title: Page 211 (Chapter XII)
+:language: en
+:kind: body
+:status: transcribed
+
+.. rubric:: CHAPTER XII. [#sh_p211_fn1]_
+
+.. rubric:: OPTICS AND ELECTRICITY.
+
+*Fresnel's Theory.*—The best example that can be chosen is the theory of light and its relations to the theory of electricity. It is owing to Fresnel that the science of optics is more advanced than any other branch of physics. The theory called the theory of undulations forms a complete whole, which is satisfying to the mind; but we must not ask from it what it cannot give us. The object of mathematical theories is not to reveal to us the real nature of things; that would be an unreasonable claim. Their only object is to co-ordinate the physical laws with which physical experiment makes us acquainted, the enunciation of which, without the aid of mathematics, we should be unable to effect. Whether the ether exists or not matters little—let us leave that to the metaphysicians; what is essential for us is, that everything happens as if it existed, and that this hypothesis is found to be suitable for the explanation of phenomena. After all, have we any other
+
+----
+
+.. [#sh_p211_fn1] This chapter is mainly taken from the prefaces of two of my books—*Théorie Mathématique de la lumière* (Paris: Naud, 1889), and *Électricité et Optique* (Paris: Naud, 1901).

@@ -1,0 +1,20 @@
+:type: notes
+:layout: book
+
+.. _science-and-hypothesis-part-04-ch-09-notes:
+.. _science-and-hypothesis-ch-09-notes:
+
+Chapter IX: Hypotheses in Physics — Scholarly Notes
+===================================================
+
+.. rubric:: Baconian Foresight, Differential Equations & Witness Provenance
+
+1. Textual & Philosophical Context
+----------------------------------
+
+Chapter IX (*pp. 140–159 / FR pp. 167–188*) opens Part IV (*Nature*), marking the epistemological pivot of *Science and Hypothesis* from mathematical conventions to testable empirical physics. On p. 141 (folio ``0174``), Greenstreet supplies Footnote 1 tracing Poincaré's Carlyle quotation (*"John Lackland passed by here"*) to *Past and Present*, Book II, Chapter I.
+
+2. Synchronized Bilingual Witness
+---------------------------------
+
+Both the 1905 London Greenstreet English text (folios ``0173``–``0192``) and the 1902 Flammarion French text (*Les hypothèses en physique*, FR pp. 167–188) are synchronized across all four tracks.

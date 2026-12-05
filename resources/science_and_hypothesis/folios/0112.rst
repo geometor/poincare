@@ -1,0 +1,13 @@
+:folio: 0112
+:page: 79
+:book: science_and_hypothesis
+:unit: part_02/ch_05
+:section: Chapter V: Experiment and Geometry
+:title: Page 79 (Chapter V)
+:language: en
+:kind: body
+:status: transcribed
+
+could be done by purely geodesic means), or by repeating the experiment of Foucault's pendulum. The absolute rotation of this planet might be clearly shown in this way. Now, here is a fact which shocks the philosopher, but which the physicist is compelled to accept. We know that from this fact Newton concluded the existence of absolute space. I myself cannot accept this way of looking at it. I shall explain why in Part III., but for the moment it is not my intention to discuss this difficulty. I must therefore resign myself, in the enunciation of the law of relativity, to including velocities of every kind among the data which define the state of the bodies. However that may be, the difficulty is the same for both Euclid's geometry and for Lobatschewsky's. I need not therefore trouble about it further, and I have only mentioned it incidentally. To sum up, whichever way we look at it, it is impossible to discover in geometric empiricism a rational meaning.
+
+6\. Experiments only teach us the relations of bodies to one another. They do not and cannot give us the relations of bodies and space, nor the mutual relations of the different parts of space. "Yes!" you reply, "a single experiment is not enough, because it only gives us one equation with several unknowns; but when I have made enough experiments I shall have enough equations to calculate all my unknowns." If I know the height of the main-mast, that is not sufficient to enable

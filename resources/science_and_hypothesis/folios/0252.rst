@@ -1,0 +1,19 @@
+:folio: 0252
+:page: 219
+:book: science_and_hypothesis
+:unit: part_04/ch_12
+:section: Chapter XII: Optics and Electricity
+:title: Page 219 (Chapter XII)
+:language: en
+:kind: body
+:status: transcribed
+
+variables are the co-ordinates of the hypothetical molecules :math:`m`; but I now assume that we take for the variables the parameters :math:`q`, which are directly accessible to experiment.
+
+The two parts of the energy should then be expressed as a function of the parameters :math:`q` and their derivatives; it is clear that it is under this form that they will appear to the experimenter. The latter will naturally endeavour to define kinetic and potential energy by the aid of quantities he can directly observe. [#sh_p219_fn1]_ If this be granted, the system will always proceed from one position to another by such a path that the mean value of the action is a minimum. It matters little that :math:`T` and :math:`U` are now expressed by the aid of the parameters :math:`q` and their derivatives; it matters little that it is also by the aid of these parameters that we define the initial and final positions; the principle of least action will always remain true.
+
+Now here again, of the whole of the paths which lead from one position to another, there is one and only one for which the mean action is a minimum. The principle of least action is therefore sufficient for the determination of the differential equations which define the variations of the parameters :math:`q`. The equations thus obtained are another form of Lagrange's equations.
+
+----
+
+.. [#sh_p219_fn1] We may add that :math:`U` will depend only on the :math:`q` parameters, that :math:`T` will depend on them and their derivatives with respect to time, and will be a homogeneous polynomial of the second degree with respect to these derivatives.

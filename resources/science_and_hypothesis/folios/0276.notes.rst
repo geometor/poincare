@@ -1,0 +1,8 @@
+:folio: 0276
+:page: 243
+:kind: body
+
+Folio 0276 Notes (p. 243)
+=========================
+
+Continues Section ``VI. Lorentz's Theory.``, introducing *electrons*, the Zeeman effect, and the relativity-of-space objection advanced by Crémieu and Lippmann. Preserves 1905 British spellings (``polarisation``, ``centre``) and the printed single-``n`` spelling ``M. Lippman``; light foxing marks appear in the left and bottom margins.

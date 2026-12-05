@@ -1,0 +1,13 @@
+:folio: 0033
+:page: xxviii
+:book: science_and_hypothesis
+:unit: 
+:section: Author's Preface Verso
+:title: Blank Verso (p. [xxviii])
+:language: en
+:kind: blank
+:status: blank
+
+.. rubric:: Blank Verso (p. [xxviii])
+
+Intentionally blank verso separating the Author's Preface (p. xxvii) from Part I, Chapter I (p. 1).

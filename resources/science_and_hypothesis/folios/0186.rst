@@ -1,0 +1,15 @@
+:folio: 0186
+:page: 153
+:book: science_and_hypothesis
+:unit: part_04/ch_09
+:section: Chapter IX: Hypotheses in Physics
+:title: Page 153 (Chapter IX)
+:language: en
+:kind: body
+:status: transcribed
+
+same conclusions by assuming the former to be a vortex and the latter to be a velocity. The success of the experiment cannot prove, therefore, that the first vector is really a velocity. It only proves one thing—namely, that it is a vector; and that is the only hypothesis that has really been introduced into the premisses. To give it the concrete appearance that the fallibility of our minds demands, it was necessary to consider it either as a velocity or as a vortex. In the same way, it was necessary to represent it by an *x* or a *y*, but the result will not prove that we were right or wrong in regarding it as a velocity; nor will it prove we are right or wrong in calling it *x* and not *y*.
+
+These indifferent hypotheses are never dangerous provided their characters are not misunderstood. They may be useful, either as artifices for calculation, or to assist our understanding by concrete images, to fix the ideas, as we say. They need not therefore be rejected. The hypotheses of the third category are real generalisations. They must be confirmed or invalidated by experiment. Whether verified or condemned, they will always be fruitful; but, for the reasons I have given, they will only be so if they are not too numerous.
+
+*Origin of Mathematical Physics*.—Let us go further and study more closely the conditions which have assisted the development of mathematical physics. We recognise at the outset that

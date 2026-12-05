@@ -1,0 +1,32 @@
+:folio: 0274
+:page: 241
+:book: science_and_hypothesis
+:unit: part_04/ch_13
+:section: Chapter XIII: Electro-dynamics
+:title: Page 241 (Chapter XIII)
+:language: en
+:kind: body
+:status: transcribed
+
+It seemed that if the current were closed it could only be by the
+current of convection itself. For that purpose it was sufficient to
+admit that a "convection current"—*i.e.*, a charged conductor in
+motion—could act on the galvanometer. But experimental confirmation was
+lacking. It appeared difficult, in fact, to obtain a sufficient
+intensity even by increasing as much as possible the charge and the
+velocity of the conductors. Rowland, an extremely skilful
+experimentalist, was the first to triumph, or to seem to triumph, over
+these difficulties. A disc received a strong electrostatic charge and a
+very high speed of rotation. An astatic magnetic system placed beside
+the disc underwent deviations. The experiment was made twice by Rowland,
+once in Berlin and once at Baltimore. It was afterwards repeated by
+Himstedt. These physicists even believed that they could announce that
+they had succeeded in making quantitative measurements. For twenty years
+Rowland's law was admitted without objection by all physicists, and,
+indeed, everything seemed to confirm it. The spark certainly does
+produce a magnetic effect, and does it not seem extremely likely that
+the spark discharged is due to particles taken from one of the
+electrodes and transferred to the other electrode with their charge? Is
+not the very spectrum of the spark, in which we recognise the lines of
+the metal of the electrode, a proof of it? The spark would then be a
+real current of induction.

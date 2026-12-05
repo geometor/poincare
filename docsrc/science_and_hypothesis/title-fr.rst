@@ -9,6 +9,7 @@
 :bibliography_label: Bibliographie
 :glossary_label: Glossaire
 :tracks: English: index | French: title-fr
+:excerpt: Édition numérique bilingue de La Science et l'Hypothèse (Paris, Ernest Flammarion, 1902), alignée avec la traduction anglaise de W. J. Greenstreet (Londres, 1905).
 
 .. _science-and-hypothesis-title-fr:
 
@@ -22,7 +23,7 @@ La Science et l'Hypothèse
 
    | **Auteur :** :person:`Henri Poincaré <poincare>` (1854–1912)
    | **Première édition (1902) :** *La Science et l'Hypothèse*, Paris : Ernest Flammarion, 1902
-   | **Édition numérique GEOMETOR :** Pistes synchronisées (*French · English · Summary · Notes*)
+   | **Édition numérique GEOMETOR :** Pistes synchronisées (*English · French · Summary · Notes*) adossées aux 294 fac-similés de l'édition anglaise de 1905
 
 .. epigraph::
 
@@ -35,8 +36,11 @@ La Science et l'Hypothèse
 Table des matières
 ------------------
 
+* :doc:`Préfaces et Introduction <preface/index>`
 * :doc:`Première partie : Le nombre et la grandeur <part_01/index>`
 * :doc:`Deuxième partie : L'espace <part_02/index>`
+* :doc:`Troisième partie : La force <part_03/index>`
+* :doc:`Quatrième partie : La nature <part_04/index>`
 
 ----
 

@@ -1,0 +1,33 @@
+:folio: 0264
+:page: 231
+:book: science_and_hypothesis
+:unit: part_04/ch_13
+:section: Chapter XIII: Electro-dynamics
+:title: Page 231 (Chapter XIII)
+:language: en
+:kind: body
+:status: transcribed
+
+then begins to rotate continuously. This is Faraday's experiment. How
+is it possible? If it were a question of two circuits of invariable
+form, C fixed and :math:`C'` movable about an axis, the latter would
+never take up a position of continuous rotation; in fact, there is an
+electro-dynamical potential; there must therefore be a position of
+equilibrium when the potential is a maximum. Continuous rotations are
+therefore possible only when the circuit :math:`C'` is composed of two
+parts—one fixed, and the other movable about an axis, as in the case of
+Faraday's experiment. Here again it is convenient to draw a distinction.
+The passage from the fixed to the movable part, or *vice versâ*, may
+take place either by simple contact, the same point of the movable part
+remaining constantly in contact with the same point of the fixed part,
+or by sliding contact, the same point of the movable part coming
+successively into contact with the different points of the fixed part.
+
+It is only in the second case that there can be continuous rotation.
+This is what then happens:—the system tends to take up a position of
+equilibrium; but, when at the point of reaching that position, the
+sliding contact puts the moving part in contact with a fresh point in
+the fixed part; it changes the connexions and therefore the conditions
+of equilibrium, so that as the position of equilibrium is ever eluding,
+so to speak, the system which is trying to reach it, rotation may take
+place indefinitely.

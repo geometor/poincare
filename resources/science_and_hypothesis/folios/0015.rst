@@ -1,0 +1,13 @@
+:folio: 0015
+:page: x
+:book: science_and_hypothesis
+:unit: 
+:section: Translator's Note Verso
+:title: Blank Verso (p. [x])
+:language: en
+:kind: blank
+:status: blank
+
+.. rubric:: Blank Verso (p. [x])
+
+Intentionally blank verso following the Translator's Note.

@@ -1,0 +1,8 @@
+:folio: 0237
+:page: 204
+:kind: body
+
+Folio 0237 Notes (p. 204)
+=========================
+
+Continuation of Chapter XI, Section V (*The Probability of Causes.*), showing that calculating the *à posteriori* probability of cause :math:`a` requires an explicit or tacit *à priori* convention, illustrated by the *écarté* sharper example yielding :math:`\frac{8}{9}` under an absurd prior. Clean page with running header "SCIENCE AND HYPOTHESIS." and no footnotes, signature marks, or pencil marginalia; preserves the 1905 London printed reading "The function on the *à priori* probability" and ligature "formulæ".

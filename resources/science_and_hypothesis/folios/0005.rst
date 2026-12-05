@@ -1,0 +1,13 @@
+:folio: 0005
+:page: blank
+:book: science_and_hypothesis
+:unit: 
+:section: Front Flyleaves
+:title: Blank Front Flyleaf (verso)
+:language: en
+:kind: blank
+:status: blank
+
+.. rubric:: Blank Front Flyleaf (Verso)
+
+Intentionally blank unnumbered front flyleaf (verso).

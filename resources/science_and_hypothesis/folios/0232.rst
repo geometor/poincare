@@ -1,0 +1,19 @@
+:folio: 0232
+:page: 199
+:book: science_and_hypothesis
+:unit: part_04/ch_11
+:section: Chapter XI: The Calculus of Probabilities
+:title: Page 199 (Chapter XI)
+:language: en
+:kind: body
+:status: transcribed
+
+make as to the probability of this or that initial distribution, but when once the hypothesis is made the result will be the same, and this gets me out of my difficulty. Whatever the function :math:`\phi` may be, the mean value tends towards zero as :math:`t` increases, and as the minor planets have certainly accomplished a very large number of revolutions, I may assert that this mean value is very small. I may give to :math:`\phi` any value I choose, with one restriction: this function must be continuous; and, in fact, from the point of view of subjective probability, the choice of a discontinuous function would have been unreasonable. What reason could I have, for instance, for supposing that the initial longitude might be exactly :math:`0^\circ`, but that it could not lie between :math:`0^\circ` and :math:`1^\circ`?
+
+The difficulty reappears if we look at it from the point of view of objective probability; if we pass from our imaginary distribution in which the supposititious matter was assumed to be continuous, to the real distribution in which our representative points are formed as discrete atoms. The mean value of :math:`\sin(at + b)` will be represented quite simply by
+
+.. math::
+
+   \frac{1}{n} \Sigma \sin(at + b),
+
+:math:`n` being the number of minor planets. Instead of a double integral referring to a continuous function, we shall have a sum of discrete terms. However, no one will seriously doubt that this mean value is practically very small. Our repre-

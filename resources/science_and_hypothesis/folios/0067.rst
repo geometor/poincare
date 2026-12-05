@@ -1,0 +1,13 @@
+:folio: 0067
+:page: 34
+:book: science_and_hypothesis
+:unit: part_01/ch_02
+:section: Chapter II: Mathematical Magnitude and Experiment
+:title: Page 34 (Chapter II)
+:language: en
+:kind: body
+:status: transcribed
+
+the proportions are distorted and the straight lines replaced by lines which are more or less curved.
+
+As soon as measurement is introduced into the continuum we have just defined, the continuum becomes space, and geometry is born. But the discussion of this is reserved for Part II.

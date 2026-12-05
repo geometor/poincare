@@ -1,0 +1,8 @@
+:folio: 0238
+:page: 205
+:kind: body
+
+Folio 0238 Notes (p. 205)
+=========================
+
+Continuation of Chapter XI, Section V (*The Probability of Causes.*), framing curve-fitting through isolated experimental measurements as a problem in the probability of causes (combining the true law with observational errors) and preserving the 1905 London printed reading "if before the observations I had an *à priori* idea" (lacking a negation present in the French original). Clean page with running header "THE CALCULUS OF PROBABILITIES." and no footnotes, signature marks, or pencil marginalia.

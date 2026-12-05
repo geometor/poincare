@@ -1,0 +1,33 @@
+:folio: 0273
+:page: 240
+:book: science_and_hypothesis
+:unit: part_04/ch_13
+:section: Chapter XIII: Electro-dynamics
+:title: Page 240 (Chapter XIII)
+:language: en
+:kind: body
+:status: transcribed
+
+reproduce all the properties of light, and only differ by the length of
+their wave—that is to say, as violet differs from red. In some measure
+he made a synthesis of light. It might be said that Hertz has not
+directly proved Maxwell's fundamental idea of the action of the current
+of displacement on the galvanometer. That is true in a sense. What he
+has shown directly is that electro-magnetic induction is not
+instantaneously propagated, as was supposed, but its speed is the speed
+of light. Yet, to suppose there is no current of displacement, and that
+induction is with the speed of light; or, rather, to suppose that the
+currents of displacement produce inductive effects, and that the
+induction takes place instantaneously—*comes to the same thing*. This
+cannot be seen at the first glance, but it is proved by an analysis of
+which I must not even think of giving even a summary here.
+
+V\. *Rowland's Experiment.*—But, as I have said above, there are two
+kinds of open conduction currents. There are first the currents of
+discharge of a condenser, or of any conductor whatever. There are also
+cases in which the electric charges describe a closed contour, being
+displaced by conduction in one part of the circuit and by convection in
+the other part. The question might be regarded as solved for open
+currents of the first kind; they were closed by currents of
+displacement. For open currents of the second kind the solution appeared
+still more simple.

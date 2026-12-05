@@ -1,0 +1,8 @@
+:folio: 0152
+:page: 119
+:kind: body
+
+Folio 0152 Notes (p. 119)
+=========================
+
+Primary witness scan ``0152.png`` (leaf n151, printed p. 119): Chapter VII: Relative and Absolute Motion in the 1905 London Walter Scott edition (trans. W. J. Greenstreet).
