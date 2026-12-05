@@ -1,0 +1,11 @@
+:folio: 0154
+:page: 121
+:book: science_and_hypothesis
+:unit: part_03/ch_07
+:section: Chapter VII: Relative and Absolute Motion
+:title: Page 121 (Chapter VII)
+:language: en
+:kind: body
+:status: transcribed
+
+example, because I have imagined astronomers who would not be in the least concerned with terrestrial mechanics and whose vision would be bounded by the solar system. But our conclusions apply in all cases. Our universe is more extended than theirs, since we have fixed stars; but it, too, is very limited, so we might reason on the whole of our universe just as these astronomers do on their solar system. We thus see that we should be definitively led to conclude that the equations which define distances are of an order higher than the second. Why should this alarm us—why do we find it perfectly natural that the sequence of phenomena depends on initial values of the first derivatives of these distances, while we hesitate to admit that they may depend on the initial values of the second derivatives? It can only be because of mental habits created in us by the constant study of the generalised principle of inertia and of its consequences. The values of the distances at any given moment depend upon their initial values, on that of their first derivatives, and something else. What is that *something else*? If we do not want it to be merely one of the second derivatives, we have only the choice of hypotheses. Suppose, as is usually done, that this something else is the absolute orientation of the universe in space, or the rapidity with which this orientation varies; this may be, it certainly is, the most convenient solution for the geometer. But it is not the most satisfactory for the philosopher, because

@@ -1,0 +1,11 @@
+:folio: 0230
+:page: 197
+:book: science_and_hypothesis
+:unit: part_04/ch_11
+:section: Chapter XI: The Calculus of Probabilities
+:title: Page 197 (Chapter XI)
+:language: en
+:kind: body
+:status: transcribed
+
+compelled to make an arbitrary hypothesis. To explain the nature of this hypothesis I may be allowed to use, instead of a mathematical formula, a crude but concrete image. Let us suppose that over the surface of our plane has been spread imaginary matter, the density of which is variable, but varies continuously. We shall then agree to say that the probable number of representative points to be found on a certain portion of the plane is proportional to the quantity of this imaginary matter which is found there. If there are, then, two regions of the plane of the same extent, the probabilities that a representative point of one of our minor planets is in one or other of these regions will be as the mean densities of the imaginary matter in one or other of the regions. Here then are two distributions, one real, in which the representative points are very numerous, very close together, but discrete like the molecules of matter in the atomic hypothesis; the other remote from reality, in which our representative points are replaced by imaginary continuous matter. We know that the latter cannot be real, but we are forced to adopt it through our ignorance. If, again, we had some idea of the real distribution of the representative points, we could arrange it so that in a region of some extent the density of this imaginary continuous matter may be nearly proportional to the number of representative points, or, if it is preferred, to the number of atoms which are contained in that region. Even that is im-

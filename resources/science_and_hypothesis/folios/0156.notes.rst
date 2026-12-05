@@ -1,0 +1,8 @@
+:folio: 0156
+:page: 123
+:kind: body
+
+Folio 0156 Notes (p. 123)
+=========================
+
+Opening page of Chapter VIII ("Energy and Thermo-dynamics") with the run-in subsection heading *Energetics.* introducing kinetic energy (*vis viva*), potential energy, the conservation of energy, and Hamilton's principle between epochs :math:`t_0` and :math:`t_1`. Unnumbered chapter-opening page with no running header, signature mark, footnotes, or pencil marginalia; the opening paragraph continues across the page turn onto p. 124.

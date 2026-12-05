@@ -1,0 +1,8 @@
+:folio: 0077
+:page: 44
+:kind: body
+
+Folio 0077 Notes (p. 44)
+========================
+
+Primary witness scan ``0077.png`` (leaf n76, printed p. 44): Chapter III: Non-Euclidean Geometries in the 1905 London Walter Scott edition (trans. W. J. Greenstreet). Contains Footnote 1 citing J. S. Mill's *Logic* (Definitions, § 5–6) and reader's marginalium ``Math / existence ||`` in left margin of ``0077.png``.

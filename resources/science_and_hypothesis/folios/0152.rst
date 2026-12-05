@@ -1,0 +1,11 @@
+:folio: 0152
+:page: 119
+:book: science_and_hypothesis
+:unit: part_03/ch_07
+:section: Chapter VII: Relative and Absolute Motion
+:title: Page 119 (Chapter VII)
+:language: en
+:kind: body
+:status: transcribed
+
+admit on the contrary that there is a law of nature which imposes on this quantity this value and not that. We shall then have what may be called an *essential* constant. For example, in virtue of the laws of Newton the duration of the revolution of the earth must be constant. But if it is 366 and something sidereal days, and not 300 or 400, it is because of some initial chance or other. It is an *accidental* constant. If, on the other hand, the exponent of the distance which figures in the expression of the attractive force is equal to -2 and not to -3, it is not by chance, but because it is required by Newton's law. It is an *essential* constant. I do not know if this manner of giving to chance its share is legitimate in itself, and if there is not some artificiality about this distinction; but it is certain at least that in proportion as Nature has secrets, she will be strictly arbitrary and always uncertain in their application. As far as the area-constant is concerned, we are accustomed to look upon it as accidental. Is it certain that our imaginary astronomers would do the same? If they were able to compare two different solar systems, they would get the idea that this constant may assume several different values. But I supposed at the outset, as I was entitled to do, that their system would appear isolated, and that they would see no star which was foreign to their system. Under these conditions they could only detect a single constant, which would have an absolutely invariable, unique value. They would

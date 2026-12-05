@@ -1,0 +1,8 @@
+:folio: 0018
+:page: xiii
+:kind: frontmatter
+
+Folio 0018 Notes (p. xiii)
+==========================
+
+Primary witness scan ``0018.png`` (leaf n17, printed p. xiii): Introduction (J. Larmor) in the 1905 London Walter Scott edition (trans. W. J. Greenstreet), aligned page-by-page with Internet Archive ``scienceandhypoth00poinuoft``.

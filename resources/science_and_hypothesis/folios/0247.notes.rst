@@ -1,0 +1,8 @@
+:folio: 0247
+:page: 214
+:kind: body
+
+Folio 0247 Notes (p. 214)
+=========================
+
+Continues *Maxwell's Theory.*, describing the expectations of a reader trained on French analytical physics before turning to Maxwell's treatise. Preserves British spelling ``colourless`` and unspaced em-dashes. Running head ``214  SCIENCE AND HYPOTHESIS.`` omitted; no footnotes, signature marks, equations, or pencil marginalia appear on the scan.

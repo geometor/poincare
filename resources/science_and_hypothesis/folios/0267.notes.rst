@@ -1,0 +1,8 @@
+:folio: 0267
+:page: 234
+:kind: body
+
+Folio 0267 Notes (p. 234)
+=========================
+
+Concludes subsection ``4. Mutual Action of Two Open Currents.`` and opens subsection ``5. Induction.`` (typeset with an upright numeral ``5.``), discussing Helmholtz's energy-conservation deduction of induction and Bertrand's caveat (preserving the printed comma-dash ``shown,—that``).

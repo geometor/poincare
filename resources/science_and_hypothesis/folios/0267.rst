@@ -1,0 +1,36 @@
+:folio: 0267
+:page: 234
+:book: science_and_hypothesis
+:unit: part_04/ch_13
+:section: Chapter XIII: Electro-dynamics
+:title: Page 234 (Chapter XIII)
+:language: en
+:kind: body
+:status: transcribed
+
+of current placed at the point in space at which the pole is. Well,
+this is true if the two systems only contain closed currents, and
+according to Ampère it would not be true if the systems contained open
+currents. It is sufficient to remark, for instance, that if a magnetic
+pole is placed at A and an element at B, the direction of the element
+being in AB produced, this element, which will exercise no action on the
+pole, will exercise an action either on a magnetic needle placed at A,
+or on an element of current at A.
+
+5\. *Induction.*—We know that the discovery of electro-dynamical
+induction followed not long after the immortal work of Ampère. As long
+as it is only a question of closed currents there is no difficulty, and
+Helmholtz has even remarked that the principle of the conservation of
+energy is sufficient for us to deduce the laws of induction from the
+electro-dynamical laws of Ampère. But on the condition, as Bertrand has
+shown,—that we make a certain number of hypotheses.
+
+The same principle again enables this deduction to be made in the case
+of open currents, although the result cannot be tested by experiment,
+since such currents cannot be produced.
+
+If we wish to compare this method of analysis with Ampère's theorem on
+open currents, we get results which are calculated to surprise us. In
+the first place, induction cannot be deduced from the variation of the
+magnetic field by the well-known formula of scientists and practical
+men;

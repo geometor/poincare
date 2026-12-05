@@ -1,0 +1,8 @@
+:folio: 0215
+:page: 182
+:kind: body
+
+Folio 0215 Notes (p. 182)
+=========================
+
+Concluding page of Chapter X (*The Theories of Modern Physics*), covering Andrews and Van der Waals on continuous state transitions, the trade-off between simplicity and unity, the emergence of physical chemistry (electrolysis, osmosis, and ions), and the concluding assessment that physics has approached the ``realisation`` of unity. Short verso page (26 lines) with running header ``182   SCIENCE AND HYPOTHESIS.``, no subheadings, equations, signature marks, footnotes, or pencil marginalia; the opening paragraph continues unindented from p. 181.

@@ -1,0 +1,21 @@
+:folio: 0173
+:page: 140
+:book: science_and_hypothesis
+:unit: part_04/ch_09
+:section: Chapter IX: Hypotheses in Physics
+:title: Page 140 (Chapter IX)
+:language: en
+:kind: body
+:status: transcribed
+
+.. rubric:: PART IV.
+
+.. rubric:: NATURE.
+
+.. rubric:: CHAPTER IX.
+
+.. rubric:: HYPOTHESES IN PHYSICS.
+
+*The Rôle of Experiment and Generalisation*.—Experiment is the sole source of truth. It alone can teach us something new; it alone can give us certainty. These are two points that cannot be questioned. But then, if experiment is every thing, what place is left for mathematical physics? What can experimental physics do with such an auxiliary—an auxiliary, moreover, which seems useless, and even may be dangerous?
+
+However, mathematical physics exists. It has rendered undeniable service, and that is a fact which has to be explained. It is not sufficient merely to observe; we must use our observations, and for that purpose we must generalise. This is what has always been done, only as the recollection of past errors has made man more and more circumspect, he has observed more and more and generalised less and less. Every age has scoffed at its predecessor, accusing it of having generalised

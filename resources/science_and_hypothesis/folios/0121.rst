@@ -1,0 +1,11 @@
+:folio: 0121
+:page: 88
+:book: science_and_hypothesis
+:unit: part_02/ch_05
+:section: Chapter V: Experiment and Geometry
+:title: Page 88 (Chapter V)
+:language: en
+:kind: body
+:status: transcribed
+
+concerned. Which shall we choose to form a kind of standard by which to compare natural phenomena? And when this group is chosen, which of the sub-groups shall we take to characterise a point in space? Experiment has guided us by showing us what choice adapts itself best to the properties of our body; but there its rôle ends.

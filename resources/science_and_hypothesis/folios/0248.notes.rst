@@ -1,0 +1,8 @@
+:folio: 0248
+:page: 215
+:kind: body
+
+Folio 0248 Notes (p. 215)
+=========================
+
+Continues *Maxwell's Theory.*, warning the French reader that Maxwell constructs provisional, independent mechanical models rather than a single deductive edifice. Preserves the 1905 hyphenation ``electro-magnetic`` (line 7), ``starting-point``, ``well-arranged``, and unhyphenated ``electrostatic`` (line 28). Running head ``OPTICS AND ELECTRICITY.  215`` omitted; no footnotes, signature marks, equations, or pencil marginalia appear on the scan.

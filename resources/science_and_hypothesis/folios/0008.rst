@@ -1,0 +1,27 @@
+:folio: 0008
+:page: iii
+:book: science_and_hypothesis
+:unit: frontmatter
+:section: Title Page
+:title: Title Page (London: Walter Scott, 1905)
+:language: en
+:kind: frontmatter
+:status: transcribed
+
+SCIENCE AND HYPOTHESIS
+======================
+
+| **SCIENCE AND HYPOTHESIS**
+|
+| BY
+| **H. POINCARÉ,**
+| MEMBER OF THE INSTITUTE OF FRANCE.
+|
+| WITH A PREFACE BY
+| **J. LARMOR, D.Sc., SEC. R.S.,**
+| *Lucasian Professor of Mathematics in the University of Cambridge.*
+|
+| **London and Newcastle-on-Tyne:**
+| THE WALTER SCOTT PUBLISHING CO., LTD.
+| NEW YORK: 3 EAST 14TH STREET.
+| 1905.

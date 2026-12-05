@@ -1,0 +1,8 @@
+:folio: 0263
+:page: 230
+:kind: body
+
+Folio 0263 Notes (p. 230)
+=========================
+
+States Ampère's two laws ``(1)`` and ``(2)`` for the action of a closed current on an element of current, notes Helmholtz's rejection of Ampère's unstated hypothesis, and opens subsection ``3. Continuous Rotations.`` (italic numeral ``3.``) introducing unipolar induction experiments.

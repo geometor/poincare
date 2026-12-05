@@ -1,0 +1,15 @@
+:folio: 0097
+:page: 64
+:book: science_and_hypothesis
+:unit: part_02/ch_04
+:section: Chapter IV: Space and Geometry
+:title: Page 64 (Chapter IV)
+:language: en
+:kind: body
+:status: transcribed
+
+corresponds to the same muscular sensations as the movement *β* which corrected *α*.
+
+This fact is usually enunciated as follows:—*Space is homogeneous and isotropic*. We may also say that a movement which is once produced may be repeated a second and a third time, and so on, without any variation of its properties. In the first chapter, in which we discussed the nature of mathematical reasoning, we saw the importance that should be attached to the possibility of repeating the same operation indefinitely. The virtue of mathematical reasoning is due to this repetition; by means of the law of homogeneity geometrical facts are apprehended. To be complete, to the law of homogeneity must be added a multitude of other laws, into the details of which I do not propose to enter, but which mathematicians sum up by saying that these displacements form a "group."
+
+*The Non-Euclidean World.*—If geometrical space were a framework imposed on *each* of our representations considered individually, it would be impossible to represent to ourselves an image without this framework, and we should be quite unable to change our geometry. But this is not the case; geometry is only the summary of the laws by which these images succeed each other. There is nothing, therefore, to prevent us from imagining a series of representations, similar in every way to our ordinary representations, but succeeding one another according to laws which differ from those to which we are accustomed. We

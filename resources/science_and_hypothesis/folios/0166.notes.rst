@@ -1,0 +1,8 @@
+:folio: 0166
+:page: 133
+:kind: body
+
+Folio 0166 Notes (p. 133)
+=========================
+
+Continuation of *Thermo-dynamics* in Chapter VIII, formulating energy as the constant integral of an exact differential formed from :math:`n - p` relations among :math:`n` parameters :math:`x` for a non-isolated system. Preserves the 1905 printed literal "the state of the system of equations independent of this state of the external bodies?" (lines 28–30). Faint pencil angle mark (``>``) in the right margin beside lines 10–11; no footnotes or signature marks.

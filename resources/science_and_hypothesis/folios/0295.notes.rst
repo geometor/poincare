@@ -1,0 +1,8 @@
+:folio: 0295
+:page: cover
+:kind: cover
+
+Folio 0295 Notes (Cover)
+========================
+
+Archival scan ``0295.png`` (leaf n294): rear inside cloth cover. Three trailing scan indices (leaves n295–n297 / ``0296``–``0298``) returned HTTP 500/403 from Internet Archive IIIF and are preserved in ``pdf_manifest.json['skipped_leaves']``.

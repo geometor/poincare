@@ -1,0 +1,8 @@
+:folio: 0220
+:page: 187
+:kind: body
+
+Folio 0220 Notes (p. 187)
+=========================
+
+Continuation of the opening section of Chapter XI (p. 187, running head "THE CALCULUS OF PROBABILITIES."), completing the hyphenated word ``observa-`` / ``tion`` from p. 186. Discusses the kinetic theory of gases, Mariotte and Gay-Lussac's laws, and the necessity of acting under uncertainty before beginning a new paragraph on the gambler's *coup* (italics preserved). No footnotes, equations, signature marks, or marginalia appear on the scan.

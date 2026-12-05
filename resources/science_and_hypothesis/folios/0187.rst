@@ -1,0 +1,17 @@
+:folio: 0187
+:page: 154
+:book: science_and_hypothesis
+:unit: part_04/ch_09
+:section: Chapter IX: Hypotheses in Physics
+:title: Page 154 (Chapter IX)
+:language: en
+:kind: body
+:status: transcribed
+
+the efforts of men of science have always tended to resolve the complex phenomenon given directly by experiment into a very large number of elementary phenomena, and that in three different ways.
+
+First, with respect to time. Instead of embracing in its entirety the progressive development of a phenomenon, we simply try to connect each moment with the one immediately preceding. We admit that the present state of the world only depends on the immediate past, without being directly influenced, so to speak, by the recollection of a more distant past. Thanks to this postulate, instead of studying directly the whole succession of phenomena, we may confine ourselves to writing down its *differential equation*; for the laws of Kepler we substitute the law of Newton.
+
+Next, we try to decompose the phenomena in space. What experiment gives us is a confused aggregate of facts spread over a scene of considerable extent. We must try to deduce the elementary phenomenon, which will still be localised in a very small region of space.
+
+A few examples perhaps will make my meaning clearer. If we wished to study in all its complexity the distribution of temperature in a cooling solid, we could never do so. This is simply because, if we only reflect that a point in the solid can directly impart some of its heat to a neighbouring point, it will immediately impart that

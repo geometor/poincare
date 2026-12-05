@@ -1,0 +1,13 @@
+:folio: 0146
+:page: 113
+:book: science_and_hypothesis
+:unit: part_03/ch_07
+:section: Chapter VII: Relative and Absolute Motion
+:title: Page 113 (Chapter VII)
+:language: en
+:kind: body
+:status: transcribed
+
+have said before, the reader will give his own answer. Thus enunciated, in fact, the principle of relative motion curiously resembles what I called above the generalised principle of inertia; it is not quite the same thing, since it is a question of differences of co-ordinates, and not of the co-ordinates themselves. The new principle teaches us something more than the old, but the same discussion applies to it, and would lead to the same conclusions. We need not recur to it.
+
+*Newton's Argument*.—Here we find a very important and even slightly disturbing question. I have said that the principle of relative motion was not for us simply a result of experiment; and that *à priori* every contrary hypothesis would be repugnant to the mind. But, then, why is the principle only true if the motion of the movable axes is uniform and in a straight line? It seems that it should be imposed upon us with the same force if the motion is accelerated, or at any rate if it reduces to a uniform rotation. In these two cases, in fact, the principle is not true. I need not dwell on the case in which the motion of the axes is in a straight line and not uniform. The paradox does not bear a moment's examination. If I am in a railway carriage, and if the train, striking against any obstacle whatever, is suddenly stopped, I shall be projected on to the opposite side, although I have not been directly acted upon by any force. There is nothing mysterious in that, and if I have not been subject to the action

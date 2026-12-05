@@ -8,6 +8,10 @@ Poincaré Conformal Hyperbolic Disk Model.
 
 from __future__ import annotations
 
+from geometor.poincare.assemble import (
+    assemble_all,
+    assemble_edition,
+)
 from geometor.poincare.concordance import (
     CODEX_UNITS,
     CodexAuditReport,
@@ -49,7 +53,7 @@ from geometor.poincare.render import (
     render_figure_svg,
 )
 
-__version__ = "0.1.4"
+__version__ = "0.2.0"
 
 __all__ = [
     "BeltramiKleinBridgeResult",
@@ -65,6 +69,8 @@ __all__ = [
     "StellarParallaxResult",
     "UltraparallelPencil",
     "__version__",
+    "assemble_all",
+    "assemble_edition",
     "audit_codex_repository",
     "compile_apparatus_rst",
     "construct_beltrami_klein_bridge",

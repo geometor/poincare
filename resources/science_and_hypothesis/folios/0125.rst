@@ -1,0 +1,11 @@
+:folio: 0125
+:page: 92
+:book: science_and_hypothesis
+:unit: part_03/ch_06
+:section: Chapter VI: The Classical Mechanics
+:title: Page 92 (Chapter VI)
+:language: en
+:kind: body
+:status: transcribed
+
+experiments on bodies acted on by no forces? and, if so, how did we know that no forces were acting? The usual instance is that of a ball rolling for a very long time on a marble table; but why do we say it is under the action of no force? Is it because it is too remote from all other bodies to experience any sensible action? It is not further from the earth than if it were thrown freely into the air; and we all know that in that case it would be subject to the attraction of the earth. Teachers of mechanics usually pass rapidly over the example of the ball, but they add that the principle of inertia is verified indirectly by its consequences. This is very badly expressed; they evidently mean that various consequences may be verified by a more general principle, of which the principle of inertia is only a particular case. I shall propose for this general principle the following enunciation:—The acceleration of a body depends only on its position and that of neighbouring bodies, and on their velocities. Mathematicians would say that the movements of all the material molecules of the universe depend on differential equations of the second order. To make it clear that this is really a generalisation of the law of inertia we may again have recourse to our imagination. The law of inertia, as I have said above, is not imposed on us *à priori*; other laws would be just as compatible with the principle of sufficient reason. If a body is not acted upon by a force, instead of supposing

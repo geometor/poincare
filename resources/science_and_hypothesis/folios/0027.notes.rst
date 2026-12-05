@@ -1,0 +1,8 @@
+:folio: 0027
+:page: xxii
+:kind: frontmatter
+
+Folio 0027 Notes (p. xxii)
+==========================
+
+Primary witness scan ``0027.png`` (leaf n26, printed p. xxii): Author's Preface in the 1905 London Walter Scott edition (trans. W. J. Greenstreet), aligned page-by-page with Internet Archive ``scienceandhypoth00poinuoft``.

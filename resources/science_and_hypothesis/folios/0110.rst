@@ -1,0 +1,11 @@
+:folio: 0110
+:page: 77
+:book: science_and_hypothesis
+:unit: part_02/ch_05
+:section: Chapter V: Experiment and Geometry
+:title: Page 77 (Chapter V)
+:language: en
+:kind: body
+:status: transcribed
+
+be still in agreement with our "law of relativity," and if this agreement had not taken place, would we not still have the right to say that experiment has proved the falsity of non-Euclidean geometry? It is easy to see that this is an idle fear. In fact, to apply the law of relativity in all its rigour, it must be applied to the entire universe; for if we were to consider only a part of the universe, and if the absolute position of this part were to vary, the distances of the other bodies of the universe would equally vary; their influence on the part of the universe considered might therefore increase or diminish, and this might modify the laws of the phenomena which take place in it. But if our system is the entire universe, experiment is powerless to give us any opinion on its position and its absolute orientation in space. All that our instruments, however perfect they may be, can let us know will be the state of the different parts of the universe, and their mutual distances. Hence, our law of relativity may be enunciated as follows:—The readings that we can make with our instruments at any given moment will depend only on the readings that we were able to make on the same instruments at the initial moment. Now such an enunciation is independent of all interpretation by experiments. If the law is true in the Euclidean interpretation, it will be also true in the non-Euclidean interpretation. Allow me to make a short digression on this point. I have spoken above of the data which define the position

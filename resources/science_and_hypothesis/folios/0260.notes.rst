@@ -1,0 +1,8 @@
+:folio: 0260
+:page: 227
+:kind: body
+
+Folio 0260 Notes (p. 227)
+=========================
+
+Completes the hyphenated word ``convec-tion`` from p. 226, discusses the Holtz machine example and Ampère's inability to experiment directly on open currents, and opens subsection ``1. The Case of Closed Currents.`` (with upright numeral ``1.``). Ends with a colon-dash (``:—``) introducing the numbered laws on p. 228.

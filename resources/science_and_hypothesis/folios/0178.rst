@@ -1,0 +1,17 @@
+:folio: 0178
+:page: 145
+:book: science_and_hypothesis
+:unit: part_04/ch_09
+:section: Chapter IX: Hypotheses in Physics
+:title: Page 145 (Chapter IX)
+:language: en
+:kind: body
+:status: transcribed
+
+collection, it will help him to make a judicious use of his funds, which is all the more important, inasmuch as those funds are entirely inadequate. That is the rôle of mathematical physics. It must direct generalisation, so as to increase what I called just now the output of science. By what means it does this, and how it may do it without danger, is what we have now to examine.
+
+*The Unity of Nature*.—Let us first of all observe that every generalisation supposes in a certain measure a belief in the unity and simplicity of Nature. As far as the unity is concerned, there can be no difficulty. If the different parts of the universe were not as the organs of the same body, they would not re-act one upon the other; they would mutually ignore each other, and we in particular should only know one part. We need not, therefore, ask if Nature is one, but how she is one.
+
+As for the second point, that is not so clear. It is not certain that Nature is simple. Can we without danger act as if she were?
+
+There was a time when the simplicity of Mariotte's law was an argument in favour of its accuracy: when Fresnel himself, after having said in a conversation with Laplace that Nature cares naught for analytical difficulties, was compelled to explain his words so as not to give offence to current opinion. Nowadays, ideas have changed considerably; but those who do not believe that natural laws must be simple, are still often obliged

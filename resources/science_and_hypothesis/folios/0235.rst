@@ -1,0 +1,13 @@
+:folio: 0235
+:page: 202
+:book: science_and_hypothesis
+:unit: part_04/ch_11
+:section: Chapter XI: The Calculus of Probabilities
+:title: Page 202 (Chapter XI)
+:language: en
+:kind: body
+:status: transcribed
+
+the black compartments, and to compare the results. Consider an interval :math:`2\epsilon` comprising two consecutive red and black compartments. Let :math:`M` and :math:`m` be the maximum and minimum values of the function :math:`\phi(\theta)` in this interval. The integral extended to the red compartments will be smaller than :math:`\Sigma M\epsilon`; extended to the black it will be greater than :math:`\Sigma m\epsilon`. The difference will therefore be smaller than :math:`\Sigma (M - m)\epsilon`. But if the function :math:`\phi` is supposed continuous, and if on the other hand the interval :math:`\epsilon` is very small with respect to the total angle described by the needle, the difference :math:`M - m` will be very small. The difference of the two integrals will be therefore very small, and the probability will be very nearly :math:`\frac{1}{2}`. 
+We see that without knowing anything of the function :math:`\phi` we must act as if the probability were :math:`\frac{1}{2}`. And on the other hand it explains why, from the objective point of view, if I watch a certain number of *coups*, observation will give me almost as many black *coups* as red. All the players know this objective law; but it leads them into a remarkable error, which has often been exposed, but into which they are always falling. 
+When the red has won, for example, six times running, they bet on black, thinking that they are playing an absolutely safe game, because they say it is a very rare thing for the red to win seven times running. In reality their probability of winning is still :math:`\frac{1}{2}`. Observation shows, it is true, that the series of seven consecutive reds is very rare,

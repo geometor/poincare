@@ -1,0 +1,13 @@
+:folio: 0137
+:page: 104
+:book: science_and_hypothesis
+:unit: part_03/ch_06
+:section: Chapter VI: The Classical Mechanics
+:title: Page 104 (Chapter VI)
+:language: en
+:kind: body
+:status: transcribed
+
+experiment nor with the general principles of dynamics (the principle of inertia, proportionality of masses and accelerations, equality of action and reaction, uniform motion of the centre of gravity in a straight line, and areas). But the equations of this mechanics *would not be so simple*. Let us clearly understand this. It would be only the first terms which would be less simple—*i.e.*, those we already know through experiment; perhaps the small masses could be slightly altered without the *complete* equations gaining or losing in simplicity.
+
+Hertz has inquired if the principles of mechanics are rigorously true. "In the opinion of many physicists it seems inconceivable that experiment will ever alter the impregnable principles of mechanics; and yet, what is due to experiment may always be rectified by experiment." From what we have just seen these fears would appear to be groundless. The principles of dynamics appeared to us first as experimental truths, but we have been compelled to use them as definitions. It is *by definition* that force is equal to the product of the mass and the acceleration; this is a principle which is henceforth beyond the reach of any future experiment. Thus it is by definition that action and reaction are equal and opposite. But then it will be said, these unverifiable principles are absolutely devoid of any significance. They cannot be disproved by experiment, but we can learn from them nothing

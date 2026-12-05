@@ -1,0 +1,36 @@
+:folio: 0228
+:page: 195
+:book: science_and_hypothesis
+:unit: part_04/ch_11
+:section: Chapter XI: The Calculus of Probabilities
+:title: Page 195 (Chapter XI)
+:language: en
+:kind: body
+:status: transcribed
+
+:math:`u` lies between :math:`0` and :math:`2\pi`, and I shall thus be
+led to suppose that :math:`\phi(a)` is a periodic function whose
+period is :math:`2\pi`. The mean value that we seek is readily
+expressed by a simple integral, and it is easy to show that this
+integral is smaller than :math:`\frac{2\pi M_K}{n^K}`, :math:`M_K`
+being the maximum value of the :math:`K`\ th derivative of
+:math:`\phi(u)`. We see then that if the :math:`K`\ th derivative is
+finite, our mean value will tend towards zero when :math:`n` increases
+indefinitely, and that more rapidly than :math:`\frac{1}{n^{K-1}}`.
+The mean value of :math:`\sin nu` when :math:`n` is very large is
+therefore zero.
+To define this value I required a convention, but the result remains
+the same *whatever that convention may be*. I have imposed upon myself
+but slight restrictions when I assumed that the function
+:math:`\phi(a)` is continuous and periodic, and these hypotheses are
+so natural that we may ask ourselves how they can be escaped.
+Examination of the three preceding examples, so different in all
+respects, has already given us a glimpse on the one hand of the rôle
+of what philosophers call the principle of sufficient reason, and on
+the other hand of the importance of the fact that certain properties
+are common to all continuous functions. The study of probability in
+the physical sciences will lead us to the same result.
+
+III\. *Probability in the Physical Sciences.*—We now come to the
+problems which are connected with what I have called the second degree
+of

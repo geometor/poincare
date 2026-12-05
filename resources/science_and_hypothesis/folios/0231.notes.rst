@@ -1,0 +1,8 @@
+:folio: 0231
+:page: 198
+:kind: body
+
+Folio 0231 Notes (p. 198)
+=========================
+
+Continuation of Chapter XI, Section III, formulating the probable mean value of :math:`\sin(at + b)` for the longitudes of the minor planets as a double integral weighted by an arbitrary continuous density function :math:`\phi`, which decreases rapidly as :math:`t` increases. Clean page with running header "SCIENCE AND HYPOTHESIS." and no footnotes, signature marks, or pencil marginalia; the opening word completes the hyphenation from p. 197 ("im-" / "possible").

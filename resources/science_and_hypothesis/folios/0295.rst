@@ -1,0 +1,13 @@
+:folio: 0295
+:page: cover
+:book: science_and_hypothesis
+:unit: 
+:section: Binding & Cover
+:title: Rear Inside Cloth Cover
+:language: en
+:kind: cover
+:status: cover
+
+.. rubric:: Rear Inside Cloth Cover
+
+Rear inside cloth board of the University of Toronto Library binding.

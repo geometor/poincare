@@ -1,0 +1,11 @@
+:folio: 0028
+:page: xxiii
+:book: science_and_hypothesis
+:unit: preface
+:section: Author's Preface
+:title: Page xxiii (Author's Preface)
+:language: en
+:kind: frontmatter
+:status: transcribed
+
+latter are to be met with especially in mathematics and in the sciences to which it is applied. From them, indeed, the sciences derive their rigour; such conventions are the result of the unrestricted activity of the mind, which in this domain recognises no obstacle. For here the mind may affirm because it lays down its own laws; but let us clearly understand that while these laws are imposed on *our* science, which otherwise could not exist, they are not imposed on Nature. Are they then arbitrary? No; for if they were, they would not be fertile. Experience leaves us our freedom of choice, but it guides us by helping us to discern the most convenient path to follow. Our laws are therefore like those of an absolute monarch, who is wise and consults his council of state. Some people have been struck by this characteristic of free convention which may be recognised in certain fundamental principles of the sciences. Some have set no limits to their generalisations, and at the same time they have forgotten that there is a difference between liberty and the purely arbitrary. So that they are compelled to end in what is called *nominalism*; they have asked if the *savant* is not the dupe of his own definitions, and if the world he thinks he has discovered is not simply the creation of his own

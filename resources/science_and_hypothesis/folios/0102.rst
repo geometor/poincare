@@ -1,0 +1,11 @@
+:folio: 0102
+:page: 69
+:book: science_and_hypothesis
+:unit: part_02/ch_04
+:section: Chapter IV: Space and Geometry
+:title: Page 69 (Chapter IV)
+:language: en
+:kind: body
+:status: transcribed
+
+according to which these operations are combined, we see that they form a group, which has the same structure as that of the movements of invariable solids. Now, we have seen that it is from the properties of this group that we derive the idea of geometrical space and that of three dimensions. We thus understand how these perspectives gave rise to the conception of three dimensions, although each perspective is of only two dimensions,—because *they succeed each other according to certain laws*. Well, in the same way that we draw the perspective of a three-dimensional figure on a plane, so we can draw that of a four-dimensional figure on a canvas of three (or two) dimensions. To a geometer this is but child's play. We can even draw several perspectives of the same figure from several different points of view. We can easily represent to ourselves these perspectives, since they are of only three dimensions. Imagine that the different perspectives of one and the same object to occur in succession, and that the transition from one to the other is accompanied by muscular sensations. It is understood that we shall consider two of these transitions as two operations of the same nature when they are associated with the same muscular sensations. There is nothing, then, to prevent us from imagining that these operations are combined according to any law we choose—for instance, by forming a group with the same structure as that of the movements of an invariable four-dimensional solid.

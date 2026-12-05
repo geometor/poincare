@@ -1,0 +1,8 @@
+:folio: 0037
+:page: 4
+:kind: body
+
+Folio 0037 Notes (p. 4)
+=======================
+
+Primary witness scan ``0037.png`` (leaf n36, printed p. 4): Chapter I: On the Nature of Mathematical Reasoning in the 1905 London Walter Scott edition (trans. W. J. Greenstreet). Leibniz's analytical verification of :math:`2 + 2 = 4` formatted as aligned ``.. math::`` matching ``0037.png``; reader pencil bracket marks lines 12–18.

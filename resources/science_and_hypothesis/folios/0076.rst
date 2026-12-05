@@ -1,0 +1,13 @@
+:folio: 0076
+:page: 43
+:book: science_and_hypothesis
+:unit: part_02/ch_03
+:section: Chapter III: Non-Euclidean Geometries
+:title: Page 43 (Chapter III)
+:language: en
+:kind: body
+:status: transcribed
+
+contradiction; in fact, if two of Lobatschewsky's theorems were contradictory, the translations of these two theorems made by the aid of our dictionary would be contradictory also. But these translations are theorems of ordinary geometry, and no one doubts that ordinary geometry is exempt from contradiction. Whence is the certainty derived, and how far is it justified? That is a question upon which I cannot enter here, but it is a very interesting question, and I think not insoluble. Nothing, therefore, is left of the objection I formulated above. But this is not all. Lobatschewsky's geometry being susceptible of a concrete interpretation, ceases to be a useless logical exercise, and may be applied. I have no time here to deal with these applications, nor with what Herr Klein and myself have done by using them in the integration of linear equations. Further, this interpretation is not unique, and several dictionaries may be constructed analogous to that above, which will enable us by a simple translation to convert Lobatschewsky's theorems into the theorems of ordinary geometry.
+
+*Implicit Axioms.*—Are the axioms implicitly enunciated in our text-books the only foundation of geometry? We may be assured of the contrary when we see that, when they are abandoned one after another, there are still left standing some propositions which are common to the geometries of Euclid, Lobatschewsky, and Riemann. These propositions must be based on premisses that

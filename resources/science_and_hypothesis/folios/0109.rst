@@ -1,0 +1,13 @@
+:folio: 0109
+:page: 76
+:book: science_and_hypothesis
+:unit: part_02/ch_05
+:section: Chapter V: Experiment and Geometry
+:title: Page 76 (Chapter V)
+:language: en
+:kind: body
+:status: transcribed
+
+and the conditions which define the absolute position of the system and its absolute orientation in space. The law of the phenomena which will be produced in this system will depend on the state of these bodies, and on their mutual distances; but because of the relativity and the inertia of space, they will not depend on the absolute position and orientation of the system. In other words, the state of the bodies and their mutual distances at any moment will solely depend on the state of the same bodies and on their mutual distances at the initial moment, but will in no way depend on the absolute initial position of the system and of its absolute initial orientation. This is what we shall call, for the sake of abbreviation, *the law of relativity*.
+
+So far I have spoken as a Euclidean geometer. But I have said that an experiment, whatever it may be, requires an interpretation on the Euclidean hypothesis; it equally requires one on the non-Euclidean hypothesis. Well, we have made a series of experiments. We have interpreted them on the Euclidean hypothesis, and we have recognised that these experiments thus interpreted do not violate this "law of relativity." We now interpret them on the non-Euclidean hypothesis. This is always possible, only the non-Euclidean distances of our different bodies in this new interpretation will not generally be the same as the Euclidean distances in the primitive interpretation. Will our experiment interpreted in this new manner

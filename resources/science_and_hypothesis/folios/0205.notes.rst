@@ -1,0 +1,8 @@
+:folio: 0205
+:page: 172
+:kind: body
+
+Folio 0205 Notes (p. 172)
+=========================
+
+Concludes *Physics and Mechanism.* with Poincaré's critique of ad-hoc cancellations of first- and second-order effects in Lorentz's theory (arguing for rigorous, absolute mutual destruction across all orders), and opens the run-in subsection *The Present State of Physics.*. A faint horizontal pencil stroke appears beneath "Two opposite" extending into the right margin at line 30; no signature marks, footnotes, or equations.

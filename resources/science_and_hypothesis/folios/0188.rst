@@ -1,0 +1,15 @@
+:folio: 0188
+:page: 155
+:book: science_and_hypothesis
+:unit: part_04/ch_09
+:section: Chapter IX: Hypotheses in Physics
+:title: Page 155 (Chapter IX)
+:language: en
+:kind: body
+:status: transcribed
+
+heat only to the nearest points, and it is but gradually that the flow of heat will reach other portions of the solid. The elementary phenomenon is the interchange of heat between two contiguous points. It is strictly localised and relatively simple if, as is natural, we admit that it is not influenced by the temperature of the molecules whose distance apart is small.
+
+I bend a rod: it takes a very complicated form, the direct investigation of which would be impossible. But I can attack the problem, however, if I notice that its flexure is only the resultant of the deformations of the very small elements of the rod, and that the deformation of each of these elements only depends on the forces which are directly applied to it, and not in the least on those which may be acting on the other elements.
+
+In all these examples, which may be increased without difficulty, it is admitted that there is no action at a distance or at great distances. That is an hypothesis. It is not always true, as the law of gravitation proves. It must therefore be verified. If it is confirmed, even approximately, it is valuable, for it helps us to use mathematical physics, at any rate by successive approximations. If it does not stand the test, we must seek something else that is analogous, for there are other means of arriving at the elementary phenomenon. If several bodies act simultaneously, it may happen that their actions are independent, and may be added one to the other, either as vectors or as scalar

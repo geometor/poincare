@@ -1,0 +1,13 @@
+:folio: 0190
+:page: 157
+:book: science_and_hypothesis
+:unit: part_04/ch_09
+:section: Chapter IX: Hypotheses in Physics
+:title: Page 157 (Chapter IX)
+:language: en
+:kind: body
+:status: transcribed
+
+only to let the law of great numbers come into play.
+
+Here again the simplicity of the elementary phenomenon is hidden beneath the complexity of the observable resultant phenomenon; but in its turn this simplicity was only apparent and disguised a very complex mechanism. Evidently the best means of reaching the elementary phenomenon would be experiment. It would be necessary by experimental artifices to dissociate the complex system which nature offers for our investigations and carefully to study the elements as dissociated as possible; for example, natural white light would be decomposed into monochromatic lights by the aid of the prism, and into polarised lights by the aid of the polariser. Unfortunately, that is neither always possible nor always sufficient, and sometimes the mind must run ahead of experiment. I shall only give one example which has always struck me rather forcibly. If I decompose white light, I shall be able to isolate a portion of the spectrum, but however small it may be, it will always be a certain width. In the same way the natural lights which are called *monochromatic* give us a very fine array, but a y which is not, however, infinitely fine. It might be supposed that in the experimental study of the properties of these natural lights, by operating with finer and finer rays, and passing on at last to the limit, so to speak, we should eventually obtain the properties of a rigorously

@@ -1,0 +1,11 @@
+:folio: 0087
+:page: 54
+:book: science_and_hypothesis
+:unit: part_02/ch_04
+:section: Chapter IV: Space and Geometry
+:title: Page 54 (Chapter IV)
+:language: en
+:kind: body
+:status: transcribed
+
+dimension is revealed to us in two different ways: by the effort of accommodation, and by the convergence of the eyes. No doubt these two indications are always in harmony; there is between them a constant relation; or, in mathematical language, the two variables which measure these two muscular sensations do not appear to us as independent. Or, again, to avoid an appeal to mathematical ideas which are already rather too refined, we may go back to the language of the preceding chapter and enunciate the same fact as follows:—If two sensations of convergence A and B are indistinguishable, the two sensations of accommodation A′ and B′ which accompany them respectively will also be indistinguishable. But that is, so to speak, an experimental fact. Nothing prevents us *à priori* from assuming the contrary, and if the contrary takes place, if these two muscular sensations both vary independently, we must take into account one more independent variable, and complete visual space will appear to us as a physical continuum of four dimensions. And so in this there is also a fact of *external* experiment. Nothing prevents us from assuming that a being with a mind like ours, with the same sense-organs as ourselves, may be placed in a world in which light would only reach him after being passed through refracting media of complicated form. The two indications which enable us to appreciate distances would cease to be connected by a constant relation. A being educating his

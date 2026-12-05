@@ -1,0 +1,8 @@
+:folio: 0228
+:page: 195
+:kind: body
+
+Folio 0228 Notes (p. 195)
+=========================
+
+Concludes Section II (*Probability in Mathematics*) and opens Section III (*Probability in the Physical Sciences.*) of Chapter XI as a run-in heading (p. 195, running head "THE CALCULUS OF PROBABILITIES."). Contains inline bounds :math:`\frac{2\pi M_K}{n^K}` and :math:`\frac{1}{n^{K-1}}` (the 1905 print sets the index as small-capital ``K`` in ``M_K``, ``n^K``, ``Kth``, and ``n^{K-1}``, and switches the argument to :math:`\phi(u)` in line 7), italics on *whatever that convention may be*, and British-French spelling ``rôle``. No footnotes, signature marks, or marginalia appear on the scan.

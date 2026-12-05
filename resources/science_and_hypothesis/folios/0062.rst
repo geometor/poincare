@@ -1,0 +1,15 @@
+:folio: 0062
+:page: 29
+:book: science_and_hypothesis
+:unit: part_01/ch_02
+:section: Chapter II: Mathematical Magnitude and Experiment
+:title: Page 29 (Chapter II)
+:language: en
+:kind: body
+:status: transcribed
+
+We know that mathematicians distinguish between infinitesimals of different orders, and that infinitesimals of the second order are infinitely small, not only absolutely so, but also in relation to those of the first order. It is not difficult to imagine infinitesimals of fractional or even of irrational order, and here once more we find the mathematical continuum which has been dealt with in the preceding pages. Further, there are infinitesimals which are infinitely small with reference to those of the first order, and infinitely large with respect to the order 1 + *ε*, however small *ε* may be. Here, then, are new terms intercalated in our series; and if I may be permitted to revert to the terminology used in the preceding pages, a terminology which is very convenient, although it has not been consecrated by usage, I shall say that we have created a kind of continuum of the third order.
+
+It is an easy matter to go further, but it is idle to do so, for we would only be imagining symbols without any possible application, and no one will dream of doing that. This continuum of the third order, to which we are led by the consideration of the different orders of infinitesimals, is in itself of but little use and hardly worth quoting. Geometers look on it as a mere curiosity. The mind only uses its creative faculty when experiment requires it.
+
+\(2) When we are once in possession of the conception of the mathematical continuum, are

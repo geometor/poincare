@@ -1,0 +1,8 @@
+:folio: 0103
+:page: 70
+:kind: body
+
+Folio 0103 Notes (p. 70)
+========================
+
+Primary witness scan ``0103.png`` (leaf n102, printed p. 70): Chapter IV: Space and Geometry in the 1905 London Walter Scott edition (trans. W. J. Greenstreet).

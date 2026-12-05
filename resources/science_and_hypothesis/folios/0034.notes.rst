@@ -1,0 +1,8 @@
+:folio: 0034
+:page: 1
+:kind: body
+
+Folio 0034 Notes (p. 1)
+=======================
+
+Primary witness scan ``0034.png`` (leaf n33, printed p. 1): Chapter I: On the Nature of Mathematical Reasoning in the 1905 London Walter Scott edition (trans. W. J. Greenstreet). Opening page of Part I, Chapter I; carries bottom gathering signature ``1`` (omitted from body text).

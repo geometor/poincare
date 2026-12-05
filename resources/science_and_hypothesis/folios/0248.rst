@@ -1,0 +1,15 @@
+:folio: 0248
+:page: 215
+:book: science_and_hypothesis
+:unit: part_04/ch_12
+:section: Chapter XII: Optics and Electricity
+:title: Page 215 (Chapter XII)
+:language: en
+:kind: body
+:status: transcribed
+
+him at once of what he will find and what he will not find in Maxwell.
+
+Maxwell does not give a mechanical explanation of electricity and magnetism; he confines himself to showing that such an explanation is possible. He shows that the phenomena of optics are only a particular case of electro-magnetic phenomena. From the whole theory of electricity a theory of light can be immediately deduced. Unfortunately the converse is not true; it is not always easy to find a complete explanation of electrical phenomena. In particular it is not easy if we take as our starting-point Fresnel's theory; to do so, no doubt, would be impossible; but none the less we must ask ourselves if we are compelled to surrender admirable results which we thought we had definitively acquired. That seems a step backwards, and many sound intellects will not willingly allow of this.
+
+Should the reader consent to set some bounds to his hopes, he will still come across other difficulties. The English scientist does not try to erect a unique, definitive, and well-arranged building; he seems to raise rather a large number of provisional and independent constructions, between which communication is difficult and sometimes impossible. Take, for instance, the chapter in which electrostatic attractions are explained by the pressures and tensions of the dielectric medium. This chapter might be suppressed without the rest of the book being

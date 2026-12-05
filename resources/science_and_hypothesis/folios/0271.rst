@@ -1,0 +1,33 @@
+:folio: 0271
+:page: 238
+:book: science_and_hypothesis
+:unit: part_04/ch_13
+:section: Chapter XIII: Electro-dynamics
+:title: Page 238 (Chapter XIII)
+:language: en
+:kind: body
+:status: transcribed
+
+is no longer acted upon by a single force. Nor has the first any
+meaning. What, in fact, is a magnetic pole? It is the extremity of an
+indefinite linear magnet. This magnet may be replaced by an indefinite
+solenoid. For the definition of magnetic force to have any meaning, the
+action exercised by an open current on an indefinite solenoid would only
+depend on the position of the extremity of that solenoid—*i.e.*, that
+the action of a closed solenoid is zero. Now we have just seen that this
+is not the case. On the other hand, there is nothing to prevent us from
+adopting the second definition which is founded on the measurement of
+the director couple which tends to orientate the magnetic needle; but,
+if it is adopted, neither the effects of induction nor electro-dynamic
+effects will depend solely on the distribution of the lines of force in
+this magnetic field.
+
+III\. *Difficulties raised by these Theories.*—Helmholtz's theory is an
+advance on that of Ampère; it is necessary, however, that every
+difficulty should be removed. In both, the name "magnetic field" has no
+meaning, or, if we give it one by a more or less artificial convention,
+the ordinary laws so familiar to electricians no longer apply; and it is
+thus that the electro-motive force induced in a wire is no longer
+measured by the number of lines of force met by that wire. And our
+objections do not proceed only from the fact that it is difficult to
+give up deeply-rooted habits of

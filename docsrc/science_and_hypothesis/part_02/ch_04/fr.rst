@@ -1,9 +1,12 @@
 :layout: book
+:type: fr
 :canonical_id: Chapitre IV
 :order: 2
 :title: Chapitre IV : L'espace et la géométrie
 :breadcrumb_title: Chapitre IV
 :tracks: English: index | French: fr | Summary: summary | Notes: notes
+:folio: 0084
+:folios: 0084, 0085, 0086, 0087, 0088, 0089, 0090, 0091, 0092, 0093, 0094, 0095, 0096, 0097, 0098, 0099, 0100, 0101, 0102, 0103, 0104
 
 .. _science-and-hypothesis-part-02-ch-04-fr:
 .. _science-and-hypothesis-ch-04-fr:
@@ -12,12 +15,7 @@
 Chapitre IV : L'espace et la géométrie
 ======================================
 
-.. rubric:: Henri Poincaré — *La Science et l'Hypothèse*, Deuxième Partie (*L'Espace*), Chapitre IV
-
-.. contents:: Dans ce chapitre
-   :local:
-   :depth: 2
-   :backlinks: none
+.. rubric:: Henri Poincaré — *La Science et l'Hypothèse* (Deuxième Partie, Chapitre IV, Flammarion 1902, pp. 68–91)
 
 Chapitre IV : L'Espace de la Géométrie — Espaces visuel, tactile et moteur (``[p. 68–83]``)
 -------------------------------------------------------------------------------------------

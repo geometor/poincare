@@ -1,0 +1,18 @@
+:folio: 0242
+:page: 209
+:book: science_and_hypothesis
+:unit: part_04/ch_11
+:section: Chapter XI: The Calculus of Probabilities
+:title: Page 209 (Chapter XI)
+:language: en
+:kind: body
+:status: transcribed
+
+We must distinguish. We have eliminated all the systematic errors of which we have any suspicion; we are quite certain that there are others still, but we cannot detect them; and yet we must make up our minds and adopt a definitive value which will be regarded as the probable value; and for that purpose it is clear that the best thing we can do is to apply Gauss's law. 
+We have only applied a practical rule referring to subjective probability. And there is no more to be said.
+
+Yet we want to go farther and say that not only the probable value is so much, but that the probable error in the result is so much. *This is absolutely invalid*: it would be true only if we were sure that all the systematic errors were eliminated, and of that we know absolutely nothing. 
+We have two series of observations; by applying the law of least squares we find that the probable error in the first series is twice as small as in the second. The second series may, however, be more accurate than the first, because the first is perhaps affected by a large systematic error. 
+All that we can say is, that the first series is *probably* better than the second because its accidental error is smaller, and that we have no reason for affirming that the systematic error is greater for one of the series than for the other, our ignorance on this point being absolute.
+
+VII\. *Conclusions.*—In the preceding lines I have set several problems, and have given no solution.

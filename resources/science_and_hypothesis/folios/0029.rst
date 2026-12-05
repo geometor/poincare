@@ -1,0 +1,19 @@
+:folio: 0029
+:page: xxiv
+:book: science_and_hypothesis
+:unit: preface
+:section: Author's Preface
+:title: Page xxiv (Author's Preface)
+:language: en
+:kind: frontmatter
+:status: transcribed
+
+caprice. [#sh_pxxiv_fn1]_ Under these conditions science would retain its certainty, but would not attain its object, and would become powerless. Now, we daily see what science is doing for us. This could not be unless it taught us something about reality; the aim of science is not things themselves, as the dogmatists in their simplicity imagine, but the relations between things; outside those relations there is no reality knowable.
+
+Such is the conclusion to which we are led; but to reach that conclusion we must pass in review the series of sciences from arithmetic and geometry to mechanics and experimental physics. What is the nature of mathematical reasoning? Is it really deductive, as is commonly supposed? Careful analysis shows us that it is nothing of the kind; that it participates to some extent in the nature of inductive reasoning, and for that reason it is fruitful. But none the less does it retain its character of absolute rigour; and this is what must first be shown.
+
+When we know more of this instrument which is placed in the hands of the investigator by mathematics, we have then to analyse another fundamental idea, that of mathematical
+
+----
+
+.. [#sh_pxxiv_fn1] Cf. M. le Roy: "Science et Philosophie," *Revue de Métaphysique et de Morale*, 1901.

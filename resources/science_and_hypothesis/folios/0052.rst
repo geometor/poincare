@@ -1,0 +1,15 @@
+:folio: 0052
+:page: 19
+:book: science_and_hypothesis
+:unit: part_01/ch_02
+:section: Chapter II: Mathematical Magnitude and Experiment
+:title: Page 19 (Chapter II)
+:language: en
+:kind: body
+:status: transcribed
+
+be explained how they are to be intercalated, and that it should be shown how it is possible to do it. This, however, would be wrong; the only property of the sets which comes into the reasoning is that of preceding or succeeding these or those other sets; this alone should therefore intervene in the definition. So we need not concern ourselves with the manner in which the sets are intercalated, and no one will doubt the possibility of the operation if he only remembers that "possible" in the language of geometers simply means exempt from contradiction. But our definition is not yet complete, and we come back to it after this rather long digression.
+
+*Definition of Incommensurables*.—The mathematicians of the Berlin school, and Kronecker in particular, have devoted themselves to constructing this continuous scale of irrational and fractional numbers without using any other materials than the integer. The mathematical continuum from this point of view would be a pure creation of the mind in which experiment would have no part.
+
+The idea of rational number not seeming to present to them any difficulty, they have confined their attention mainly to defining incommensurable numbers. But before reproducing their definition here, I must make an observation that will allay the astonishment which this will not fail to provoke in readers who are but little familiar with the habits of geometers.

@@ -1,0 +1,8 @@
+:folio: 0270
+:page: 237
+:kind: body
+
+Folio 0270 Notes (p. 237)
+=========================
+
+Continues Section ``II. Helmholtz's Theory.`` with elements :math:`AA'`, :math:`B'B`, and :math:`\alpha\beta`, contrasting the Ampère and Helmholtz predictions for solenoids and Faraday's experiment. Preserves verbatim the original 1905 compositor's misprint ``contacts of the weir`` (line 16, for ``wire``).

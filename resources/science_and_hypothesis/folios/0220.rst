@@ -1,0 +1,35 @@
+:folio: 0220
+:page: 187
+:book: science_and_hypothesis
+:unit: part_04/ch_11
+:section: Chapter XI: The Calculus of Probabilities
+:title: Page 187 (Chapter XI)
+:language: en
+:kind: body
+:status: transcribed
+
+tion, to which I shall return later; the kinetic theory of gases, a
+well-known hypothesis wherein each gaseous molecule is supposed to
+describe an extremely complicated path, but in which, through the
+effect of great numbers, the mean phenomena which are all we observe
+obey the simple laws of Mariotte and Gay-Lussac. All these theories
+are based upon the laws of great numbers, and the calculus of
+probabilities would evidently involve them in its ruin. It is true
+that they have only a particular interest, and that, save as far as
+interpolation is concerned, they are sacrifices to which we might
+readily be resigned. But I have said above, it would not be these
+partial sacrifices that would be in question; it would be the
+legitimacy of the whole of science that would be challenged.
+I quite see that it might be said: We do not know, and yet we must
+act. As for action, we have not time to devote ourselves to an
+inquiry that will suffice to dispel our ignorance. Besides, such an
+inquiry would demand unlimited time. We must therefore make up our
+minds without knowing. This must be often done whatever may happen,
+and we must follow the rules although we may have but little
+confidence in them. What I know is, not that such a thing is true,
+but that the best course for me is to act as if it were true. The
+calculus of probabilities, and therefore science itself, would be no
+longer of any practical value.
+
+Unfortunately the difficulty does not thus disappear. A gambler wants
+to try a *coup*, and he

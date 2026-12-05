@@ -1,0 +1,18 @@
+:folio: 0240
+:page: 207
+:book: science_and_hypothesis
+:unit: part_04/ch_11
+:section: Chapter XI: The Calculus of Probabilities
+:title: Page 207 (Chapter XI)
+:language: en
+:kind: body
+:status: transcribed
+
+connected with the problem of the probability of causes. Here again we find *effects*—to wit, a certain number of irreconcilable observations, and we try to find the *causes* which are, on the one hand, the true value of the quantity to be measured, and, on the other, the error made in each isolated observation. We must calculate the probable *à posteriori* value of each error, and therefore the probable value of the quantity to be measured. 
+But, as I have just explained, we cannot undertake this calculation unless we admit *à priori*—*i.e.*, before any observations are made—that there is a law of the probability of errors. Is there a law of errors? The law to which all calculators assent is Gauss's law, that is represented by a certain transcendental curve known as the "bell."
+
+But it is first of all necessary to recall the classic distinction between systematic and accidental errors. 
+If the metre with which we measure a length is too long, the number we get will be too small, and it will be no use to measure several times—that is a systematic error. If we measure with an accurate metre, we may make a mistake, and find the length sometimes too large 
+and sometimes too small, and when we take the mean of a large number of measurements, the error will tend to grow small. These are accidental errors.
+
+It is clear that systematic errors do not satisfy Gauss's law, but do accidental errors satisfy it?

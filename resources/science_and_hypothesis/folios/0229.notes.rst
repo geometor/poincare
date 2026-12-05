@@ -1,0 +1,8 @@
+:folio: 0229
+:page: 196
+:kind: body
+
+Folio 0229 Notes (p. 196)
+=========================
+
+Continuation of Section III (*Probability in the Physical Sciences*) of Chapter XI (p. 196, running head "SCIENCE AND HYPOTHESIS."). Formulates the minor-planet zodiac distribution problem under Kepler's laws, introducing initial longitude :math:`b`, mean motion :math:`a`, time :math:`t`, longitude :math:`at + b`, and representative points in the :math:`(a, b)` plane (preserving British hyphenation ``co-ordinates`` and italic *i.e.*). No footnotes, signature marks, or marginalia appear on the scan.

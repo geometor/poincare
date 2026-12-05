@@ -1,9 +1,9 @@
 :layout: book
-:canonical_id: Part I
 :order: 1
-:title: Part I: Number and Magnitude
 :breadcrumb_title: Part I
+:title: Part I: Number and Magnitude
 :excerpt: Complete mathematical induction, reasoning by recurrence, Dedekind cuts vs. Fechner's perceptual continuum, and the topological origins of Analysis Situs.
+:canonical_id: Part I
 
 .. _science-and-hypothesis-part-01:
 

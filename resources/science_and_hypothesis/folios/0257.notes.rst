@@ -1,0 +1,8 @@
+:folio: 0257
+:page: 224
+:kind: body
+
+Folio 0257 Notes (p. 224)
+=========================
+
+Concluding page of Chapter XII (*Optics and Electricity*), noting Maxwell's abstention from selecting a single mechanism in his *magnum opus* (contrasted with his withdrawn *Philosophical Magazine* model) and his focus on the essential formal relations common to all theories. Preserves italics on ``*magnum opus*``, ``*Philosophical Magazine*``, and ``*i.e.*``, and quotation marks around ``"aggregates"``; lower third of page is blank at chapter close. Running head ``224  SCIENCE AND HYPOTHESIS.`` omitted; no footnotes, signature marks, or pencil marginalia appear on the scan.

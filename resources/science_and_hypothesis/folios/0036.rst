@@ -1,0 +1,19 @@
+:folio: 0036
+:page: 3
+:book: science_and_hypothesis
+:unit: part_01/ch_01
+:section: Chapter I: On the Nature of Mathematical Reasoning
+:title: Page 3 (Chapter I)
+:language: en
+:kind: body
+:status: transcribed
+
+Finally, if the science of number were merely analytical, or could be analytically derived from a few synthetic intuitions, it seems that a sufficiently powerful mind could with a single glance perceive all its truths; nay, one might even hope that some day a language would be invented simple enough for these truths to be made evident to any person of ordinary intelligence.
+
+Even if these consequences are challenged, it must be granted that mathematical reasoning has of itself a kind of creative virtue, and is therefore to be distinguished from the syllogism. The difference must be profound. We shall not, for instance, find the key to the mystery in the frequent use of the rule by which the same uniform operation applied to two equal numbers will give identical results. All these modes of reasoning, whether or not reducible to the syllogism, properly so called, retain the analytical character, and *ipso facto*, lose their power.
+
+.. rubric:: II.
+
+The argument is an old one. Let us see how Leibnitz tried to show that two and two make four. I assume the number one to be defined, and also the operation *x*+1—i.e., the adding of unity to a given number *x*. These definitions, whatever they may be, do not enter into the subsequent reasoning. I next define the numbers 2, 3, 4 by the equalities:—
+
+(1) 1 + 1 = 2; (2) 2 + 1 = 3; (3) 3 + 1 = 4 and in

@@ -1,0 +1,21 @@
+:type: notes
+:layout: book
+
+.. _science-and-hypothesis-part-04-ch-10-notes:
+.. _science-and-hypothesis-ch-10-notes:
+
+Chapter X: The Theories of Modern Physics — Scholarly Notes
+===========================================================
+
+.. rubric:: Structural Realism, Maxwell's Demon & Direct Scan-Vision Transcription
+
+1. Archival Transcription Provenance
+------------------------------------
+
+Chapter X (*pp. 160–182*, folios ``0193``–``0215``) was transcribed **100% page-by-page via direct multimodal scan vision** from the 1905 London Walter Scott scans (`0193.png`–`0215.png`), preserving Greenstreet's British orthography (*generalisation*, *realisation*, *polarisation*, *formulæ*, *thermo-dynamics*, *MacCullagh's*).
+
+2. Archival & Typographic Observations
+--------------------------------------
+
+* **Translator's Footnote on Maxwell's Demon (p. 179, folio ``0212``)**: Greenstreet appends Footnote 1 summarizing Clerk-Maxwell's thermodynamic sorting demon (`(*a*)` / `(*b*)`, signed *—[Tr.]*).
+* **Gathering Signature & Verbatim Readings**: Gathering mark ``12`` appears at the foot of p. 177 (folio ``0210``); verbatim 1905 readings include unspaced *àpropos* (p. 167, ``0200``), *"Riemann believes it to be locus..."* (p. 168, ``0201``), and *"of their thermo-electric phenomena"* (p. 178, ``0211``).

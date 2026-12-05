@@ -1,0 +1,13 @@
+:folio: 0278
+:page: ad-1
+:book: science_and_hypothesis
+:unit: 
+:section: Publisher's Advertisements
+:title: Publisher's Advertisement 1: The Makers of British Art
+:language: en
+:kind: archive_boilerplate
+:status: archive_boilerplate
+
+.. rubric:: Publisher's Advertisement — The Makers of British Art
+
+Bound-in back catalogue leaf (1 of 14) issued by The Walter Scott Publishing Company, Limited, London and Felling-on-Tyne: *The Makers of British Art*.

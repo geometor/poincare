@@ -1,0 +1,17 @@
+:folio: 0142
+:page: 109
+:book: science_and_hypothesis
+:unit: part_03/ch_06
+:section: Chapter VI: The Classical Mechanics
+:title: Page 109 (Chapter VI)
+:language: en
+:kind: body
+:status: transcribed
+
+sense of any kind can be attached to it, and we must fall back on that of Kirchoff. Why then go on in this roundabout way? You admit a certain definition of force which has a meaning only in certain particular cases. In those cases you verify by experiment that it leads to the law of acceleration. On the strength of these experiments you then take the law of acceleration as a definition of force in all the other cases.
+
+Would it not be simpler to consider the law of acceleration as a definition in all cases, and to regard the experiments in question, not as verifications of that law, but as verifications of the principle of action and reaction, or as proving the deformations of an elastic body depend only on the forces acting on that body? Without taking into account the fact that the conditions in which your definition could be accepted can only be very imperfectly fulfilled, that a thread is never without mass, that it is never isolated from all other forces than the reaction of the bodies attached to its extremities.
+
+The ideas expounded by M. Andrade are none the less very interesting. If they do not satisfy our logical requirements, they give us a better view of the historical genesis of the fundamental ideas of mechanics. The reflections they suggest show us how the human mind passed from a naive anthropomorphism to the present conception of science.
+
+We see that we end with an experiment which

@@ -1,0 +1,33 @@
+:folio: 0226
+:page: 193
+:book: science_and_hypothesis
+:unit: part_04/ch_11
+:section: Chapter XI: The Calculus of Probabilities
+:title: Page 193 (Chapter XI)
+:language: en
+:kind: body
+:status: transcribed
+
+what I called above objective probability has nothing in common with
+this first problem. It is otherwise with the second. Let us consider
+the first 10,000 logarithms that we find in a table. Among these
+10,000 logarithms I take one at random. What is the probability that
+its third decimal is an even number? You will say without any
+hesitation that the probability is :math:`\frac{1}{2}`, and in fact if
+you pick out in a table the third decimals in these 10,000 numbers you
+will find nearly as many even digits as odd. Or, if you prefer it, let
+us write 10,000 numbers corresponding to our 10,000 logarithms, writing
+down for each of these numbers :math:`+1` if the third decimal of the
+corresponding logarithm is even, and :math:`-1` if odd; and then let
+us take the mean of these 10,000 numbers.
+I do not hesitate to say that the mean of these 10,000 units is
+probably zero, and if I were to calculate it practically, I would
+verify that it is extremely small. But this verification is needless.
+I might have rigorously proved that this mean is smaller than 0.003.
+To prove this result I should have had to make a rather long
+calculation for which there is no room here, and for which I may refer
+the reader to an article that I published in the *Revue générale des
+Sciences*, April 15th, 1899. The only point to which I wish to draw
+attention is the following. In this calculation I had occasion to rest
+my case on only two facts—namely, that the first and second
+derivatives of the logarithm remain, in the interval considered,

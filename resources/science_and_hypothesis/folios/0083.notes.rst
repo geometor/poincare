@@ -1,0 +1,8 @@
+:folio: 0083
+:page: 50
+:kind: body
+
+Folio 0083 Notes (p. 50)
+========================
+
+Primary witness scan ``0083.png`` (leaf n82, printed p. 50): Chapter III: Non-Euclidean Geometries in the 1905 London Walter Scott edition (trans. W. J. Greenstreet). Concluding page of Chapter III bearing reader's pencil marginalia (``N.B.`` and ``?``) around Poincaré's thesis that geometrical axioms are conventions / disguised definitions on ``0083.png``.

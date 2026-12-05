@@ -1,9 +1,13 @@
 :layout: book
-:canonical_id: Chapter I
+:type: summary
 :order: 1
+:canonical_id: Chapter I
 :title: Chapter I: On the Nature of Mathematical Reasoning — Summary
 :breadcrumb_title: Chapter I Summary
 :tracks: English: index | French: fr | Summary: summary | Notes: notes
+:folio: 0034
+:folios: 0034, 0035, 0036, 0037, 0038, 0039, 0040, 0041, 0042, 0043, 0044, 0045, 0046, 0047, 0048, 0049
+:excerpt: How complete mathematical induction (reasoning by recurrence) reconciles absolute rigor with genuine creativity as arithmetic's true synthetic a priori intuition.
 
 .. _science-and-hypothesis-part-01-ch-01-summary:
 .. _science-and-hypothesis-ch-01-summary:
@@ -12,25 +16,9 @@
 Chapter I: On the Nature of Mathematical Reasoning — Summary
 ============================================================
 
-.. rubric:: Analytical Digest of the Prefaces, Introduction & Part I (Chapter I)
+.. rubric:: Analytical Digest of Part I, Chapter I (*pp. 1–16 / FR pp. 9–28*)
 
-.. contents:: In This Summary
-   :local:
-   :depth: 2
-   :backlinks: none
-
-1. Architecture of Scientific Hypotheses (*Introduction*)
----------------------------------------------------------
-
-:person:`Poincaré <poincare>` opens *La Science et l'Hypothèse* by rejecting both naive dogmatism (that science deduces reality infallibly from self-evident axioms) and superficial nominalism (as radicalized by Édouard Le Roy, who treated scientific laws as arbitrary caprices). Instead, Poincaré distinguishes three fundamentally different kinds of hypotheses across the hierarchy of the sciences:
-
-1. **Verifiable Empirical Generalizations** — fruitful physical hypotheses tested continually against experiment;
-2. **Indifferent Representational Hypotheses** — auxiliary images (such as continuous fluid vs. atomic models in elasticity or optics) useful for fixing thought without altering observable differential equations;
-3. **Apparent Hypotheses or Disguised Conventions** (*conventions ou définitions déguisées*) — decrees of the mind guided, yet never logically or empirically forced, by experience, which give geometry and classical mechanics their exactitude.
-
-Even as conventions frame our language, science reaches genuine objective reality because it grasps **invariant relations between things** (*les rapports entre les choses*).
-
-2. Chapter I: Synthetic *A Priori* Reasoning by Recurrence
+1. Chapter I: Synthetic *A Priori* Reasoning by Recurrence
 ----------------------------------------------------------
 
 How can pure mathematics be simultaneously **rigorous** (free of empirical approximation) and **creative** (not a gigantic tautology repeating :math:`A = A`)?

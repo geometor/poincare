@@ -1,0 +1,11 @@
+:folio: 0078
+:page: 45
+:book: science_and_hypothesis
+:unit: part_02/ch_03
+:section: Chapter III: Non-Euclidean Geometries
+:title: Page 45 (Chapter III)
+:language: en
+:kind: body
+:status: transcribed
+
+figures are equal when they can be superposed. To superpose them, one of them must be displaced until it coincides with the other. But how must it be displaced? If we asked that question, no doubt we should be told that it ought to be done without deforming it, and as an invariable solid is displaced. The vicious circle would then be evident. As a matter of fact, this definition defines nothing. It has no meaning to a being living in a world in which there are only fluids. If it seems clear to us, it is because we are accustomed to the properties of natural solids which do not much differ from those of the ideal solids, all of whose dimensions are invariable. However, imperfect as it may be, this definition implies an axiom. The possibility of the motion of an invariable figure is not a self-evident truth. At least it is only so in the application to Euclid's postulate, and not as an analytical *à priori* intuition would be. Moreover, when we study the definitions and the proofs of geometry, we see that we are compelled to admit without proof not only the possibility of this motion, but also some of its properties. This first arises in the definition of the straight line. Many defective definitions have been given, but the true one is that which is understood in all the proofs in which the straight line intervenes. "It may happen that the motion of an invariable figure may be such that all the points of a line belonging to the figure are motionless, while all the points situate outside that line are in motion. Such a

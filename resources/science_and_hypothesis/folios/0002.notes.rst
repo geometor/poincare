@@ -1,0 +1,8 @@
+:folio: 0002
+:page: cover
+:kind: cover
+
+Folio 0002 Notes (Cover)
+========================
+
+Archival scan ``0002.png`` (Internet Archive ``scienceandhypoth00poinuoft``, leaf n1): inside front cloth cover with University of Toronto Library barcode ``3 1761 00193441 3``. Front exterior board (leaf n0 / ``0001``) was unavailable from Internet Archive IIIF (HTTP 500) and is recorded under ``skipped_leaves`` in ``pdf_manifest.json``.

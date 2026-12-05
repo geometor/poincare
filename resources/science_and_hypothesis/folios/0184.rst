@@ -1,0 +1,13 @@
+:folio: 0184
+:page: 151
+:book: science_and_hypothesis
+:unit: part_04/ch_09
+:section: Chapter IX: Hypotheses in Physics
+:title: Page 151 (Chapter IX)
+:language: en
+:kind: body
+:status: transcribed
+
+been lightly adopted. It took into account all the known factors which seem capable of intervention in the phenomenon. If it is not verified, it is because there is something unexpected and extraordinary about it, because we are on the point of finding something unknown and new. Has the hypothesis thus rejected been sterile? Far from it. It may be even said that it has rendered more service than a true hypothesis. Not only has it been the occasion of a decisive experiment, but if this experiment had been made by chance, without the hypothesis, no conclusion could have been drawn; nothing extraordinary would have been seen; and only one fact the more would have been catalogued, without deducing from it the remotest consequence.
+
+Now, under what conditions is the use of hypothesis without danger? The proposal to submit all to experiment is not sufficient. Some hypotheses are dangerous,—first and foremost those which are tacit and unconscious. And since we make them without knowing them, we cannot get rid of them. Here again, there is a service that mathematical physics may render us. By the precision which is its characteristic, we are compelled to formulate all the hypotheses that we would unhesitatingly make without its aid. Let us also notice that it is important not to multiply hypotheses indefinitely. If we construct a theory based upon multiple hypotheses, and if experiment condemns it, which of

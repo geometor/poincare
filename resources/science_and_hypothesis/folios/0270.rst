@@ -1,0 +1,32 @@
+:folio: 0270
+:page: 237
+:book: science_and_hypothesis
+:unit: part_04/ch_13
+:section: Chapter XIII: Electro-dynamics
+:title: Page 237 (Chapter XIII)
+:language: en
+:kind: body
+:status: transcribed
+
+:math:`AA'` and :math:`B'B` with respect to C. It is this *double*
+increment which represents the work of the force acting upon the
+portion AB. If, on the contrary, :math:`\alpha\beta` be isolated, the
+potential would only have the first increment, and this first increment
+alone would measure the work of the force acting on AB. In the second
+place, there could be no continuous rotation without sliding contact,
+and in fact, that, as we have seen in the case of closed currents, is
+an immediate consequence of the existence of an electro-dynamic
+potential. In Faraday's experiment, if the magnet is fixed, and if the
+part of the current external to the magnet runs along a movable wire,
+that movable wire may undergo continuous rotation. But it does not mean
+that, if the contacts of the weir with the magnet were suppressed, and
+an open current were to run along the wire, the wire would still have a
+movement of continuous rotation. I have just said, in fact, that an
+isolated element is not acted on in the same way as a movable element
+making part of a closed circuit. But there is another difference. The
+action of a solenoid on a closed current is zero according to
+experiment and according to the two theories. Its action on an open
+current would be zero according to Ampère, and it would not be zero
+according to Helmholtz. From this follows an important consequence. We
+have given above three definitions of the magnetic force. The third has
+no meaning here, since an element of current

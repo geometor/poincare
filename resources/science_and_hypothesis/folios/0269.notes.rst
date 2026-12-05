@@ -1,0 +1,8 @@
+:folio: 0269
+:page: 236
+:kind: body
+
+Folio 0269 Notes (p. 236)
+=========================
+
+Continues Section ``II. Helmholtz's Theory.``, contrasting Helmholtz's explicit electro-dynamic potential hypothesis with Ampère's, recounting the Bertrand–Helmholtz polemic, and analysing the sliding-wire displacement from ``AB`` to :math:`A'B'` on circuit :math:`C'`.

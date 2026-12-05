@@ -1,0 +1,15 @@
+:folio: 0127
+:page: 94
+:book: science_and_hypothesis
+:unit: part_03/ch_06
+:section: Chapter VI: The Classical Mechanics
+:title: Page 94 (Chapter VI)
+:language: en
+:kind: body
+:status: transcribed
+
+Now, imagine this system to be some day crossed by a body of vast mass and immense velocity coming from distant constellations. All the orbits would be profoundly disturbed. Our astronomers would not be greatly astonished. They would guess that this new star is in itself quite capable of doing all the mischief; but, they would say, as soon as it has passed by, order will again be established. No doubt the distances of the planets from the sun will not be the same as before the cataclysm, but the orbits will become circular again as soon as the disturbing cause has disappeared. It would be only when the perturbing body is remote, and when the orbits, instead of being circular are found to be elliptical, that the astronomers would find out their mistake, and discover the necessity of reconstructing their mechanics.
+
+I have dwelt on these hypotheses, for it seems to me that we can clearly understand our generalised law of inertia only by opposing it to a contrary hypothesis.
+
+Has this generalised law of inertia been verified by experiment, and can it be so verified? When Newton wrote the *Principia*, he certainly regarded this truth as experimentally acquired and demonstrated. It was so in his eyes, not only from the anthropomorphic conception to which I shall later refer, but also because of the work of Galileo. It was so proved by the laws of Kepler. According to those laws, in fact, the path of a

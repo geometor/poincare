@@ -1,0 +1,8 @@
+:folio: 0194
+:page: 161
+:kind: body
+
+Folio 0194 Notes (p. 161)
+=========================
+
+Continuation of *Significance of Physical Theories.*, articulating Poincaré's structural realism: differential equations express true relations between real objects even when images such as *motion* and *electric current* change. Gathering signature mark ``11`` is printed at the bottom right below the last line; a very faint pencil brace appears in the right margin beside lines 9–13.

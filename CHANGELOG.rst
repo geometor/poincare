@@ -2,6 +2,17 @@
 changelog
 =========
 
+0.2.0 (2026-12-04)
+------------------
+
+* **Complete 294-Scan Archival Folio Alignment (1905 London Walter Scott Edition)**:
+  * Aligned all 294 archival page scans (``0002.png``–``0295.png``, Internet Archive ``scienceandhypoth00poinuoft``, University of Toronto Library copy ``Q 175 P75``) with verbatim ``<NNNN>.rst``, archival ``<NNNN>.notes.rst``, and ``<NNNN>.json`` manifests (0 Docutils warnings/errors across all 588 folio RST files) and cleaned ``pdf_manifest.json`` preserving 4 unavailable exterior board leaves under ``skipped_leaves``.
+  * Transcribed all 102 body pages missing from the partial Wikisource text—Chapters VIII (*Energy and Thermo-dynamics*, pp. 123–139) and X–XIII (*Modern Physics*, *Probability*, *Optics & Electricity*, *Electro-dynamics*, pp. 160–244)—100% page-by-page via direct multimodal scan vision.
+* **Complete 4-Part Canonical Book Codex & Deterministic Source-First Assembly**:
+  * Expanded ``docsrc/science_and_hypothesis/`` into the complete canonical hierarchy: ``preface/`` plus ``part_01/``–``part_04/`` (all 13 Chapters, 14 leaf units, 5 declarative ``.. collection::`` containers, and universal ``summary.rst`` coverage).
+  * Implemented ``geometor.poincare.assemble`` (``assemble_edition``, ``assemble_all``) compiling ``docsrc/science_and_hypothesis/`` 100% deterministically from ``resources/science_and_hypothesis/`` (``structure_map.json``, ``folio_map.json``, ``folios/``, ``fr/``, ``summaries/``, ``notes/``) with footer-only 4-digit ``:folios:`` badges, Archival Folio Provenance tables in every ``notes.rst``, seamless cross-folio hyphen healing, unified Poincaré Translation Dictionary table, all 8 interactive ``.euclid-graphic`` SVGs, and cold-rebuild byte-for-byte parity tests in ``tests/test_assemble.py``.
+  * Linked ``Euclid VI.8`` to ``:ref:`Euclid VI.8 <euclid:vi.8>``` and achieved ``0/0`` strict compliance on ``publish audit-book --strict``.
+
 0.1.4 (2026-11-15)
 ------------------
 

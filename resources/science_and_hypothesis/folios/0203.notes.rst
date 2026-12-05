@@ -1,0 +1,8 @@
+:folio: 0203
+:page: 170
+:kind: body
+
+Folio 0203 Notes (p. 170)
+=========================
+
+Continuation of *Physics and Mechanism.*, explaining how the ether preserves differential equations in mechanics against finite-difference equations, citing Fizeau's interference experiment and Newton's principle of action and re-action (printed hyphenated as "re-action" twice). Clean scan with no signature marks, footnotes, equations, or pencil marginalia.

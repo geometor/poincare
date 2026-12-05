@@ -1,0 +1,15 @@
+:folio: 0103
+:page: 70
+:book: science_and_hypothesis
+:unit: part_02/ch_04
+:section: Chapter IV: Space and Geometry
+:title: Page 70 (Chapter IV)
+:language: en
+:kind: body
+:status: transcribed
+
+In this there is nothing that we cannot represent to ourselves, and, moreover, these sensations are those which a being would experience who has a retina of two dimensions, and who may be displaced in space of four dimensions. In this sense we may say that we can represent to ourselves the fourth dimension.
+
+*Conclusions.*—It is seen that experiment plays a considerable rôle in the genesis of geometry; but it would be a mistake to conclude from that that geometry is, even in part, an experimental science. If it were experimental, it would only be approximative and provisory. And what a rough approximation it would be! Geometry would be only the study of the movements of solid bodies; but, in reality, it is not concerned with natural solids: its object is certain ideal solids, absolutely invariable, which are but a greatly simplified and very remote image of them. The concept of these ideal bodies is entirely mental, and experiment is but the opportunity which enables us to reach the idea. The object of geometry is the study of a particular "group"; but the general concept of group pre-exists in our minds, at least potentially. It is imposed on us not as a form of our sensitiveness, but as a form of our understanding; only, from among all possible groups, we must choose one that will be the *standard*, so to speak, to which we shall refer natural phenomena.
+
+Experiment guides us in this choice, which it does not impose on us. It tells us not what is the

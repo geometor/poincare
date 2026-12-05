@@ -1,0 +1,8 @@
+:folio: 0075
+:page: 42
+:kind: body
+
+Folio 0075 Notes (p. 42)
+========================
+
+Primary witness scan ``0075.png`` (leaf n74, printed p. 42): Chapter III: Non-Euclidean Geometries in the 1905 London Walter Scott edition (trans. W. J. Greenstreet). Continues and concludes Poincaré's two-column Non-Euclidean Translation Dictionary (*Plane* through *Etc.*), verified against ``0075.png``.

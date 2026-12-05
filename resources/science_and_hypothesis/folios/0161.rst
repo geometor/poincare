@@ -1,0 +1,34 @@
+:folio: 0161
+:page: 128
+:book: science_and_hypothesis
+:unit: part_03/ch_08
+:section: Chapter VIII: Energy and Thermo-dynamics
+:title: Page 128 (Chapter VIII)
+:language: en
+:kind: body
+:status: transcribed
+
+is clear that if the world is governed by laws there will be quantities
+which remain constant. Like Newton's laws, and for an analogous reason,
+the principle of the conservation of energy being based on experiment,
+can no longer be invalidated by it.
+
+This discussion shows that, in passing from the classical system to the
+energetic, an advance has been made; but it shows, at the same time,
+that we have not advanced far enough.
+
+Another objection seems to be still more serious. The principle of least
+action is applicable to reversible phenomena, but it is by no means
+satisfactory as far as irreversible phenomena are concerned. Helmholtz
+attempted to extend it to this class of phenomena, but he did not and
+could not succeed. So far as this is concerned all has yet to be done.
+The very enunciation of the principle of least action is objectionable.
+To move from one point to another, a material molecule, acted upon by no
+force, but compelled to move on a surface, will take as its path the
+geodesic line—*i.e.*, the shortest path. This molecule seems to know the
+point to which we want to take it, to foresee the time that it will take
+it to reach it by such a path, and then to know how to choose the most
+convenient path. The enunciation of the principle presents it to us, so
+to speak, as a living and free entity. It is clear that it would be
+better to replace it by a less objectionable enunciation, one in which,
+as philosophers would say, final

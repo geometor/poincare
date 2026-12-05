@@ -1,0 +1,8 @@
+:folio: 0225
+:page: 192
+:kind: body
+
+Folio 0225 Notes (p. 192)
+=========================
+
+Continuation of Section II (*Probability in Mathematics*) of Chapter XI (p. 192, running head "SCIENCE AND HYPOTHESIS."). Discusses the Académie des Sciences's psychological grounds and appeal to the principle of sufficient reason in rejecting circle-squaring memoirs, citing inline math :math:`\pi` and :math:`\sin 2x` (printed with italic *sin* on this page). No footnotes, signature marks, or marginalia appear on the scan.

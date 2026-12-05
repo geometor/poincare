@@ -1,0 +1,8 @@
+:folio: 0218
+:page: 185
+:kind: body
+
+Folio 0218 Notes (p. 185)
+=========================
+
+Continuation of the opening section of Chapter XI (p. 185, running head "THE CALCULUS OF PROBABILITIES."). Discusses the circularity of defining equal probability by convention and cites Bertrand's chord paradox with inline fractions :math:`\frac{6}{21}`, :math:`\frac{1}{2}`, and :math:`\frac{1}{3}`; no footnotes, signature marks, or marginalia appear on the scan.

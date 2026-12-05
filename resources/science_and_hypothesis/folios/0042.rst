@@ -1,0 +1,15 @@
+:folio: 0042
+:page: 9
+:book: science_and_hypothesis
+:unit: part_01/ch_01
+:section: Chapter I: On the Nature of Mathematical Reasoning
+:title: Page 9 (Chapter I)
+:language: en
+:kind: body
+:status: transcribed
+
+and is met again at every step. The process is proof by recurrence. We first show that a theorem is true for *n* = 1; we then show that if it is true for *n* - 1 it is true for *n*, and we conclude that it is true for all integers. We have now seen how it may be used for the proof of the rules of addition and multiplication—that is to say, for the rules of the algebraical calculus. This calculus is an instrument of transformation which lends itself to many more different combinations than the simple syllogism; but it is still a purely analytical instrument, and is incapable of teaching us anything new. If mathematics had no other instrument, it would immediately be arrested in its development; but it has recourse anew to the same process—*i.e.*, to reasoning by recurrence, and it can continue its forward march. Then if we look carefully, we find this mode of reasoning at every step, either under the simple form which we have just given to it, or under a more or less modified form. It is therefore mathematical reasoning *par excellence*, and we must examine it closer.
+
+.. rubric:: V.
+
+The essential characteristic of reasoning by recurrence is that it contains, condensed, so to speak, in a single formula, an infinite number of syllogisms. We shall see this more clearly if we enunciate the syllogisms one after another. They follow one another, if one may use the expression, in a cascade. The following are the hypothetical

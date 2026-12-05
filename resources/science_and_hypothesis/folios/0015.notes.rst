@@ -1,0 +1,8 @@
+:folio: 0015
+:page: x
+:kind: blank
+
+Folio 0015 Notes (p. x)
+=======================
+
+Archival scan ``0015.png`` (leaf n14, p. [x]): blank verso preceding Sir Joseph Larmor's Introduction on p. [xi].

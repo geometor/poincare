@@ -1,0 +1,11 @@
+:folio: 0082
+:page: 49
+:book: science_and_hypothesis
+:unit: part_02/ch_03
+:section: Chapter III: Non-Euclidean Geometries
+:title: Page 49 (Chapter III)
+:language: en
+:kind: body
+:status: transcribed
+
+true of *n*, it will be true for all positive integers. Let us next try to get rid of this, and while rejecting this proposition let us construct a false arithmetic analogous to non-Euclidean geometry. We shall not be able to do it. We shall be even tempted at the outset to look upon these intuitions as analytical. Besides, to take up again our fiction of animals without thickness, we can scarcely admit that these beings, if their minds are like ours, would adopt the Euclidean geometry, which would be contradicted by all their experience. Ought we, then, to conclude that the axioms of geometry are experimental truths? But we do not make experiments on ideal lines or ideal circles; we can only make them on material objects. On what, therefore, would experiments serving as a foundation for geometry be based? The answer is easy. We have seen above that we constantly reason as if the geometrical figures behaved like solids. What geometry would borrow from experiment would be therefore the properties of these bodies. The properties of light and its propagation in a straight line have also given rise to some of the propositions of geometry, and in particular to those of projective geometry, so that from that point of view one would be tempted to say that metrical geometry is the study of solids, and projective geometry that of light. But a difficulty remains, and is unsurmountable. If geometry were an experimental science, it would not be an exact science. It would be subjected to

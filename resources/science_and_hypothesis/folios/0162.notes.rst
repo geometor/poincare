@@ -1,0 +1,8 @@
+:folio: 0162
+:page: 129
+:kind: body
+
+Folio 0162 Notes (p. 129)
+=========================
+
+Closes the *Energetics* section and opens the *Thermo-dynamics* section of Chapter VIII with the run-in italic heading *Thermo-dynamics.*, introducing the two principles of Mayer and Clausius and quoting the famous remark on the law of errors. Bottom-right gathering signature mark ``9`` (omitted from body text). Pencil marginalia in the right margin: a vertical line alongside the law-of-errors quotation and a small arrow/mark beside "One thing alone is certain." No footnotes.

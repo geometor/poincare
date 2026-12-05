@@ -1,0 +1,13 @@
+:folio: 0069
+:page: 36
+:book: science_and_hypothesis
+:unit: part_02/ch_03
+:section: Chapter III: Non-Euclidean Geometries
+:title: Page 36 (Chapter III)
+:language: en
+:kind: body
+:status: transcribed
+
+shortest distance between two points; (3) through one point only one parallel can be drawn to a given straight line. Although we generally dispense with proving the second of these axioms, it would be possible to deduce it from the other two, and from those much more numerous axioms which are implicitly admitted without enunciation, as I shall explain further on. For a long time a proof of the third axiom known as Euclid's postulate was sought in vain. It is impossible to imagine the efforts that have been spent in pursuit of this chimera. Finally, at the beginning of the nineteenth century, and almost simultaneously, two scientists, a Russian and a Bulgarian, Lobatschewsky and Bolyai, showed irrefutably that this proof is impossible. They have nearly rid us of inventors of geometries without a postulate, and ever since the Académie des Sciences receives only about one or two new demonstrations a year. But the question was not exhausted, and it was not long before a great step was taken by the celebrated memoir of Riemann, entitled: *Ueber die Hypothesen welche der Geometrie zum Grunde liegen*. This little work has inspired most of the recent treatises to which I shall later on refer, and among which I may mention those of Beltrami and Helmholtz.
+
+*The Geometry of Lobatschewsky*.—If it were possible to deduce Euclid's postulate from the several axioms, it is evident that by rejecting the postulate and retaining the other axioms we

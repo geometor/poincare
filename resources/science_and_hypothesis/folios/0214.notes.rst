@@ -1,0 +1,8 @@
+:folio: 0214
+:page: 181
+:kind: body
+
+Folio 0214 Notes (p. 181)
+=========================
+
+Continuation of Chapter X (*The Theories of Modern Physics*), arguing that the form of physical equations persists despite increasing complexity, illustrated by Fresnel's laws of reflection, elliptic polarisation, Tycho Brahe's precision, and physical chemistry (retaining British spellings ``recognised`` and ``polarisation``). Recto page with running header ``THE THEORIES OF MODERN PHYSICS.   181``, no subheadings, equations, signature marks, footnotes, or pencil marginalia. The entire page forms a single continuous paragraph continuing from p. 180 and continuing onto p. 182.

@@ -1,0 +1,8 @@
+:folio: 0141
+:page: 108
+:kind: body
+
+Folio 0141 Notes (p. 108)
+=========================
+
+Primary witness scan ``0141.png`` (leaf n140, printed p. 108): Chapter VI: The Classical Mechanics in the 1905 London Walter Scott edition (trans. W. J. Greenstreet).

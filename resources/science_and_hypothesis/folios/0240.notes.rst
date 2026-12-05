@@ -1,0 +1,8 @@
+:folio: 0240
+:page: 207
+:kind: body
+
+Folio 0240 Notes (p. 207)
+=========================
+
+Continuation of Chapter XI, Section VI (*The Theory of Errors.*), introducing Gauss's law ("the bell" curve) and the classic distinction between systematic and accidental errors using the example of measuring with an inaccurate versus an accurate metre. Running header "THE CALCULUS OF PROBABILITIES." with no footnotes or signature marks; faint pencil marginalia (a small left-pointing chevron/tick mark) appears in the right margin beside lines 3–4 ("irreconcilable observations, / and we try to find the *causes*...").

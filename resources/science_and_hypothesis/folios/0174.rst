@@ -1,0 +1,19 @@
+:folio: 0174
+:page: 141
+:book: science_and_hypothesis
+:unit: part_04/ch_09
+:section: Chapter IX: Hypotheses in Physics
+:title: Page 141 (Chapter IX)
+:language: en
+:kind: body
+:status: transcribed
+
+too boldly and too naïvely. Descartes used to commiserate the Ionians. Descartes in his turn makes us smile, and no doubt some day our children will laugh at us. Is there no way of getting at once to the gist of the matter, and thereby escaping the raillery which we foresee? Cannot we be content with experiment alone? No, that is impossible; that would be a complete misunderstanding of the true character of science. The man of science must work with method. Science is built up of facts, as a house is built of stones; but an accumulation of facts is no more a science than a heap of stones is a house. Most important of all, the man of science must exhibit foresight. Carlyle has written somewhere something after this fashion. "Nothing but facts are of importance. John Lackland passed by here. Here is something that is admirable. Here is a reality for which I would give all the theories in the world." [#sh_p141_fn1]_ Carlyle was a compatriot of Bacon, and, like him, he wished to proclaim his worship of *the God of Things as they are*.
+
+But Bacon would not have said that. That is the language of the historian. The physicist would most likely have said: "John Lackland passed by here. It is all the same to me, for he will not pass this way again."
+
+We all know that there are good and bad experiments. The latter accumulate in vain. Whether there are a hundred or a thousand,
+
+----
+
+.. [#sh_p141_fn1] V\. *Past and Present*, end of Chapter I., Book II.—[Tr.]

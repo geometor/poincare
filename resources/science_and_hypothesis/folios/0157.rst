@@ -1,0 +1,33 @@
+:folio: 0157
+:page: 124
+:book: science_and_hypothesis
+:unit: part_03/ch_08
+:section: Chapter VIII: Energy and Thermo-dynamics
+:title: Page 124 (Chapter VIII)
+:language: en
+:kind: body
+:status: transcribed
+
+over the classical. First, it is less incomplete—that is to say, the
+principles of the conservation of energy and of Hamilton teach us more
+than the fundamental principles of the classical theory, and exclude
+certain motions which do not occur in nature and which would be
+compatible with the classical theory. Second, it frees us from the
+hypothesis of atoms, which it was almost impossible to avoid with the
+classical theory. But in its turn it raises fresh difficulties. The
+definitions of the two kinds of energy would raise difficulties almost
+as great as those of force and mass in the first system.
+However, we can get out of these difficulties more easily, at any rate
+in the simplest cases. Assume an isolated system formed of a certain
+number of material points. Assume that these points are acted upon by
+forces depending only on their relative position and their distances
+apart, and independent of their velocities. In virtue of the principle
+of the conservation of energy there must be a function of forces. In
+this simple case the enunciation of the principle of the conservation of
+energy is of extreme simplicity. A certain quantity, which may be
+determined by experiment, must remain constant. This quantity is the sum
+of two terms. The first depends only on the position of the material
+points, and is independent of their velocities; the second is
+proportional to the squares of these velocities. This decomposition can
+only take place in one way. The first of these terms, which I shall call
+:math:`U`, will

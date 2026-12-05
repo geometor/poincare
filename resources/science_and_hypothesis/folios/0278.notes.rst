@@ -1,0 +1,8 @@
+:folio: 0278
+:page: ad-1
+:kind: archive_boilerplate
+
+Folio 0278 Notes (p. ad-1)
+==========================
+
+Archival scan ``0278.png`` (leaf n277): bound-in backmatter advertisement page (1 of 14) of The Walter Scott Publishing Co., Ltd. (*The Makers of British Art*), following ``THE END.`` on p. 244 (``0277.png``).

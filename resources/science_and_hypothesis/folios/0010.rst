@@ -1,0 +1,24 @@
+:folio: 0010
+:page: v
+:book: science_and_hypothesis
+:unit: frontmatter
+:section: Contents
+:title: Contents (p. [v])
+:language: en
+:kind: frontmatter
+:status: transcribed
+
+.. rubric:: CONTENTS.
+
+* Translator's Note — p. ix
+* Introduction — p. xi
+* Author's Preface — p. xxi
+
+**PART I. — NUMBER AND MAGNITUDE.**
+
+* **CHAPTER I.** On the Nature of Mathematical Reasoning — p. 1
+* **CHAPTER II.** Mathematical Magnitude and Experiment — p. 17
+
+**PART II. — SPACE.**
+
+* **CHAPTER III.** Non-Euclidean Geometries — p. 35

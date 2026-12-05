@@ -1,0 +1,15 @@
+:folio: 0133
+:page: 100
+:book: science_and_hypothesis
+:unit: part_03/ch_06
+:section: Chapter VI: The Classical Mechanics
+:title: Page 100 (Chapter VI)
+:language: en
+:kind: body
+:status: transcribed
+
+we deduce the equality of the weight P and the force F.
+
+Thus we are compelled to bring into our definition of the equality of two forces the principle of the equality of action and reaction; *hence this principle can no longer be regarded as an experimental law but only as a definition*.
+
+To recognise the equality of two forces we are then in possession of two rules: the equality of two forces in equilibrium and the equality of action and reaction. But, as we have seen, these are not sufficient, and we are compelled to have recourse to a third rule, and to admit that certain forces—the weight of a body, for instance—are constant in magnitude and direction. But this third rule is an experimental law. It is only approximately true: *it is a bad definition*. We are therefore reduced to Kirchoff's definition: force is the product of the mass and the acceleration. This law of Newton in its turn ceases to be regarded as an experimental law, it is now only a definition. But as a definition it is insufficient, for we do not know what mass is. It enables us, no doubt, to calculate the ratio of two forces applied at different times to the same body, but it tells us nothing about the ratio of two forces applied to two different bodies. To fill up the gap we must have recourse to Newton's third law, the equality of action and reaction, still regarded not as an experimental law but as a definition. Two bodies, A and B, act on each other; the

@@ -1,0 +1,8 @@
+:folio: 0256
+:page: 223
+:kind: body
+
+Folio 0256 Notes (p. 223)
+=========================
+
+Continues *The Mechanical Explanation of Physical Phenomena.*, summarising Maxwell's fundamental idea (demonstrating the possibility of mechanical explanation via :math:`T`, :math:`U`, and Lagrange's equations without fixing a unique mechanism) and discussing how simplicity guides choice among equivalent explanations. Symbols :math:`T` and :math:`U` are set in upright roman in print; preserves ``electro-statics`` and two-word British ``for ever``. Running head ``OPTICS AND ELECTRICITY.  223`` omitted; no footnotes, signature marks, or pencil marginalia appear on the scan.

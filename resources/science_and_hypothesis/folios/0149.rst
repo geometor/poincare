@@ -1,0 +1,11 @@
+:folio: 0149
+:page: 116
+:book: science_and_hypothesis
+:unit: part_03/ch_07
+:section: Chapter VII: Relative and Absolute Motion
+:title: Page 116 (Chapter VII)
+:language: en
+:kind: body
+:status: transcribed
+
+medium analogous to our ether, in which all bodies would be bathed, and which would exercise on them a repulsive action. But that is not all. Space is symmetrical—yet the laws of motion would present no symmetry. They should be able to distinguish between right and left. They would see, for instance, that cyclones always turn in the same direction, while for reasons of symmetry they should turn indifferently in any direction. If our scientists were able by dint of much hard work to make their universe perfectly symmetrical, this symmetry would not subsist, although there is no apparent reason why it should be disturbed in one direction more than in another. They would extract this from the situation no doubt—they would invent something which would not be more extraordinary than the glass spheres of Ptolemy, and would thus go on accumulating complications until the long-expected Copernicus would sweep them all away with a single blow, saying it is much more simple to admit that the earth turns round. Just as our Copernicus said to us: "It is more convenient to suppose that the earth turns round, because the laws of astronomy are thus expressed in a more simple language," so he would say to them: "It is more convenient to suppose that the earth turns round, because the laws of mechanics are thus expressed in much more simple language. That does not prevent absolute space—that is to say, the point to which we must refer the earth to

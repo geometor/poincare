@@ -1,0 +1,21 @@
+:folio: 0212
+:page: 179
+:book: science_and_hypothesis
+:unit: part_04/ch_10
+:section: Chapter X: The Theories of Modern Physics
+:title: Page 179 (Chapter X)
+:language: en
+:kind: body
+:status: transcribed
+
+hope of return. The apparent irreversibility is therefore but an effect of the law of great numbers. Only a being of infinitely subtle senses, such as Maxwell's demon, could unravel this tangled skein and turn back the course of the universe.
+
+This conception, which is connected with the kinetic theory of gases, has cost great effort and has not, on the whole, been fruitful; it may become so. This is not the place to examine if it leads to contradictions, and if it is in conformity with the true nature of things.
+
+Let us notice, however, the original ideas of M. Gouy on the Brownian movement. According to this scientist, this singular movement does not obey Carnot's principle. The particles which it sets moving would be smaller than the meshes of that tightly drawn net; they would thus be ready to separate them, and thereby to set back the course of the universe. One can almost see Maxwell's demon at work. [#sh_p179_fn1]_
+
+To resume, phenomena long known are gradually being better classified, but new phenomena come to claim their place, and most of them, like the Zeeman effect, find it at once. Then we have the cathode rays, the X-rays, uranium and radium rays; in fact, a whole world of which none had suspected the existence. How many unexpected
+
+----
+
+.. [#sh_p179_fn1] Clerk-Maxwell imagined some supernatural agency at work, sorting molecules in a gas of uniform temperature into (*a*) those possessing kinetic energy above the average, (*b*) those possessing kinetic energy below the average.—[TR.]

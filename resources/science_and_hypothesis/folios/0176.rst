@@ -1,0 +1,15 @@
+:folio: 0176
+:page: 143
+:book: science_and_hypothesis
+:unit: part_04/ch_09
+:section: Chapter IX: Hypotheses in Physics
+:title: Page 143 (Chapter IX)
+:language: en
+:kind: body
+:status: transcribed
+
+experiment, we correct it; and the physicist who would abstain from these corrections, and really content himself with experiment pure and simple, would be compelled to enunciate very extraordinary laws indeed. Detached facts cannot therefore satisfy us, and that is why our science must be ordered, or, better still, generalised.
+
+It is often said that experiments should be made without preconceived ideas. That is impossible. Not only would it make every experiment fruitless, but even if we wished to do so, it could not be done. Every man has his own conception of the world, and this he cannot so easily lay aside. We must, for example, use language, and our language is necessarily steeped in preconceived ideas. Only they are unconscious preconceived ideas, which are a thousand times the most dangerous of all. Shall we say, that if we cause others to intervene of which we are fully conscious, that we shall only aggravate the evil? I do not think so. I am inclined to think that they will serve as ample counterpoises—I was almost going to say antidotes. They will generally disagree, they will enter into conflict one with another, and *ipso facto*, they will force us to look at things under different aspects. This is enough to free us. He is no longer a slave who can choose his master.
+
+Thus, by generalisation, every fact observed enables us to predict a large number of others; only, we ought not to forget that the first alone is certain, and that all the others are merely

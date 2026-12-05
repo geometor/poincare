@@ -1,0 +1,11 @@
+:folio: 0132
+:page: 99
+:book: science_and_hypothesis
+:unit: part_03/ch_06
+:section: Chapter VI: The Classical Mechanics
+:title: Page 99 (Chapter VI)
+:language: en
+:kind: body
+:status: transcribed
+
+F′, which I suppose, for simplicity, to be acting vertically upwards, are respectively applied to two bodies, C and C′. I attach a body weighing P first to C and then to C′; if there is equilibrium in both cases I conclude that the two forces F and F′ are equal, for they are both equal to the weight of the body P. But am I certain that the body P has kept its weight when I transferred it from the first body to the second? Far from it. I am certain of the contrary. I know that the magnitude of the weight varies from one point to another, and that it is greater, for instance, at the pole than at the equator. No doubt the difference is very small, and we neglect it in practice; but a definition must have mathematical rigour; this rigour does not exist. What I say of weight would apply equally to the force of the spring of a dynamometer, which would vary according to temperature and many other circumstances. Nor is this all. We cannot say that the weight of the body P is applied to the body C and keeps in equilibrium the force F. What is applied to the body C is the action of the body P on the body C. On the other hand, the body P is acted on by its weight, and by the reaction R of the body C on P the forces F and A are equal, because they are in equilibrium; the forces A and R are equal by virtue of the principle of action and reaction; and finally, the force R and the weight P are equal because they are in equilibrium. From these three equalities

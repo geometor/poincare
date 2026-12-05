@@ -1,0 +1,8 @@
+:folio: 0168
+:page: 135
+:kind: body
+
+Folio 0168 Notes (p. 135)
+=========================
+
+Concludes the *Thermo-dynamics* discussion of Mayer's law and Clausius's principle (expressed as an inequality), then opens the concluding subsection of Chapter VIII with the run-in italic heading *General Conclusions on Part III.* No footnotes, signature marks, or pencil marginalia; the final paragraph breaks onto p. 136.

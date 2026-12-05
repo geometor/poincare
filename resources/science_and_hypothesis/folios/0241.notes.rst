@@ -1,0 +1,8 @@
+:folio: 0241
+:page: 208
+:kind: body
+
+Folio 0241 Notes (p. 208)
+=========================
+
+Continuation of Chapter XI, Section VI (*The Theory of Errors.*), stating the hypotheses under which Gauss's law is proved for accidental errors and contrasting physicists' distrust of the method of least squares with astronomers' reliance on it amid atmospheric undulations. Running header "SCIENCE AND HYPOTHESIS." with no footnotes or signature marks; a faint short vertical pencil stroke appears in the right margin beside lines 10–11 ("will be often, but not always, fulfilled...") and a small vertical tick near line 5.

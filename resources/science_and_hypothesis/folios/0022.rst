@@ -1,0 +1,11 @@
+:folio: 0022
+:page: xvii
+:book: science_and_hypothesis
+:unit: preface
+:section: Introduction (J. Larmor)
+:title: Page xvii (Introduction (J. Larmor))
+:language: en
+:kind: frontmatter
+:status: transcribed
+
+It is even possible for a constructive physicist to conduct his mental operations entirely by dynamical images, though Helmholtz, as well as our author, seems to class a predilection in this direction as a British trait. A time arrives when, as in other subjects, ideas have crystallised out into distinctness; their exact verification and development then becomes a problem in mathematical physics. But whether the mechanical analogies still survive, or new terms are now introduced devoid of all naive mechanical bias, it matters essentially little. The precise determination of the relations of things in the rational scheme of nature in which we find ourselves is the fundamental task, and for its fulfilment in any direction advantage has to be taken of our knowledge, even when only partial, of new aspects and types of relationship which may have become familiar perhaps in quite different fields. Nor can it be forgotten that the most fruitful and fundamental conceptions of abstract pure mathematics itself have often been suggested from these mechanical ideas of flux and force, where the play of intuition is our most powerful guide. The study of the historical evolution of physical theories is essential to the complete understanding of their import. It is in

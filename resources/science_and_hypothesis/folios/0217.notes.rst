@@ -1,0 +1,8 @@
+:folio: 0217
+:page: 184
+:kind: body
+
+Folio 0217 Notes (p. 184)
+=========================
+
+Continuation of the opening paragraph of Chapter XI (p. 184, running head "SCIENCE AND HYPOTHESIS."). A pencil arrow appears in the left margin pointing to the opening line ("induction..."). Introduces the classical definition of probability via a two-dice example with inline expressions :math:`6 \times 6 = 36`, :math:`\frac{11}{36}`, and :math:`\frac{6 \times 7}{2} = 21`; the sentence continues onto p. 185.

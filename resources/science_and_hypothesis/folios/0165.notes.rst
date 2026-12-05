@@ -1,0 +1,8 @@
+:folio: 0165
+:page: 132
+:kind: body
+
+Folio 0165 Notes (p. 132)
+=========================
+
+Continuation of *Thermo-dynamics* in Chapter VIII, examining the determinist universe of :math:`n` parameters :math:`x_1, x_2, x_3 \dots x_n` yielding :math:`n - 1` first integrals, reducing universal conservation of energy to a tautology, and transitioning to a limited system with :math:`p` independently varying parameters. Very faint pencil tick in the left margin beside "we are only enunciating a tautology." (line 25). No footnotes or signature marks.

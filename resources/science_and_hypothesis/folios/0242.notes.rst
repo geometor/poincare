@@ -1,0 +1,8 @@
+:folio: 0242
+:page: 209
+:kind: body
+
+Folio 0242 Notes (p. 209)
+=========================
+
+Conclusion of Chapter XI, Section VI (*The Theory of Errors.*), distinguishing the practical subjective application of Gauss's law for a probable value from the invalid claim of computing a probable error when unknown systematic errors remain, and opening of Section VII (*Conclusions.*). Running header "THE CALCULUS OF PROBABILITIES." with gathering signature mark "14" printed at bottom right (omitted from body text); no footnotes or pencil marginalia.

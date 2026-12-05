@@ -1,0 +1,8 @@
+:folio: 0275
+:page: 242
+:kind: body
+
+Folio 0275 Notes (p. 242)
+=========================
+
+Concludes Section ``V. Rowland's Experiment.`` (electrolytic ions, cathodic rays, Perrin's experiment, and X-rays) and opens Section ``VI. Lorentz's Theory.``. Preserves the 1905 printed spelling ``Crooks`` (for Crookes) and hyphenated ``re-action``; the scan shows scattered foxing and ink smudges across the page, including a dark spot at the lower right.

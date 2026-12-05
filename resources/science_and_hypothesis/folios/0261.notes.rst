@@ -1,0 +1,8 @@
+:folio: 0261
+:page: 228
+:kind: body
+
+Folio 0261 Notes (p. 228)
+=========================
+
+Presents Ampère's three laws ``(1)``, ``(2)``, ``(3)`` for the mutual action of closed currents, with properties ``(a)``, ``(b)``, ``(c)`` of the magnetic force developed by circuit ``C`` on circuit :math:`C'`. Notes the variation in printed spelling between ``electro-dynamical`` (in law 1) and ``electro-dynamic`` (in property ``c``), and the opening italic clause in ``(1)``.

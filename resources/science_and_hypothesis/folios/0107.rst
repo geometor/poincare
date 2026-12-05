@@ -1,0 +1,11 @@
+:folio: 0107
+:page: 74
+:book: science_and_hypothesis
+:unit: part_02/ch_05
+:section: Chapter V: Experiment and Geometry
+:title: Page 74 (Chapter V)
+:language: en
+:kind: body
+:status: transcribed
+
+assume that in both Euclidean and non-Euclidean space the straight line is the only line that possesses the property A. If this were so, experiment would be able to decide between the hypotheses of Euclid and Lobatschewsky. It would be found that some concrete object, upon which we can experiment—for example, a pencil of rays of light—possesses the property A. We should conclude that it is rectilinear, and we should then endeavour to find out if it does, or does not, possess the property B. But *it is not so*. There exists no property which can, like this property A, be an absolute criterion enabling us to recognise the straight line, and to distinguish it from every other line. Shall we say, for instance, "This property will be the following: the straight line is a line such that a figure of which this line is a part can move without the mutual distances of its points varying, and in such a way that all the points in this straight line remain fixed"? Now, this is a property which in either Euclidean or non-Euclidean space belongs to the straight line, and belongs to it alone. But how can we ascertain by experiment if it belongs to any particular concrete object? Distances must be measured, and how shall we know that any concrete magnitude which I have measured with my material instrument really represents the abstract distance? We have only removed the difficulty a little farther off. In reality, the property that I have just enunciated is not a property of the straight line

@@ -1,0 +1,8 @@
+:folio: 0006
+:page: i
+:kind: frontmatter
+
+Folio 0006 Notes (p. i)
+=======================
+
+Archival scan ``0006.png`` (leaf n5, printed p. [i] unnumbered): half-title leaf reading ``SCIENCE AND HYPOTHESIS`` with upper-right library pencil accession markings.

@@ -1,0 +1,13 @@
+:folio: 0231
+:page: 198
+:book: science_and_hypothesis
+:unit: part_04/ch_11
+:section: Chapter XI: The Calculus of Probabilities
+:title: Page 198 (Chapter XI)
+:language: en
+:kind: body
+:status: transcribed
+
+possible, and our ignorance is so great that we are forced to choose arbitrarily the function which defines the density of our imaginary matter. We shall be compelled to adopt a hypothesis from which we can hardly get away; we shall suppose that this function is continuous. That is sufficient, as we shall see, to enable us to reach our conclusion.
+
+What is at the instant :math:`t` the probable distribution of the minor planets—or rather, what is the mean value of the sine of the longitude at the moment :math:`t`—*i.e.*, of :math:`\sin(at + b)`? We made at the outset an arbitrary convention, but if we adopt it, this probable value is entirely defined. Let us decompose the plane into elements of surface. Consider the value of :math:`\sin(at + b)` at the centre of each of these elements. Multiply this value by the surface of the element and by the corresponding density of the imaginary matter. Let us then take the sum for all the elements of the plane. This sum, by definition, will be the probable mean value we seek, which will thus be expressed by a double integral. It may be thought at first that this mean value depends on the choice of the function :math:`\phi` which defines the density of the imaginary matter, and as this function :math:`\phi` is arbitrary, we can, according to the arbitrary choice which we make, obtain a certain mean value. But this is not the case. A simple calculation shows us that our double integral decreases very rapidly as :math:`t` increases. Thus, I cannot tell what hypothesis to

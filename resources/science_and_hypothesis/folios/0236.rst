@@ -1,0 +1,17 @@
+:folio: 0236
+:page: 203
+:book: science_and_hypothesis
+:unit: part_04/ch_11
+:section: Chapter XI: The Calculus of Probabilities
+:title: Page 203 (Chapter XI)
+:language: en
+:kind: body
+:status: transcribed
+
+but series of six reds followed by a black are also very rare. They have noticed the rarity of the series of seven reds; if they have not remarked the rarity of six reds and a black, it is only because such series strike the attention less.
+
+V\. *The Probability of Causes.*—We now come to the problems of the probability of causes, the most important from the point of view of scientific applications. Two stars, for instance, are very close together on the celestial sphere. 
+Is this apparent contiguity a mere effect of chance? Are these stars, although almost on the same visual ray, situated at very different distances from the earth, and therefore very far indeed from one another? or does the apparent correspond to a real contiguity? This is a problem on the probability of causes.
+
+First of all, I recall that at the outset of all problems of probability of effects that have occupied our attention up to now, 
+we have had to use a convention which was more or less justified; and if in most cases the result was to a certain extent independent of this convention, it was only the condition of certain hypotheses which enabled us *à priori* to reject discontinuous functions, for example, or certain absurd conventions. We shall again find something analogous to this when we deal with the probability of causes. An effect may be produced by the cause :math:`a` or by the cause :math:`b`. The effect has just been observed. We ask the probability

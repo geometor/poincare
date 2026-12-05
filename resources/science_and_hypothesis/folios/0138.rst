@@ -1,0 +1,13 @@
+:folio: 0138
+:page: 105
+:book: science_and_hypothesis
+:unit: part_03/ch_06
+:section: Chapter VI: The Classical Mechanics
+:title: Page 105 (Chapter VI)
+:language: en
+:kind: body
+:status: transcribed
+
+of any use to us; what then is the use of studying dynamics? This somewhat rapid condemnation would be rather unfair. There is not in Nature any system *perfectly* isolated, perfectly abstracted from all external action; but there are systems which are *nearly* isolated. If we observe such a system, we can study not only the relative motion of its different parts with respect to each other, but the motion of its centre of gravity with respect to the other parts of the universe. We then find that the motion of its centre of gravity is *nearly* uniform and rectilinear in conformity with Newton's Third Law. This is an experimental fact, which cannot be invalidated by a more accurate experiment. What, in fact, would a more accurate experiment teach us? It would teach us that the law is only approximately true, and we know that already. *Thus is explained how experiment may serve as a basis for the principles of mechanics, and yet will never invalidate them*.
+
+*Anthropomorphic Mechanics*.—It will be said that Kirchoff has only followed the general tendency of mathematicians towards nominalism; from this his skill as a physicist has not saved him. He wanted a definition of a force, and he took the first that came handy; but we do not require a definition of force; the idea of force is primitive, irreducible, indefinable; we all know what it is; of it we have direct intuition. This direct intuition arises from the idea of effort which is familiar to us from childhood. But in the first place, even if this

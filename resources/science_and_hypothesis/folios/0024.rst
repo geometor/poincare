@@ -1,0 +1,13 @@
+:folio: 0024
+:page: xix
+:book: science_and_hypothesis
+:unit: preface
+:section: Introduction (J. Larmor)
+:title: Page xix (Introduction (J. Larmor))
+:language: en
+:kind: frontmatter
+:status: transcribed
+
+it is surely necessary that we should possess a firm grasp of its limitations. In M. Poincaré's earlier chapters the reader can gain very pleasantly a vivid idea of the various and highly complicated ways of docketing our perceptions of the relations of external things, all equally valid, that were open to the human race to develop. Strange to say, they never tried any of them; and, satisfied with the very remarkable practical fitness of the scheme of geometry and dynamics that came naturally to hand, did not consciously trouble themselves about the possible existence of others until recently. Still more recently has it been found that the good Bishop Berkeley's logical jibes against the Newtonian ideas of fluxions and limiting ratios cannot be adequately appeased in the rigorous mathematical conscience, until our apparent continuities are resolved mentally into discrete aggregates which we only partially apprehend. The irresistible impulse to atomize everything thus proves to be not merely a disease of the physicist; a deeper origin, in the nature of knowledge itself, is suggested.
+
+Everywhere want of absolute, exact adaptation can be detected, if pains are taken, between the various constructions that result from our mental activity and the impressions which give rise to

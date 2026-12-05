@@ -1,0 +1,34 @@
+:folio: 0229
+:page: 196
+:book: science_and_hypothesis
+:unit: part_04/ch_11
+:section: Chapter XI: The Calculus of Probabilities
+:title: Page 196 (Chapter XI)
+:language: en
+:kind: body
+:status: transcribed
+
+ignorance—namely, those in which we know the law but do not know the
+initial state of the system. I could multiply examples, but I shall
+take only one. What is the probable present distribution of the minor
+planets on the zodiac? We know they obey the laws of Kepler. We may
+even, without changing the nature of the problem, suppose that their
+orbits are circular and situated in the same plane, a plane which we
+are given. On the other hand, we know absolutely nothing about their
+initial distribution. However, we do not hesitate to affirm that this
+distribution is now nearly uniform. Why? Let :math:`b` be the
+longitude of a minor planet in the initial epoch—that is to say, the
+epoch zero. Let :math:`a` be its mean motion.
+Its longitude at the present time—*i.e.*, at the time :math:`t` will
+be :math:`at + b`. To say that the present distribution is uniform is
+to say that the mean value of the sines and cosines of multiples of
+:math:`at + b` is zero. Why do we assert this? Let us represent our
+minor planet by a point in a plane—namely, the point whose
+co-ordinates are :math:`a` and :math:`b`. All these representative
+points will be contained in a certain region of the plane, but as they
+are very numerous this region will appear dotted with points. We know
+nothing else about the distribution of the points. Now what do we do
+when we apply the calculus of probabilities to such a question as
+this? What is the probability that one or more representative points
+may be found in a certain portion of the plane? In our ignorance we
+are

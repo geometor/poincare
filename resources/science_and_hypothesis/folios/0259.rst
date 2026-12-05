@@ -1,0 +1,32 @@
+:folio: 0259
+:page: 226
+:book: science_and_hypothesis
+:unit: part_04/ch_13
+:section: Chapter XIII: Electro-dynamics
+:title: Page 226 (Chapter XIII)
+:language: en
+:kind: body
+:status: transcribed
+
+other until the two potentials are equal. According to the ideas of
+Ampère's time, this was considered to be an open current; the current
+was known to pass from the first conductor to the second, but they did
+not know it returned from the second to the first. All currents of
+this kind were therefore considered by Ampère to be open currents—for
+instance, the currents of discharge of a condenser; he was unable to
+experiment on them, their duration being too short. Another kind of
+open current may be imagined. Suppose we have two conductors A and B
+connected by a wire AMB. Small conducting masses in motion are first
+of all placed in contact with the conductor B, receive an electric
+charge, and leaving B are set in motion along a path BNA, carrying
+their charge with them. On coming into contact with A they lose their
+charge, which then returns to B along the wire AMB. Now here we have,
+in a sense, a closed circuit, since the electricity describes the
+closed circuit BNAMB; but the two parts of the current are quite
+different. In the wire AMB the electricity is displaced *through* a
+fixed conductor like a voltaic current, overcoming an ohmic resistance
+and developing heat; we say that it is displaced by *conduction*. In
+the part BNA the electricity is *carried* by a moving conductor, and
+is said to be displaced by *convection*. If therefore the convection
+current is considered to be perfectly analogous to the conduction
+current, the circuit BNAMB is closed; if on the contrary the convec-

@@ -1,0 +1,8 @@
+:folio: 0271
+:page: 238
+:kind: body
+
+Folio 0271 Notes (p. 238)
+=========================
+
+Concludes Section ``II. Helmholtz's Theory.`` (retaining ``orientate`` and ``electro-dynamic``) and opens Section ``III. Difficulties raised by these Theories.`` (preserving exact title-case capitalisation, ``electro-motive``, and ``deeply-rooted``).

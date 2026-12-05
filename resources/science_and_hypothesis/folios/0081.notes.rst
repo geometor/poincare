@@ -1,0 +1,8 @@
+:folio: 0081
+:page: 48
+:kind: body
+
+Folio 0081 Notes (p. 48)
+========================
+
+Primary witness scan ``0081.png`` (leaf n80, printed p. 48): Chapter III: Non-Euclidean Geometries in the 1905 London Walter Scott edition (trans. W. J. Greenstreet).

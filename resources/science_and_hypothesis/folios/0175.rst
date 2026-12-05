@@ -1,0 +1,11 @@
+:folio: 0175
+:page: 142
+:book: science_and_hypothesis
+:unit: part_04/ch_09
+:section: Chapter IX: Hypotheses in Physics
+:title: Page 142 (Chapter IX)
+:language: en
+:kind: body
+:status: transcribed
+
+one single piece of work by a real master—by a Pasteur, for example—will be sufficient to sweep them into oblivion. Bacon would have thoroughly understood that, for he invented the phrase *experimentum crucis*; but Carlyle would not have understood it. A fact is a fact. A student has read such and such a number on his thermometer. He has taken no precautions. It does not matter; he has read it, and if it is only the fact which counts, this is a reality that is as much entitled to be called a reality as the peregrinations of King John Lackland. What, then, is a good experiment? It is that which teaches us something more than an isolated fact. It is that which enables us to predict, and to generalise. Without generalisation, prediction is impossible. The circumstances under which one has operated will never again be reproduced simultaneously. The fact observed will never be repeated. All that can be affirmed is that under analogous circumstances an analogous fact will be produced. To predict it, we must therefore invoke the aid of analogy—that is to say, even at this stage, we must generalise. However timid we may be, there must be interpolation. Experiment only gives us a certain number of isolated points. They must be connected by a continuous line, and this is a true generalisation. But more is done. The curve thus traced will pass between and near the points observed; it will not pass through the points themselves. Thus we are not restricted to generalising our

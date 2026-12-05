@@ -1,0 +1,8 @@
+:folio: 0012
+:page: vii
+:kind: frontmatter
+
+Folio 0012 Notes (p. vii)
+=========================
+
+Archival scan ``0012.png`` (leaf n11, printed p. vii): concluding page of the 1905 printed Table of Contents listing Chapters X–XIII of Part IV. Pencil checkmark beside Chapter X.

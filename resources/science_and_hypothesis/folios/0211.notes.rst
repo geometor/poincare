@@ -1,0 +1,8 @@
+:folio: 0211
+:page: 178
+:kind: body
+
+Folio 0211 Notes (p. 178)
+=========================
+
+Continuation of Chapter X (*The Theories of Modern Physics*), tracing the expansion of thermodynamics to voltaic cells, thermo-electric phenomena (printed verbatim as "of their thermo-electric phenomena"), chemistry, entropy, and radiant heat, the analogies between irreversible phenomena and friction, and statistical accounts of apparent irreversibility (with italic *i.e.*). Verso page with running header ``178   SCIENCE AND HYPOTHESIS.``, no subheadings, equations, signature marks, footnotes, or pencil marginalia. Both the opening and closing paragraphs continue across the page turns.

@@ -1,0 +1,8 @@
+:folio: 0258
+:page: 225
+:kind: body
+
+Folio 0258 Notes (p. 225)
+=========================
+
+Opening page of Chapter XIII (*Electro-dynamics*) with no printed page number or running header; the opening word "THE" is typeset in small capitals and gathering signature mark ``15`` appears at the lower right. Section ``I. Ampère's Theory.`` begins in the lower half of the page, and the French title *Théorie des phénomènes electro-dynamiques, uniquement fondée sur expérience* is printed without an acute accent on ``electro-``.

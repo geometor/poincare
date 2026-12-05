@@ -1,0 +1,8 @@
+:folio: 0209
+:page: 176
+:kind: body
+
+Folio 0209 Notes (p. 176)
+=========================
+
+Continuation of Chapter X (*The Theories of Modern Physics*), examining Lorentz's electro-dynamics, Larmor's grafting of MacCullagh's ether-velocity model onto Lorentz's theory (preserving the 1905 hyphenated forms ``electro-dynamics``, ``re-affirming``, and ``re-action``), and the existence of an unlimited number of mechanical explanations whenever energy and least action hold. Verso page with running header ``176   SCIENCE AND HYPOTHESIS.``, no subheadings, equations, signature marks, footnotes, or pencil marginalia. Both the opening and closing paragraphs continue across the page turns.

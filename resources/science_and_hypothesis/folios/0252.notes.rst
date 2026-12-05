@@ -1,0 +1,8 @@
+:folio: 0252
+:page: 219
+:kind: body
+
+Folio 0252 Notes (p. 219)
+=========================
+
+Continues *The Mechanical Explanation of Physical Phenomena.*, reformulating Lagrange's equations directly in terms of observable parameters :math:`q` and energies :math:`T` and :math:`U` (set in upright roman in print). Carries footnote 1 specifying that :math:`U` depends only on :math:`q` while :math:`T` is a homogeneous quadratic polynomial in the time derivatives of :math:`q`. At the flush-right edge of line 18 (``initial and final``), the final letter ``l`` of ``final`` failed to ink in this copy's impression (exact sort-width whitespace remains at the right margin); restored as ``final`` in the transcription. Running head ``OPTICS AND ELECTRICITY.  219`` omitted; no signature marks or pencil marginalia appear on the scan.

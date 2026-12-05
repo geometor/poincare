@@ -1,0 +1,37 @@
+:folio: 0266
+:page: 233
+:book: science_and_hypothesis
+:unit: part_04/ch_13
+:section: Chapter XIII: Electro-dynamics
+:title: Page 233 (Chapter XIII)
+:language: en
+:kind: body
+:status: transcribed
+
+current acting on an open current. Next, there is, properly speaking, no
+magnetic force; and we have above defined this force in three different
+ways: (1) By the action on a magnetic pole; (2) by the director couple
+which orientates the magnetic needle; (3) by the action on an element
+of current.
+
+In the case with which we are immediately concerned, not only are these
+three definitions not in harmony, but each has lost its meaning:—
+
+\(1) A magnetic pole is no longer acted on by a unique force applied to
+that pole. We have seen, in fact, the action of an element of current on
+a pole is not applied to the pole but to the element; it may, moreover,
+be replaced by a force applied to the pole and by a couple.
+
+\(2) The couple which acts on the magnetic needle is no longer a simple
+director couple, for its moment with respect to the axis of the needle
+is not zero. It decomposes into a director couple, properly so called,
+and a supplementary couple which tends to produce the continuous
+rotation of which we have spoken above.
+
+\(3) Finally, the force acting on an element of a current is not normal
+to that element. In other words, *the unity of the magnetic force has
+disappeared.*
+
+Let us see in what this unity consists. Two systems which exercise the
+same action on a magnetic pole will also exercise the same action on an
+indefinitely small magnetic needle, or on an element

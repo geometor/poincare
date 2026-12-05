@@ -1,0 +1,8 @@
+:folio: 0236
+:page: 203
+:kind: body
+
+Folio 0236 Notes (p. 203)
+=========================
+
+Conclusion of Chapter XI, Section IV (*Rouge et Noir.*) and opening of Section V (*The Probability of Causes.*), introducing the double-star contiguity problem and the role of *à priori* conventions when inferring between causes :math:`a` and :math:`b` from an observed effect. Clean page with running header "THE CALCULUS OF PROBABILITIES." and no footnotes, signature marks, or pencil marginalia.

@@ -1,0 +1,19 @@
+:folio: 0144
+:page: 111
+:book: science_and_hypothesis
+:unit: part_03/ch_07
+:section: Chapter VII: Relative and Absolute Motion
+:title: Page 111 (Chapter VII)
+:language: en
+:kind: body
+:status: transcribed
+
+.. rubric:: CHAPTER VII.
+
+.. rubric:: RELATIVE AND ABSOLUTE MOTION.
+
+*The Principle of Relative Motion*.—Sometimes endeavours have been made to connect the law of acceleration with a more general principle. The movement of any system whatever ought to obey the same laws, whether it is referred to fixed axes or to the movable axes which are implied in uniform motion in a straight line. This is the principle of relative motion; it is imposed upon us for two reasons: the commonest experiment confirms it; the consideration of the contrary hypothesis is singularly repugnant to the mind.
+
+Let us admit it then, and consider a body under the action of a force. The relative motion of this body with respect to an observer moving with a uniform velocity equal to the initial velocity of the body, should be identical with what would be its absolute motion if it started from rest. We conclude that its acceleration must not depend upon its absolute velocity, and from that we attempt to deduce the complete law of acceleration.
+
+For a long time there have been traces of this proof in the regulations for the degree of B. ès Sc.

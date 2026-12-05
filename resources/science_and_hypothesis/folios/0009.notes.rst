@@ -1,0 +1,8 @@
+:folio: 0009
+:page: iv
+:kind: blank
+
+Folio 0009 Notes (p. iv)
+========================
+
+Archival scan ``0009.png`` (leaf n8, p. [iv]): blank verso of title page with embossed University of Toronto Library seal and handwritten Library of Congress call number ``Q 175 P75``.

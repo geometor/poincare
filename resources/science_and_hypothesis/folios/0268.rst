@@ -1,0 +1,33 @@
+:folio: 0268
+:page: 235
+:book: science_and_hypothesis
+:unit: part_04/ch_13
+:section: Chapter XIII: Electro-dynamics
+:title: Page 235 (Chapter XIII)
+:language: en
+:kind: body
+:status: transcribed
+
+in fact, as I have said, properly speaking, there is no magnetic field.
+But further, if a circuit C is subjected to the induction of a variable
+voltaic system S, and if this system S be displaced and deformed in any
+way whatever, so that the intensity of the currents of this system
+varies according to any law whatever, then so long as after these
+variations the system eventually returns to its initial position, it
+seems natural to suppose that the *mean* electro-motive force induced
+in the current C is zero. This is true if the circuit C is closed, and
+if the system S only contains closed currents. It is no longer true if
+we accept the theory of Ampère, since there would be open currents. So
+that not only will induction no longer be the variation of the flow of
+magnetic force in any of the usual senses of the word, but it cannot be
+represented by the variation of that force whatever it may be.
+
+II\. *Helmholtz's Theory.*—I have dwelt upon the consequences of
+Ampère's theory and on his method of explaining the action of open
+currents. It is difficult to disregard the paradoxical and artificial
+character of the propositions to which we are thus led. We feel bound
+to think "it cannot be so." We may imagine then that Helmholtz has been
+led to look for something else. He rejects the fundamental hypothesis
+of Ampère—namely, that the mutual action of two elements of current
+reduces to a force along their join. He admits that an element of
+current is not

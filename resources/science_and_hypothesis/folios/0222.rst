@@ -1,0 +1,34 @@
+:folio: 0222
+:page: 189
+:book: science_and_hypothesis
+:unit: part_04/ch_11
+:section: Chapter XI: The Calculus of Probabilities
+:title: Page 189 (Chapter XI)
+:language: en
+:kind: body
+:status: transcribed
+
+dice in which the number of possible cases is 36. That is the first
+degree of generality. But if we ask, for instance, what is the
+probability that a point within a circle is within the inscribed
+square, there are as many possible cases as there are points in the
+circle—that is to say, an infinite number. This is the second degree
+of generality. Generality can be pushed further still. We may ask the
+probability that a function will satisfy a given condition. There are
+then as many possible cases as one can imagine different functions.
+This is the third degree of generality, which we reach, for instance,
+when we try to find the most probable law after a finite number of
+observations. Yet we may place ourselves at a quite different point of
+view. If we
+were not ignorant there would be no probability, there could only be
+certainty. But our ignorance cannot be absolute, for then there would
+be no longer any probability at all. Thus the problems of probability
+may be classed according to the greater or less depth of this
+ignorance. In mathematics we may set ourselves problems in
+probability. What is the probability that the fifth decimal of a
+logarithm taken at random from a table is a 9. There is no hesitation
+in answering that this probability is 1-10th. Here we possess all the
+data of the problem. We can calculate our logarithm without having
+recourse to the table, but we need not give ourselves the trouble.
+This is the first degree of ignorance. In the physical sciences our
+ignorance is already greater.

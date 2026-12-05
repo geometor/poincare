@@ -1,0 +1,8 @@
+:folio: 0169
+:page: 136
+:kind: body
+
+Folio 0169 Notes (p. 136)
+=========================
+
+Continuation of *General Conclusions on Part III* in Chapter VIII, explaining why the postulates of mechanics are convenient conventions rather than arbitrary caprice and comparing them with Euclid's postulate and the metric system. Preserves the 1905 printed Greenstreet wording "which falsify the experimental truths" (line 4). Faint diagonal pencil stroke in the left margin beside lines 3–4 and a short horizontal pencil mark below "more" at the bottom right; no footnotes or signature marks.

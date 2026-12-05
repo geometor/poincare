@@ -1,0 +1,17 @@
+:folio: 0140
+:page: 107
+:book: science_and_hypothesis
+:unit: part_03/ch_06
+:section: Chapter VI: The Classical Mechanics
+:title: Page 107 (Chapter VI)
+:language: en
+:kind: body
+:status: transcribed
+
+rôle in the genesis of mechanics; perhaps it may yet furnish us with a symbol which some minds may find convenient; but it can be the foundation of nothing of a really scientific or philosophical character.
+
+*The Thread School*.—M. Andrade, in his *Leçons de Mecanique physique*, has modernised anthropomorphic mechanics. To the school of mechanics with which Kirchoff is identified, he opposes a school which is quaintly called the "Thread School."
+
+This school tries to reduce everything to the consideration of certain material systems of negligible mass, regarded in a state of tension and capable of transmitting considerable effort to distant bodies—systems of which the ideal type is the fine string, wire, or *thread*. A thread which transmits any force is slightly lengthened in the direction of that force; the direction of the thread tells us the direction of the force, and the magnitude of the force is measured by the lengthening of the thread.
+
+We may imagine such an experiment as the following:—A body *A* is attached to a thread; at the other extremity of the thread acts a force which is made to vary until the length of the thread is increased by α, and the acceleration of the body *A* is recorded. *A* is then detached, and a body *B* is attached to the same thread, and the same or another force is made to act until the increment of length again is α, and the

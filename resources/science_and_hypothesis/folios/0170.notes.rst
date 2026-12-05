@@ -1,0 +1,8 @@
+:folio: 0170
+:page: 137
+:kind: body
+
+Folio 0170 Notes (p. 137)
+=========================
+
+Continuation of *General Conclusions on Part III* in Chapter VIII, contrasting the physiological/optical/solid-body experiments underlying geometric conventions with the direct mechanical experiments underlying the conventional principles of mechanics. Preserves the page-end trailing hyphen in ``conven-`` (continuing as ``tional`` on p. 138). No footnotes, signature marks, or pencil marginalia.

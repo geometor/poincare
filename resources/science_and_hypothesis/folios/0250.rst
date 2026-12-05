@@ -1,0 +1,13 @@
+:folio: 0250
+:page: 217
+:book: science_and_hypothesis
+:unit: part_04/ch_12
+:section: Chapter XII: Optics and Electricity
+:title: Page 217 (Chapter XII)
+:language: en
+:kind: body
+:status: transcribed
+
+fundamental idea consists; but for that purpose a short digression is necessary.
+
+*The Mechanical Explanation of Physical Phenomena.*—In every physical phenomenon there is a certain number of parameters which are reached directly by experiment, and which can be measured. I shall call them the parameters :math:`q`. Observation next teaches us the laws of the variations of these parameters, and these laws can be generally stated in the form of differential equations which connect together the parameters :math:`q` and time. What can be done to give a mechanical interpretation to such a phenomenon? We may endeavour to explain it, either by the movements of ordinary matter, or by those of one or more hypothetical fluids. These fluids will be considered as formed of a very large number of isolated molecules :math:`m`. When may we say that we have a complete mechanical explanation of the phenomenon? It will be, on the one hand, when we know the differential equations which are satisfied by the co-ordinates of these hypothetical molecules :math:`m`, equations which must, in addition, conform to the laws of dynamics; and, on the other hand, when we know the relations which define the co-ordinates of the molecules :math:`m` as functions of the parameters :math:`q`, attainable by experiment. These equations, as I have said, should conform to the principles of dynamics, and, in particular, to the principle of the conservation of energy, and to that of least action.

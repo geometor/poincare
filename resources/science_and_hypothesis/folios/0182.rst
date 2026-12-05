@@ -1,0 +1,15 @@
+:folio: 0182
+:page: 149
+:book: science_and_hypothesis
+:unit: part_04/ch_09
+:section: Chapter IX: Hypotheses in Physics
+:title: Page 149 (Chapter IX)
+:language: en
+:kind: body
+:status: transcribed
+
+the complex, and then the complex from the simple, and then again the simple beneath the complex, and so on, without ever being able to predict what the last term will be. We must stop somewhere, and for science to be possible we must stop where we have found simplicity. That is the only ground on which we can erect the edifice of our generalisations. But, this simplicity being only apparent, will the ground be solid enough? That is what we have now to discover.
+
+For this purpose let us see what part is played in our generalisations by the belief in simplicity. We have verified a simple law in a considerable number of particular cases. We refuse to admit that this coincidence, so often repeated, is a result of mere chance, and we conclude that the law must be true in the general case.
+
+Kepler remarks that the positions of a planet observed by Tycho are all on the same ellipse. Not for one moment does he think that, by a singular freak of chance, Tycho had never looked at the heavens except at the very moment when the path of the planet happened to cut that ellipse. What does it matter then if the simplicity be real or if it hide a complex truth? Whether it be due to the influence of great numbers which reduces individual differences to a level, or to the greatness or the smallness of certain quantities which allow of certain terms to be neglected—in no case is it due to chance. This simplicity, real or apparent, has always a cause. We shall
