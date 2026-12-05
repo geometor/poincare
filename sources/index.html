@@ -11,11 +11,11 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
 
   <link rel="canonical" href="https://geometor.github.io/poincare/sources/" />
-  <meta name="description" content="Science and Hypothesis is compiled from Public Domain critical witnesses into a structured Digital Scriptorium Book Codex, preserving canonical section identifiers and faithful primary-source…" />
+  <meta name="description" content="Science and Hypothesis is compiled deterministically from 294 visually verified archival page scans of the 1905 London Walter Scott edition (scienceandhypoth00poinuoft, University of Toronto…" />
   <meta property="og:site_name" content="GEOMETOR" />
   <meta property="og:type" content="article" />
   <meta property="og:title" content="Sources — Henri Poincaré • GEOMETOR" />
-  <meta property="og:description" content="Science and Hypothesis is compiled from Public Domain critical witnesses into a structured Digital Scriptorium Book Codex, preserving canonical section identifiers and faithful primary-source…" />
+  <meta property="og:description" content="Science and Hypothesis is compiled deterministically from 294 visually verified archival page scans of the 1905 London Walter Scott edition (scienceandhypoth00poinuoft, University of Toronto…" />
   <meta property="og:url" content="https://geometor.github.io/poincare/sources/" />
   <meta property="og:image" content="https://geometor.github.io/poincare/_static/social/banner.png" />
   <meta property="og:image:type" content="image/png" />
@@ -24,14 +24,14 @@
   <meta property="og:image:alt" content="Henri Poincaré — GEOMETOR" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Sources — Henri Poincaré • GEOMETOR" />
-  <meta name="twitter:description" content="Science and Hypothesis is compiled from Public Domain critical witnesses into a structured Digital Scriptorium Book Codex, preserving canonical section identifiers and faithful primary-source…" />
+  <meta name="twitter:description" content="Science and Hypothesis is compiled deterministically from 294 visually verified archival page scans of the 1905 London Walter Scott edition (scienceandhypoth00poinuoft, University of Toronto…" />
   <meta name="twitter:image" content="https://geometor.github.io/poincare/_static/social/banner.png" />
   <meta name="twitter:image:alt" content="Henri Poincaré — GEOMETOR" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..700;1,400..700&family=Fira+Sans+Condensed:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600;1,700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=ea5fcf70" />
-  <link rel="stylesheet" type="text/css" href="../_static/css/styles.css?v=f413b139" />
+  <link rel="stylesheet" type="text/css" href="../_static/css/styles.css?v=b4642a73" />
   <link rel="stylesheet" type="text/css" href="../_static/graphviz.css?v=4ae1632d" />
   <link rel="stylesheet" type="text/css" href="../_static/css/geometor-svg.css?v=3b7c6bb1" />
   <link rel="stylesheet" href="../_static/css/print.css" type="text/css" media="print" />
@@ -70,12 +70,6 @@
           <a href="../concordance/index.html"  >Concordance</a>
         </li>
         <li>
-          <a href="../science_and_hypothesis/concordance.html"  >Concordance</a>
-        </li>
-        <li>
-          <a href="../science_and_hypothesis/glossary.html"  >Glossary</a>
-        </li>
-        <li>
           <a href="../about/index.html"  >About</a>
         </li>
         <li>
@@ -108,12 +102,12 @@
         <section class="level-1" id="sources">
         <span id="id1"></span><h1>Sources<a class="headerlink" href="#sources" title="Link to this heading">¶</a></h1>
         <p class="rubric">Primary Witnesses, Semantic Assembly &amp; Graphics Provenance</p>
-        <p><em>Science and Hypothesis</em> is compiled from Public Domain critical witnesses into a structured Digital Scriptorium Book Codex, preserving canonical section identifiers and faithful primary-source text.</p>
+        <p><em>Science and Hypothesis</em> is compiled deterministically from 294 visually verified archival page scans of the 1905 London Walter Scott edition (<cite>scienceandhypoth00poinuoft</cite>, University of Toronto Library copy) collated with the 1902 Flammarion French edition into a complete four-part Digital Scriptorium Book Codex (Prefaces + Parts I–IV, Chapters I–XIII).</p>
         <section class="level-2" id="semantic-assembly-graphics">
         <h2>Semantic Assembly &amp; Graphics<a class="headerlink" href="#semantic-assembly-graphics" title="Link to this heading">¶</a></h2>
         <ul class="simple">
-        <li><p><strong>Parallel Track Assembly</strong> — Primary witness texts and English translations are organized into folder-per-unit codex nodes (EN · FR · Summary · Notes) via <code class="docutils literal notranslate"><span class="pre">photon-platform/publish</span></code>, keeping primary translations separate from summaries and notes.</p></li>
-        <li><p><strong>Structured Semantic Apparatus</strong> — Prose tracks carry cross-corpus links to definitions, people, primary-source citations, and symbolic modeling studies.</p></li>
+        <li><p><strong>Source-First Folio Assembly (`publish assemble`)</strong> — Every chapter of <code class="docutils literal notranslate"><span class="pre">docsrc/science_and_hypothesis/</span></code> compiles deterministically via <code class="docutils literal notranslate"><span class="pre">geometor.poincare.assemble</span></code> from <code class="docutils literal notranslate"><span class="pre">resources/science_and_hypothesis/</span></code> (<code class="docutils literal notranslate"><span class="pre">folios/0002..0295.{png,rst,notes.rst,json}</span></code>, <code class="docutils literal notranslate"><span class="pre">structure_map.json</span></code>, <code class="docutils literal notranslate"><span class="pre">folio_map.json</span></code>, <code class="docutils literal notranslate"><span class="pre">fr/</span></code>, <code class="docutils literal notranslate"><span class="pre">summaries/</span></code>, and <code class="docutils literal notranslate"><span class="pre">notes/</span></code>), healing cross-folio hyphenations and sentence breaks while emitting footer-only 4-digit <code class="docutils literal notranslate"><span class="pre">:folios:</span></code> badges and GitHub/Internet Archive provenance tables in <code class="docutils literal notranslate"><span class="pre">notes.rst</span></code>.</p></li>
+        <li><p><strong>Parallel Track Assembly &amp; Interactive SVGs</strong> — Synchronized folder-per-unit codex tracks (English · French 1902 · Summary · Notes) pair verbatim primary witnesses with eight exact-model <code class="docutils literal notranslate"><span class="pre">.euclid-graphic</span></code> SVGs (<code class="docutils literal notranslate"><span class="pre">geometor.poincare.disk</span></code>) carrying 155 interactive <code class="docutils literal notranslate"><span class="pre">:g:</span></code> bindings.</p></li>
         </ul>
         <table class="docutils align-default" id="id2">
         <caption><span class="caption-text">Edition Assembly Metrics</span><a class="headerlink" href="#id2" title="Link to this table">¶</a></caption>
@@ -139,10 +133,10 @@
         </tr>
         </thead>
         <tbody>
-        <tr class="row-even"><td><p><a class="reference internal" href="../science_and_hypothesis/index.html"><span class="doc">Science and Hypothesis</span></a></p></td>
+        <tr class="row-even"><td><p><a class="reference internal" href="../science_and_hypothesis/index.html" title="Science and Hypothesis: Complete four-part analytical overview of Henri Poincaré’s Science and Hypothesis (1902 / 1905), tracing the ascent from arithmetic recurrence and geometric conventionalism to…"><span class="doc">Science and Hypothesis</span></a></p></td>
         <td><p>1902</p></td>
-        <td><p>—</p></td>
-        <td><p>6</p></td>
+        <td><p>294</p></td>
+        <td><p>15</p></td>
         <td><p>EN · FR · Summary · Notes</p></td>
         <td><p>—</p></td>
         <td><p>—</p></td>
@@ -150,14 +144,17 @@
         </tr>
         </tbody>
         </table>
-        <p><strong>Canonical IDs:</strong> <code class="docutils literal notranslate"><span class="pre">Chapter</span> <span class="pre">I</span></code> … <code class="docutils literal notranslate"><span class="pre">Chapter</span> <span class="pre">V</span></code> (5 units)</p>
-        <p><strong>Apparatus Registry:</strong> <a class="reference internal" href="#"><span class="doc">Sources</span></a> (2) · <a class="reference internal" href="../bibliography/index.html"><span class="doc">Bibliography</span></a> (21) · <a class="reference internal" href="../concordance/index.html"><span class="doc">Concordance</span></a> (1)</p>
+        <p><strong>Folio Breakdown:</strong> 244 body · 23 frontmatter · 24 blank/archive · 3 cover (294 transcribed)</p>
+        <p><strong>Canonical IDs:</strong> <code class="docutils literal notranslate"><span class="pre">Prefaces</span></code> … <code class="docutils literal notranslate"><span class="pre">Chapter</span> <span class="pre">XIII</span></code> (14 units)</p>
+        <p><strong>Apparatus Registry:</strong> <a class="reference internal" href="#"><span class="doc">Sources</span></a> (3) · <a class="reference internal" href="../bibliography/index.html"><span class="doc">Bibliography</span></a> (21) · <a class="reference internal" href="../concordance/index.html"><span class="doc">Concordance</span></a> (1)</p>
         </section>
         <section class="level-2" id="specimen-pages">
         <h2>Specimen Pages<a class="headerlink" href="#specimen-pages" title="Link to this heading">¶</a></h2>
         <ul class="simple">
-        <li><p><a class="reference internal" href="../science_and_hypothesis/part_01/ch_01/index.html"><span class="doc">Chapter I: On the Nature of Mathematical Reasoning</span></a> — Opening unit of the compiled Book Codex.</p></li>
-        <li><p><a class="reference internal" href="../science_and_hypothesis/part_01/ch_02/index.html"><span class="doc">Chapter II: Mathematical Magnitude and Experiment</span></a> — Synchronized parallel reading unit.</p></li>
+        <li><p><a class="reference internal" href="../science_and_hypothesis/preface/index.html"><span class="doc">Prefaces &amp; Introduction</span></a> — Greenstreet’s Translator’s Note, Larmor’s Cambridge Introduction, and Poincaré’s Author’s Preface (folios <code class="docutils literal notranslate"><span class="pre">0014</span></code>, <code class="docutils literal notranslate"><span class="pre">0016</span></code>–<code class="docutils literal notranslate"><span class="pre">0032</span></code>).</p></li>
+        <li><p><a class="reference internal" href="../science_and_hypothesis/part_01/ch_01/index.html"><span class="doc">Chapter I: On the Nature of Mathematical Reasoning</span></a> — Opening chapter of Part I (<em>Number and Magnitude</em>, folios <code class="docutils literal notranslate"><span class="pre">0034</span></code>–<code class="docutils literal notranslate"><span class="pre">0049</span></code>).</p></li>
+        <li><p><a class="reference internal" href="../science_and_hypothesis/part_02/ch_03/index.html"><span class="doc">Chapter III: Non-Euclidean Geometries</span></a> — Poincaré’s Translation Dictionary and four interactive hyperbolic disk figures (folios <code class="docutils literal notranslate"><span class="pre">0068</span></code>–<code class="docutils literal notranslate"><span class="pre">0083</span></code>).</p></li>
+        <li><p><a class="reference internal" href="../science_and_hypothesis/part_04/ch_13/index.html"><span class="doc">Chapter XIII: Electro-dynamics</span></a> — Concluding chapter of Part IV (<em>Nature</em>), transcribed directly from scans <code class="docutils literal notranslate"><span class="pre">0258</span></code>–<code class="docutils literal notranslate"><span class="pre">0277</span></code>.</p></li>
         </ul>
         </section>
         <section class="level-2" id="apparatus-scope">
@@ -207,6 +204,41 @@
                 </div>
                 <div class="excerpt-tracks collection-directory-links" role="navigation" aria-label="Record links">
                   <a class="excerpt-track-link" href="poincare-1902-flammarion.html">Open &rarr;</a>
+                </div>
+              </div>
+            </section>
+          </div>
+        </article>
+        <article class="card excerpt collection-directory-card"
+                 data-card-id="sources/poincare-1905-greenstreet"
+                 data-card-type="source_record"
+                 data-title="Science and Hypothesis (London: Walter Scott, 1905 — 294 Archival Scans)"
+                 data-death-year=""
+                 data-year="1905"
+                 data-published-at=""
+                 data-kinds=""
+                 data-topics=""
+                 data-languages="English"
+                 data-era="Internet Archive (University of Toronto Library)"
+                 data-search="Science and Hypothesis (London: Walter Scott, 1905 — 294 Archival Scans) Henri Poincaré (trans. W. J. Greenstreet; pref. J. Larmor) 1905 Internet Archive (University of Toronto Library) Primary 294-scan archival witness of the 1905 London Walter Scott first English edition (Internet Archive scienceandhypoth00poinuoft, call number Q 175 P75). English">
+          <div class="content card-inner">
+            <section class="card-main">
+              <header class="card-header">
+                <div class="card-header-text">
+                  <h2 class="card-title"><a href="poincare-1905-greenstreet.html">Science and Hypothesis (London: Walter Scott, 1905 — 294 Archival Scans)</a></h2>
+                </div>
+              </header>
+              <div class="card-meta collection-directory-meta"><span>Henri Poincaré (trans. W. J. Greenstreet; pref. J. Larmor)</span><span class="card-meta-sep" aria-hidden="true">&middot;</span><span>1905</span><span class="card-meta-sep" aria-hidden="true">&middot;</span><span>Internet Archive (University of Toronto Library)</span>
+              </div>
+              <div class="card-body collection-directory-excerpt">
+                <p>Primary 294-scan archival witness of the 1905 London Walter Scott first English edition (Internet Archive scienceandhypoth00poinuoft, call number Q 175 P75).</p>
+              </div>
+              <div class="card-listing-footer">
+                <div class="card-tags collection-directory-tags">
+                  <span class="card-tag collection-directory-tag">English</span>
+                </div>
+                <div class="excerpt-tracks collection-directory-links" role="navigation" aria-label="Record links">
+                  <a class="excerpt-track-link" href="poincare-1905-greenstreet.html">Open &rarr;</a>
                 </div>
               </div>
             </section>
@@ -289,9 +321,13 @@
       <ul>
         <li><a href="../types/book.html">book</a></li>
         <li><a href="../types/book_title.html">book_title</a></li>
+        <li><a href="../types/fr.html">fr</a></li>
+        <li><a href="../types/notes.html">notes</a></li>
         <li><a href="../types/person.html">person</a></li>
         <li><a href="../types/reference.html">reference</a></li>
+        <li><a href="../types/section.html">section</a></li>
         <li><a href="../types/source_record.html">source_record</a></li>
+        <li><a href="../types/summary.html">summary</a></li>
       </ul>
     </aside>
   </div>
@@ -300,6 +336,8 @@
       <ul>
         <li><a href="../usage/index.html"  >Usage</a></li>
         <li><a href="../changelog.html"  >Changelog</a></li>
+        <li><a href="../science_and_hypothesis/concordance.html"  >Concordance</a></li>
+        <li><a href="../science_and_hypothesis/glossary.html"  >Glossary</a></li>
         <li><a href="https://github.com/geometor/poincare" target="_blank" rel="noopener">GitHub</a></li>
         <li><a href="https://github.com/geometor/poincare/issues" target="_blank" rel="noopener">Support</a></li>
       </ul>
@@ -314,13 +352,14 @@
 
   <script src="../_static/jquery.js?v=5d32c60e"></script>
   <script src="../_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
-  <script src="../_static/documentation_options.js?v=fd825880"></script>
+  <script src="../_static/documentation_options.js?v=938c9ccc"></script>
   <script src="../_static/doctools.js?v=fd6eb6e6"></script>
   <script src="../_static/sphinx_highlight.js?v=6ffebe34"></script>
   <script src="../_static/js/collection_controls.js?v=aec22690"></script>
   <script src="../_static/js/collection_directory.js?v=7a037c0e"></script>
   <script src="../_static/js/geometor-stage.js?v=7baf8423"></script>
   <script src="../_static/js/geometor_interactive.js?v=171809dd"></script>
+  <script src="../_static/js/margin_notes.js?v=b3cd3304"></script>
   <script src="../_static/js/book_outline.js?v=aca1ae7c"></script>
   <script src="../_static/js/search_highlight.js"></script>
 

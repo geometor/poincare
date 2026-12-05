@@ -91,7 +91,13 @@ Module Contents
 
 .. py:function:: compile_apparatus_rst(repo_root: pathlib.Path | None = None) -> list[pathlib.Path]
 
-   Compile ``concordance.rst``, ``bibliography.rst``, ``persons.rst``, and ``glossary.rst``.
+   Compile ``concordance.rst`` and ``glossary.rst`` from JSON registries.
+
+   .. note::
+
+      Bibliography and People directories live as record-based collections under
+      ``docsrc/bibliography/`` and ``docsrc/science_and_hypothesis/people/`` and are
+      therefore not overwritten with monolithic single-file pages.
 
    :param repo_root: Optional repository root path.
 

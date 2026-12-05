@@ -1,9 +1,9 @@
 :layout: book
-:canonical_id: Part II
 :order: 2
-:title: Part II: Space
 :breadcrumb_title: Part II
+:title: Part II: Space
 :excerpt: Non-Euclidean geometries, Euclidean circle inversion, the translation dictionary, the heated-disk world, Lie transformation groups, stellar parallax, and geometric conventionalism.
+:canonical_id: Part II
 
 .. _science-and-hypothesis-part-02:
 

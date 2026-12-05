@@ -1,23 +1,22 @@
 :layout: book
-:canonical_id: Chapter V
+:type: summary
 :order: 3
-:title: Chapter V: Experience and Geometry — Summary
+:canonical_id: Chapter V
+:title: Chapter V: Experiment and Geometry — Summary
 :breadcrumb_title: Chapter V Summary
 :tracks: English: index | French: fr | Summary: summary | Notes: notes
+:folio: 0105
+:folios: 0105, 0106, 0107, 0108, 0109, 0110, 0111, 0112, 0113, 0114, 0115, 0116, 0117, 0118, 0119, 0120, 0121
+:excerpt: Stellar parallax holism, impossibility of an isolated test of rectilinearity, the law of relativity, eight-rod contact polyhedra, and ancestral adaptation.
 
 .. _science-and-hypothesis-part-02-ch-05-summary:
 .. _science-and-hypothesis-ch-05-summary:
 .. _science-and-hypothesis-unit-4-summary:
 
-Chapter V: Experience and Geometry — Summary
+Chapter V: Experiment and Geometry — Summary
 ============================================
 
-.. rubric:: Analytical Digest of Chapter V & Epistemological Bridge to Mechanics and Physics
-
-.. contents:: In This Summary
-   :local:
-   :depth: 2
-   :backlinks: none
+.. rubric:: Analytical Digest of Chapter V: Why No Experiment Can Falsify Euclidean Geometry
 
 1. Why No Crucial Experiment Can Decide Between Euclid and Lobachevsky (Ch. V §§ 1–6)
 -------------------------------------------------------------------------------------
@@ -33,10 +32,3 @@ Chapter V: Experience and Geometry — Summary
 
 * **The Eight-Rod Double-Pyramid Contact Experiment (§ 7)**: Even purely topological contact observations between a three-spot plate :math:`\alpha\beta\gamma` and an eight-rod star :math:`OABCDEFGH` only reveal whether *those particular material bodies* move according to the Euclidean or Lobachevskian group—a mechanic inside a heated sphere could fabricate dilatable and non-dilatable pyramids exhibiting *both* groups simultaneously!
 * **Points as Isotropy Subgroups & Ancestral Experience (§ 8)**: A spatial "point" is an equivalence class of bodily attitudes leaving a finger's contact invariant—a three-codimensional subgroup inside :person:`Lie <lie>`'s six-dimensional displacement group. Evolutionary natural selection (*ancestral experience*) proves only that Euclidean conventions were **most advantageous** to the human species, not "true."
-
-3. Continuation Across Mechanics (Chs. VI–VII) & Physics (Ch. IX)
------------------------------------------------------------------
-
-* **Classical Mechanics & Simultaneity (Ch. VI)**: Opening Part III with four famous theses—no absolute space, no absolute time, no direct intuition of distant simultaneity (*La Mesure du Temps*, 1898), and Euclidean geometry as a convention of language—Poincaré shows how generalized inertia (:math:`2\text{nd}`-order ODEs) and :math:`F = ma` elevate empirical regularities into conventions immune to isolated refutation.
-* **Cloud-Covered Earth & *"The Earth Turns"* (Ch. VII)**: Analyzing Foucault's pendulum and Coriolis asymmetries on a perpetually cloud-shrouded planet, Poincaré concludes that *"the earth turns"* means neither more nor less than *"it is vastly simpler to express the laws of mechanics in a rotating Copernican frame"* without reifying Newton's absolute space.
-* **The Scene Changes in Experimental Physics (Ch. IX)**: Against naive Baconian/Carlylean fact-collecting (*"a heap of stones is not a house"*), mathematical physics catalogs nature's library via differential equations and distinguishes **natural background conditions**, **indifferent representational models**, and **genuinely testable physical generalizations**.

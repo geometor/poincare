@@ -1,9 +1,13 @@
 :layout: book
-:canonical_id: Chapter III
+:type: summary
 :order: 1
+:canonical_id: Chapter III
 :title: Chapter III: Non-Euclidean Geometries — Summary
 :breadcrumb_title: Chapter III Summary
 :tracks: English: index | French: fr | Summary: summary | Notes: notes
+:folio: 0068
+:folios: 0068, 0069, 0070, 0071, 0072, 0073, 0074, 0075, 0076, 0077, 0078, 0079, 0080, 0081, 0082, 0083
+:excerpt: Lobachevsky, Bolyai, and Riemann's geometries, Poincaré's Euclidean disk translation dictionary, implicit axioms, the Fourth Geometry, Lie, Hilbert, and geometric conventionalism.
 
 .. _science-and-hypothesis-part-02-ch-03-summary:
 .. _science-and-hypothesis-ch-03-summary:
@@ -13,11 +17,6 @@ Chapter III: Non-Euclidean Geometries — Summary
 ===============================================
 
 .. rubric:: Analytical Digest of Chapter III: Lobachevsky, Riemann, Beltrami & Conventionalism
-
-.. contents:: In This Summary
-   :local:
-   :depth: 2
-   :backlinks: none
 
 1. The Collapse of the Parallel Postulate Chimera
 -------------------------------------------------

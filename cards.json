@@ -542,7 +542,7 @@
       "title": "changelog",
       "url": "https://geometor.github.io/poincare/changelog.html",
       "kicker": "GEOMETOR • poincare",
-      "description": "Rebuilt codex documentation with photon-platform/publish v0.4.6 so every inline .euclid-graphic SVG carries explicit viewBox pixel dimensions, per-diagram scoped <style> rules, and Nocturnal Codex dark/light theme parity.",
+      "description": "Complete 294-Scan Archival Folio Alignment (1905 London Walter Scott Edition): Aligned all 294 archival page scans (0002.png–0295.png, Internet Archive scienceandhypoth00poinuoft, University of Toronto Library copy Q 175 P75) with…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/poincare/_static/medallion.svg",
       "image_alt": "changelog"
@@ -640,6 +640,18 @@
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/poincare/_static/medallion.svg",
       "image_alt": "geometor.poincare.__main__"
+    },
+    "modules/api/geometor/poincare/assemble/index": {
+      "id": "modules/api/geometor/poincare/assemble/index",
+      "docname": "modules/api/geometor/poincare/assemble/index",
+      "type": "article",
+      "title": "geometor.poincare.assemble",
+      "url": "https://geometor.github.io/poincare/modules/api/geometor/poincare/assemble/",
+      "kicker": "GEOMETOR • poincare",
+      "description": "Deterministic source-first Book Codex assembler for Poincaré’s Science and Hypothesis (1902 / 1905).",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/poincare/_static/medallion.svg",
+      "image_alt": "geometor.poincare.assemble"
     },
     "modules/api/geometor/poincare/cli/index": {
       "id": "modules/api/geometor/poincare/cli/index",
@@ -769,8 +781,8 @@
       "url": "https://geometor.github.io/poincare/science_and_hypothesis/",
       "subtitle": "La Science et l’Hypothèse — Henri Poincaré (1902 / English 1905)",
       "kicker": "GEOMETOR • poincare",
-      "hero_kicker": "Primary Edition · 1902 / 1905 · Parts I & II (Chs. I–V) · 4 Tracks",
-      "description": "Poincaré’s foundational treatise on mathematical induction (raisonnement par récurrence), the physical versus mathematical continuum, the Non-Euclidean Translation Dictionary, the heated-disk…",
+      "hero_kicker": "Primary Edition · 1902 / 1905 · Complete 4 Parts (Chs. I–XIII) · 294 Scans",
+      "description": "Poincaré’s foundational four-part treatise on mathematical induction, the continuum, non-Euclidean geometry, classical mechanics, probability, and electrodynamics—assembled directly from 294 archival 1905 scans.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/poincare/_static/medallion.svg",
       "image": "https://geometor.github.io/poincare/_static/figures/fig2_poincare_dictionary_inversion.svg",
@@ -793,11 +805,11 @@
     "science_and_hypothesis/part_01/ch_01/fr": {
       "id": "science_and_hypothesis/part_01/ch_01/fr",
       "docname": "science_and_hypothesis/part_01/ch_01/fr",
-      "type": "section",
+      "type": "fr",
       "title": "Chapitre I : Sur la nature du raisonnement mathématique",
       "url": "https://geometor.github.io/poincare/science_and_hypothesis/part_01/ch_01/fr.html",
       "kicker": "GEOMETOR • poincare",
-      "description": "Introduction ([p. 1–7])",
+      "description": "La possibilité même de la science mathématique semble une contradiction insoluble. Si cette science n’est déductive qu’en apparence, d’où lui vient cette parfaite rigueur que personne ne songe à mettre en doute ? Si, au contraire, toutes…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/poincare/_static/medallion.svg",
       "image_alt": "Chapitre I : Sur la nature du raisonnement mathématique",
@@ -820,8 +832,8 @@
       "title": "Chapter I: On the Nature of Mathematical Reasoning",
       "url": "https://geometor.github.io/poincare/science_and_hypothesis/part_01/ch_01/",
       "kicker": "GEOMETOR • poincare",
-      "description": "Translator’s Note & Sir Joseph Larmor’s Introduction (London, 1905)",
-      "description_source": "fallback",
+      "description": "How complete mathematical induction (reasoning by recurrence) reconciles absolute rigor with genuine creativity as arithmetic’s true synthetic a priori intuition (pp. 1–16).",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/poincare/_static/medallion.svg",
       "image_alt": "Chapter I: On the Nature of Mathematical Reasoning",
       "facets": {
@@ -840,11 +852,11 @@
     "science_and_hypothesis/part_01/ch_01/notes": {
       "id": "science_and_hypothesis/part_01/ch_01/notes",
       "docname": "science_and_hypothesis/part_01/ch_01/notes",
-      "type": "section",
+      "type": "notes",
       "title": "Chapter I: On the Nature of Mathematical Reasoning — Scholarly Notes",
       "url": "https://geometor.github.io/poincare/science_and_hypothesis/part_01/ch_01/notes.html",
       "kicker": "GEOMETOR • poincare",
-      "description": "2. Poincaré’s Synthetic A Priori Recurrence vs. Russell & Hilbert",
+      "description": "Chapter I forms the opening salvo in Poincaré’s two-front foundational debate documented across the GEOMETOR Scriptorium (Concordance PC.01):",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/poincare/_static/medallion.svg",
       "image_alt": "Chapter I: On the Nature of Mathematical Reasoning — Scholarly Notes",
@@ -863,12 +875,12 @@
     "science_and_hypothesis/part_01/ch_01/summary": {
       "id": "science_and_hypothesis/part_01/ch_01/summary",
       "docname": "science_and_hypothesis/part_01/ch_01/summary",
-      "type": "section",
+      "type": "summary",
       "title": "Chapter I: On the Nature of Mathematical Reasoning — Summary",
       "url": "https://geometor.github.io/poincare/science_and_hypothesis/part_01/ch_01/summary.html",
       "kicker": "GEOMETOR • poincare",
-      "description": "1. Architecture of Scientific Hypotheses (Introduction)",
-      "description_source": "fallback",
+      "description": "How complete mathematical induction (reasoning by recurrence) reconciles absolute rigor with genuine creativity as arithmetic’s true synthetic a priori intuition.",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/poincare/_static/medallion.svg",
       "image_alt": "Chapter I: On the Nature of Mathematical Reasoning — Summary",
       "facets": {
@@ -886,11 +898,11 @@
     "science_and_hypothesis/part_01/ch_02/fr": {
       "id": "science_and_hypothesis/part_01/ch_02/fr",
       "docname": "science_and_hypothesis/part_01/ch_02/fr",
-      "type": "section",
+      "type": "fr",
       "title": "Chapitre II : La grandeur mathématique et l’expérience",
       "url": "https://geometor.github.io/poincare/science_and_hypothesis/part_01/ch_02/fr.html",
       "kicker": "GEOMETOR • poincare",
-      "description": "Chapitre II : La grandeur mathématique et l’expérience ([p. 29–48])",
+      "description": "Si l’on veut savoir ce que les mathématiciens entendent par un continu, ce n’est pas à la géométrie qu’il faut le demander. Le géomètre cherche toujours plus ou moins à se représenter les figures qu’il étudie, mais ses représentations ne…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/poincare/_static/medallion.svg",
       "image": "https://geometor.github.io/poincare/_static/figures/fig1_recurrence_continuum_cuts.svg",
@@ -913,8 +925,8 @@
       "title": "Chapter II: Mathematical Magnitude and Experiment",
       "url": "https://geometor.github.io/poincare/science_and_hypothesis/part_01/ch_02/",
       "kicker": "GEOMETOR • poincare",
-      "description": "Part I, Chapter II: Mathematical Magnitude and Experiment",
-      "description_source": "fallback",
+      "description": "From Fechner’s perceptual continuum (A = B, B = C, A < C) to Kronecker/Dedekind cuts, multidimensional continua, and Analysis Situs (pp. 17–34).",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/poincare/_static/medallion.svg",
       "image": "https://geometor.github.io/poincare/_static/figures/fig1_recurrence_continuum_cuts.svg",
       "image_alt": "Dedekind cut at sqrt(2)/2 splitting the rational continuum compared with Fechner's perceptual threshold interval.",
@@ -933,11 +945,11 @@
     "science_and_hypothesis/part_01/ch_02/notes": {
       "id": "science_and_hypothesis/part_01/ch_02/notes",
       "docname": "science_and_hypothesis/part_01/ch_02/notes",
-      "type": "section",
+      "type": "notes",
       "title": "Chapter II: Mathematical Magnitude and Experiment — Scholarly Notes",
       "url": "https://geometor.github.io/poincare/science_and_hypothesis/part_01/ch_02/notes.html",
       "kicker": "GEOMETOR • poincare",
-      "description": "1. Philological Collation: The Kronecker vs. Dedekind Textual Variant",
+      "description": "Collating the 1902 Flammarion French text (Poincaré 1902, pp. 31–40) against Greenstreet’s 1905 English translation (Greenstreet 1905, pp. 19–27) uncovers one of the most instructive textual strata in La Science et l’Hypothèse:",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/poincare/_static/medallion.svg",
       "image": "https://geometor.github.io/poincare/_static/figures/fig1_recurrence_continuum_cuts.svg",
@@ -956,12 +968,12 @@
     "science_and_hypothesis/part_01/ch_02/summary": {
       "id": "science_and_hypothesis/part_01/ch_02/summary",
       "docname": "science_and_hypothesis/part_01/ch_02/summary",
-      "type": "section",
+      "type": "summary",
       "title": "Chapter II: Mathematical Magnitude and Experiment — Summary",
       "url": "https://geometor.github.io/poincare/science_and_hypothesis/part_01/ch_02/summary.html",
       "kicker": "GEOMETOR • poincare",
-      "description": "3. Chapter II: From the Perceptual Continuum to Dedekind Cuts & Analysis Situs",
-      "description_source": "fallback",
+      "description": "From Fechner’s non-transitive perceptual thresholds (A = B, B = C, A < C) to Dedekind cuts, multidimensional continua, and Analysis Situs.",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/poincare/_static/medallion.svg",
       "image": "https://geometor.github.io/poincare/_static/figures/fig1_recurrence_continuum_cuts.svg",
       "image_alt": "Coupure de Dedekind en racine(2)/2 séparant le continu rationnel face au seuil du continu physique de Fechner.",
@@ -992,14 +1004,29 @@
         "science-and-hypothesis-part-01"
       ]
     },
+    "science_and_hypothesis/part_01/summary": {
+      "id": "science_and_hypothesis/part_01/summary",
+      "docname": "science_and_hypothesis/part_01/summary",
+      "type": "summary",
+      "title": "Part I: Number and Magnitude — Summary",
+      "url": "https://geometor.github.io/poincare/science_and_hypothesis/part_01/summary.html",
+      "kicker": "GEOMETOR • poincare",
+      "description": "Summary of Part I (Chapters I–II): synthetic a priori reasoning by recurrence in arithmetic and the construction of the mathematical continuum from perceptual thresholds to Analysis Situs.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/poincare/_static/medallion.svg",
+      "image_alt": "Part I: Number and Magnitude — Summary",
+      "labels": [
+        "science-and-hypothesis-part-01-summary"
+      ]
+    },
     "science_and_hypothesis/part_02/ch_03/fr": {
       "id": "science_and_hypothesis/part_02/ch_03/fr",
       "docname": "science_and_hypothesis/part_02/ch_03/fr",
-      "type": "section",
+      "type": "fr",
       "title": "Chapitre III : Les géométries non euclidiennes",
       "url": "https://geometor.github.io/poincare/science_and_hypothesis/part_02/ch_03/fr.html",
       "kicker": "GEOMETOR • poincare",
-      "description": "Chapitre III : Les géométries non euclidiennes ([p. 49–57])",
+      "description": "Toute conclusion suppose des prémisses ; ces prémisses elles-mêmes ou bien sont évidentes par elles-mêmes et n’ont pas besoin de démonstration, ou bien ne peuvent être établies qu’en s’appuyant sur d’autres propositions, et comme on ne…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/poincare/_static/medallion.svg",
       "image": "https://geometor.github.io/poincare/_static/figures/fig3_lobachevsky_parallels.svg",
@@ -1023,8 +1050,8 @@
       "title": "Chapter III: Non-Euclidean Geometries",
       "url": "https://geometor.github.io/poincare/science_and_hypothesis/part_02/ch_03/",
       "kicker": "GEOMETOR • poincare",
-      "description": "Chapter III: Non-Euclidean Geometries ([p. 35–41])",
-      "description_source": "fallback",
+      "description": "Lobachevsky, Bolyai, and Riemann’s geometries, Poincaré’s Euclidean disk translation dictionary, implicit axioms, the Fourth Geometry, Lie, Hilbert, and geometric conventionalism (pp. 35–50).",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/poincare/_static/medallion.svg",
       "image": "https://geometor.github.io/poincare/_static/figures/fig3_lobachevsky_parallels.svg",
       "image_alt": "Lobachevsky limiting horoparallels and ultraparallels through P relative to base geodesic L_hyp.",
@@ -1044,11 +1071,11 @@
     "science_and_hypothesis/part_02/ch_03/notes": {
       "id": "science_and_hypothesis/part_02/ch_03/notes",
       "docname": "science_and_hypothesis/part_02/ch_03/notes",
-      "type": "section",
+      "type": "notes",
       "title": "Chapter III: Non-Euclidean Geometries — Scholarly Notes",
       "url": "https://geometor.github.io/poincare/science_and_hypothesis/part_02/ch_03/notes.html",
       "kicker": "GEOMETOR • poincare",
-      "description": "1. Circle Inversion & Orthogonal Circles (geometor/casey & geometor/lemoine)",
+      "description": "Poincaré’s Translation Dictionary (Fig. 2, Concordance PC.04) rests synthetically on two classical pillars digitized in the GEOMETOR canon:",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/poincare/_static/medallion.svg",
       "image": "https://geometor.github.io/poincare/_static/figures/fig3_lobachevsky_parallels.svg",
@@ -1068,12 +1095,12 @@
     "science_and_hypothesis/part_02/ch_03/summary": {
       "id": "science_and_hypothesis/part_02/ch_03/summary",
       "docname": "science_and_hypothesis/part_02/ch_03/summary",
-      "type": "section",
+      "type": "summary",
       "title": "Chapter III: Non-Euclidean Geometries — Summary",
       "url": "https://geometor.github.io/poincare/science_and_hypothesis/part_02/ch_03/summary.html",
       "kicker": "GEOMETOR • poincare",
-      "description": "1. The Collapse of the Parallel Postulate Chimera",
-      "description_source": "fallback",
+      "description": "Lobachevsky, Bolyai, and Riemann’s geometries, Poincaré’s Euclidean disk translation dictionary, implicit axioms, the Fourth Geometry, Lie, Hilbert, and geometric conventionalism.",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/poincare/_static/medallion.svg",
       "image": "https://geometor.github.io/poincare/_static/figures/fig3_lobachevsky_parallels.svg",
       "image_alt": "Parallèles limites et ultraparallèles de Lobatchefsky passant par P relativement à la droite L_hyp.",
@@ -1092,11 +1119,11 @@
     "science_and_hypothesis/part_02/ch_04/fr": {
       "id": "science_and_hypothesis/part_02/ch_04/fr",
       "docname": "science_and_hypothesis/part_02/ch_04/fr",
-      "type": "section",
+      "type": "fr",
       "title": "Chapitre IV : L’espace et la géométrie",
       "url": "https://geometor.github.io/poincare/science_and_hypothesis/part_02/ch_04/fr.html",
       "kicker": "GEOMETOR • poincare",
-      "description": "Chapitre IV : L’Espace de la Géométrie — Espaces visuel, tactile et moteur ([p. 68–83])",
+      "description": "Commençons par un petit paradoxe.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/poincare/_static/medallion.svg",
       "image": "https://geometor.github.io/poincare/_static/figures/fig6_heated_disk_refraction.svg",
@@ -1120,8 +1147,8 @@
       "title": "Chapter IV: Space and Geometry",
       "url": "https://geometor.github.io/poincare/science_and_hypothesis/part_02/ch_04/",
       "kicker": "GEOMETOR • poincare",
-      "description": "Chapter IV: Space and Geometry — Perceptual Space & Displacements ([p. 51–64])",
-      "description_source": "fallback",
+      "description": "Visual, tactile, and motor space vs. geometrical space, voluntarily compensated displacements of rigid solids, Poincaré’s heated-disk world, and transformation groups (pp. 51–71).",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/poincare/_static/medallion.svg",
       "image": "https://geometor.github.io/poincare/_static/figures/fig6_heated_disk_refraction.svg",
       "image_alt": "Poincaré's Heated-Disk thought experiment with concentric isothermals and circular refracted light rays orthogonal to the boundary.",
@@ -1141,11 +1168,11 @@
     "science_and_hypothesis/part_02/ch_04/notes": {
       "id": "science_and_hypothesis/part_02/ch_04/notes",
       "docname": "science_and_hypothesis/part_02/ch_04/notes",
-      "type": "section",
+      "type": "notes",
       "title": "Chapter IV: Space and Geometry — Scholarly Notes",
       "url": "https://geometor.github.io/poincare/science_and_hypothesis/part_02/ch_04/notes.html",
       "kicker": "GEOMETOR • poincare",
-      "description": "1. Fermat’s Principle in the Heated Disk (n \\propto (R^2 - r^2)^{-1})",
+      "description": "In Chapter IV (FR pp. 84–87 / EN pp. 65–68; Fig. 6, Concordance PC.09), Poincaré endows the open disk r < R (normalized to R = 1) with two coupled physical laws:",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/poincare/_static/medallion.svg",
       "image": "https://geometor.github.io/poincare/_static/figures/fig6_heated_disk_refraction.svg",
@@ -1165,12 +1192,12 @@
     "science_and_hypothesis/part_02/ch_04/summary": {
       "id": "science_and_hypothesis/part_02/ch_04/summary",
       "docname": "science_and_hypothesis/part_02/ch_04/summary",
-      "type": "section",
+      "type": "summary",
       "title": "Chapter IV: Space and Geometry — Summary",
       "url": "https://geometor.github.io/poincare/science_and_hypothesis/part_02/ch_04/summary.html",
       "kicker": "GEOMETOR • poincare",
-      "description": "1. Geometrical Space vs. Representative Space",
-      "description_source": "fallback",
+      "description": "Visual, tactile, and motor space vs. geometrical space, voluntarily compensated displacements of rigid solids, Poincaré’s heated-disk world, and transformation groups.",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/poincare/_static/medallion.svg",
       "image": "https://geometor.github.io/poincare/_static/figures/fig6_heated_disk_refraction.svg",
       "image_alt": "Le disque chauffé de Poincaré avec courbes isothermes concentriques et rayons lumineux circulaires orthogonaux à l'horizon.",
@@ -1189,11 +1216,11 @@
     "science_and_hypothesis/part_02/ch_05/fr": {
       "id": "science_and_hypothesis/part_02/ch_05/fr",
       "docname": "science_and_hypothesis/part_02/ch_05/fr",
-      "type": "section",
+      "type": "fr",
       "title": "Chapitre V : L’expérience et la géométrie",
       "url": "https://geometor.github.io/poincare/science_and_hypothesis/part_02/ch_05/fr.html",
       "kicker": "GEOMETOR • poincare",
-      "description": "Deuxième Partie, Chapitre V : L’Expérience et la Géométrie ([p. 92–105])",
+      "description": "1. Dans les lignes qui précèdent, j’ai déjà à diverses reprises cherché à montrer que les principes de la géométrie ne sont pas des faits expérimentaux et qu’en particulier le postulatum d’Euclide ne saurait être démontré par l’expérience.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/poincare/_static/medallion.svg",
       "image": "https://geometor.github.io/poincare/_static/figures/fig8_stellar_parallax_conventionalism.svg",
@@ -1214,11 +1241,11 @@
       "id": "science_and_hypothesis/part_02/ch_05/index",
       "docname": "science_and_hypothesis/part_02/ch_05/index",
       "type": "section",
-      "title": "Chapter V: Experience and Geometry",
+      "title": "Chapter V: Experiment and Geometry",
       "url": "https://geometor.github.io/poincare/science_and_hypothesis/part_02/ch_05/",
       "kicker": "GEOMETOR • poincare",
-      "description": "Part II, Chapter V: Experiment and Geometry ([p. 72–84])",
-      "description_source": "fallback",
+      "description": "Stellar parallax holism, impossibility of an isolated criterion of rectilinearity, the law of relativity, eight-rod contact polyhedra, and ancestral adaptation (pp. 72–88).",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/poincare/_static/medallion.svg",
       "image": "https://geometor.github.io/poincare/_static/figures/fig8_stellar_parallax_conventionalism.svg",
       "image_alt": "Stellar parallax triangle S1 S2 S3 comparing Lobachevskian geodesics against Euclidean chords with refracted light rays.",
@@ -1238,11 +1265,11 @@
     "science_and_hypothesis/part_02/ch_05/notes": {
       "id": "science_and_hypothesis/part_02/ch_05/notes",
       "docname": "science_and_hypothesis/part_02/ch_05/notes",
-      "type": "section",
-      "title": "Chapter V: Experience and Geometry — Scholarly Notes",
+      "type": "notes",
+      "title": "Chapter V: Experiment and Geometry — Scholarly Notes",
       "url": "https://geometor.github.io/poincare/science_and_hypothesis/part_02/ch_05/notes.html",
       "kicker": "GEOMETOR • poincare",
-      "description": "1. Exact Algebraic Model of Stellar Parallax Conventionalism (Fig. 8)",
+      "description": "Chapter V § 3 (FR p. 93 / EN pp. 72–73; Concordance PC.11) anticipates what twentieth-century philosophy of science termed confirmational holism: astronomical triangulation never tests pure geometry G alone, only the conjunction (G \\wedge…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/poincare/_static/medallion.svg",
       "image": "https://geometor.github.io/poincare/_static/figures/fig8_stellar_parallax_conventionalism.svg",
@@ -1262,12 +1289,12 @@
     "science_and_hypothesis/part_02/ch_05/summary": {
       "id": "science_and_hypothesis/part_02/ch_05/summary",
       "docname": "science_and_hypothesis/part_02/ch_05/summary",
-      "type": "section",
-      "title": "Chapter V: Experience and Geometry — Summary",
+      "type": "summary",
+      "title": "Chapter V: Experiment and Geometry — Summary",
       "url": "https://geometor.github.io/poincare/science_and_hypothesis/part_02/ch_05/summary.html",
       "kicker": "GEOMETOR • poincare",
-      "description": "1. Why No Crucial Experiment Can Decide Between Euclid and Lobachevsky (Ch. V §§ 1–6)",
-      "description_source": "fallback",
+      "description": "Stellar parallax holism, impossibility of an isolated test of rectilinearity, the law of relativity, eight-rod contact polyhedra, and ancestral adaptation.",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/poincare/_static/medallion.svg",
       "image": "https://geometor.github.io/poincare/_static/figures/fig8_stellar_parallax_conventionalism.svg",
       "image_alt": "Triangle de parallaxe stellaire S1 S2 S3 comparant géodésiques lobatchefskiennes et rayons courbes dans l'espace euclidien.",
@@ -1297,6 +1324,668 @@
       "image_alt": "Parallèles limites et ultraparallèles de Lobatchefsky passant par P relativement à la droite L_hyp.",
       "labels": [
         "science-and-hypothesis-part-02"
+      ]
+    },
+    "science_and_hypothesis/part_02/summary": {
+      "id": "science_and_hypothesis/part_02/summary",
+      "docname": "science_and_hypothesis/part_02/summary",
+      "type": "summary",
+      "title": "Part II: Space — Summary",
+      "url": "https://geometor.github.io/poincare/science_and_hypothesis/part_02/summary.html",
+      "kicker": "GEOMETOR • poincare",
+      "description": "Summary of Part II (Chapters III–V): non-Euclidean geometries, the conformal disk translation dictionary, perceptual vs. group-theoretic space, the heated-disk world, and geometric conventionalism.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/poincare/_static/medallion.svg",
+      "image_alt": "Part II: Space — Summary",
+      "labels": [
+        "science-and-hypothesis-part-02-summary"
+      ]
+    },
+    "science_and_hypothesis/part_03/ch_06/fr": {
+      "id": "science_and_hypothesis/part_03/ch_06/fr",
+      "docname": "science_and_hypothesis/part_03/ch_06/fr",
+      "type": "fr",
+      "title": "Chapitre VI : La mécanique classique",
+      "url": "https://geometor.github.io/poincare/science_and_hypothesis/part_03/ch_06/fr.html",
+      "kicker": "GEOMETOR • poincare",
+      "description": "Les Anglais enseignent la mécanique comme une science expérimentale ; sur le continent, on l’expose toujours plus ou moins comme une science déductive et à priori. Ce sont les Anglais qui ont raison, cela va sans dire ; mais comment…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/poincare/_static/medallion.svg",
+      "image_alt": "Chapitre VI : La mécanique classique",
+      "facets": {
+        "languages": [
+          "English",
+          "French"
+        ]
+      },
+      "labels": [
+        "science-and-hypothesis-part-03-ch-06-fr",
+        "science-and-hypothesis-ch-06-fr"
+      ]
+    },
+    "science_and_hypothesis/part_03/ch_06/index": {
+      "id": "science_and_hypothesis/part_03/ch_06/index",
+      "docname": "science_and_hypothesis/part_03/ch_06/index",
+      "type": "section",
+      "title": "Chapter VI: The Classical Mechanics",
+      "url": "https://geometor.github.io/poincare/science_and_hypothesis/part_03/ch_06/",
+      "kicker": "GEOMETOR • poincare",
+      "description": "Denial of absolute space, time, and simultaneity; generalized inertia; Kirchhoff’s conventional definitions of force and mass; and Andrade’s anthropomorphic Thread School (pp. 89–110).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/poincare/_static/medallion.svg",
+      "image_alt": "Chapter VI: The Classical Mechanics",
+      "facets": {
+        "languages": [
+          "English",
+          "French"
+        ]
+      },
+      "labels": [
+        "science-and-hypothesis-part-03-ch-06",
+        "science-and-hypothesis-ch-06",
+        "science-and-hypothesis-ch-06-en"
+      ]
+    },
+    "science_and_hypothesis/part_03/ch_06/notes": {
+      "id": "science_and_hypothesis/part_03/ch_06/notes",
+      "docname": "science_and_hypothesis/part_03/ch_06/notes",
+      "type": "notes",
+      "title": "Chapter VI: The Classical Mechanics — Scholarly Notes",
+      "url": "https://geometor.github.io/poincare/science_and_hypothesis/part_03/ch_06/notes.html",
+      "kicker": "GEOMETOR • poincare",
+      "description": "Chapter VI’s four opening theses on p. 90 (folio 0123) represent one of the decisive conceptual landmarks on the road to twentieth-century physics. Footnote 1 cites Poincaré’s January 1898 essay La Mesure du Temps (Revue de Métaphysique…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/poincare/_static/medallion.svg",
+      "image_alt": "Chapter VI: The Classical Mechanics — Scholarly Notes",
+      "facets": {
+        "languages": [
+          "English",
+          "French"
+        ]
+      },
+      "labels": [
+        "science-and-hypothesis-part-03-ch-06-notes",
+        "science-and-hypothesis-ch-06-notes"
+      ]
+    },
+    "science_and_hypothesis/part_03/ch_06/summary": {
+      "id": "science_and_hypothesis/part_03/ch_06/summary",
+      "docname": "science_and_hypothesis/part_03/ch_06/summary",
+      "type": "summary",
+      "title": "Chapter VI: The Classical Mechanics — Summary",
+      "url": "https://geometor.github.io/poincare/science_and_hypothesis/part_03/ch_06/summary.html",
+      "kicker": "GEOMETOR • poincare",
+      "description": "Critique of absolute space, time, and simultaneity; generalized inertia; Kirchhoff’s conventional definitions of force and mass; and Andrade’s anthropomorphic Thread School.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/poincare/_static/medallion.svg",
+      "image_alt": "Chapter VI: The Classical Mechanics — Summary",
+      "facets": {
+        "languages": [
+          "English",
+          "French"
+        ]
+      },
+      "labels": [
+        "science-and-hypothesis-part-03-ch-06-summary",
+        "science-and-hypothesis-ch-06-summary"
+      ]
+    },
+    "science_and_hypothesis/part_03/ch_07/fr": {
+      "id": "science_and_hypothesis/part_03/ch_07/fr",
+      "docname": "science_and_hypothesis/part_03/ch_07/fr",
+      "type": "fr",
+      "title": "Chapitre VII : Le mouvement relatif et le mouvement absolu",
+      "url": "https://geometor.github.io/poincare/science_and_hypothesis/part_03/ch_07/fr.html",
+      "kicker": "GEOMETOR • poincare",
+      "description": "Le principe du mouvement relatif. — On a quelquefois cherché à rattacher la loi de l’accélération à un principe plus général. Le mouvement d’un système quelconque doit obéir aux mêmes lois, qu’on le rapporte à des axes fixes, ou à des…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/poincare/_static/medallion.svg",
+      "image_alt": "Chapitre VII : Le mouvement relatif et le mouvement absolu",
+      "facets": {
+        "languages": [
+          "English",
+          "French"
+        ]
+      },
+      "labels": [
+        "science-and-hypothesis-part-03-ch-07-fr",
+        "science-and-hypothesis-ch-07-fr"
+      ]
+    },
+    "science_and_hypothesis/part_03/ch_07/index": {
+      "id": "science_and_hypothesis/part_03/ch_07/index",
+      "docname": "science_and_hypothesis/part_03/ch_07/index",
+      "type": "section",
+      "title": "Chapter VII: Relative and Absolute Motion",
+      "url": "https://geometor.github.io/poincare/science_and_hypothesis/part_03/ch_07/",
+      "kicker": "GEOMETOR • poincare",
+      "description": "Galilean relativity, Newton’s absolute-space argument, Foucault’s pendulum on a cloud-covered Earth, and Copernican simplicity (pp. 111–122).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/poincare/_static/medallion.svg",
+      "image_alt": "Chapter VII: Relative and Absolute Motion",
+      "facets": {
+        "languages": [
+          "English",
+          "French"
+        ]
+      },
+      "labels": [
+        "science-and-hypothesis-part-03-ch-07",
+        "science-and-hypothesis-ch-07",
+        "science-and-hypothesis-ch-07-en"
+      ]
+    },
+    "science_and_hypothesis/part_03/ch_07/notes": {
+      "id": "science_and_hypothesis/part_03/ch_07/notes",
+      "docname": "science_and_hypothesis/part_03/ch_07/notes",
+      "type": "notes",
+      "title": "Chapter VII: Relative and Absolute Motion — Scholarly Notes",
+      "url": "https://geometor.github.io/poincare/science_and_hypothesis/part_03/ch_07/notes.html",
+      "kicker": "GEOMETOR • poincare",
+      "description": "Chapter VII (pp. 111–122 / FR pp. 135–147) directly addresses Isaac Newton’s Principia scholium on absolute rotation (the rotating bucket and globes) alongside Ernst Mach’s relational critique. Poincaré’s famous dictum on p. 117 (folio…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/poincare/_static/medallion.svg",
+      "image_alt": "Chapter VII: Relative and Absolute Motion — Scholarly Notes",
+      "facets": {
+        "languages": [
+          "English",
+          "French"
+        ]
+      },
+      "labels": [
+        "science-and-hypothesis-part-03-ch-07-notes",
+        "science-and-hypothesis-ch-07-notes"
+      ]
+    },
+    "science_and_hypothesis/part_03/ch_07/summary": {
+      "id": "science_and_hypothesis/part_03/ch_07/summary",
+      "docname": "science_and_hypothesis/part_03/ch_07/summary",
+      "type": "summary",
+      "title": "Chapter VII: Relative and Absolute Motion — Summary",
+      "url": "https://geometor.github.io/poincare/science_and_hypothesis/part_03/ch_07/summary.html",
+      "kicker": "GEOMETOR • poincare",
+      "description": "Galilean relativity, Newton’s absolute-space argument, Foucault’s pendulum on a perpetually cloud-covered planet, and why ‘the earth turns’ means Copernican simplicity.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/poincare/_static/medallion.svg",
+      "image_alt": "Chapter VII: Relative and Absolute Motion — Summary",
+      "facets": {
+        "languages": [
+          "English",
+          "French"
+        ]
+      },
+      "labels": [
+        "science-and-hypothesis-part-03-ch-07-summary",
+        "science-and-hypothesis-ch-07-summary"
+      ]
+    },
+    "science_and_hypothesis/part_03/ch_08/index": {
+      "id": "science_and_hypothesis/part_03/ch_08/index",
+      "docname": "science_and_hypothesis/part_03/ch_08/index",
+      "type": "section",
+      "title": "Chapter VIII: Energy and Thermo-dynamics",
+      "url": "https://geometor.github.io/poincare/science_and_hypothesis/part_03/ch_08/",
+      "kicker": "GEOMETOR • poincare",
+      "description": "Helmholtzian energetics, Hamilton’s least-action principle, Mayer’s conservation law, Clausius’s entropy inequality, and General Conclusions on Part III (pp. 123–139).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/poincare/_static/medallion.svg",
+      "image_alt": "Chapter VIII: Energy and Thermo-dynamics",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      },
+      "labels": [
+        "science-and-hypothesis-part-03-ch-08",
+        "science-and-hypothesis-ch-08",
+        "science-and-hypothesis-ch-08-en"
+      ]
+    },
+    "science_and_hypothesis/part_03/ch_08/notes": {
+      "id": "science_and_hypothesis/part_03/ch_08/notes",
+      "docname": "science_and_hypothesis/part_03/ch_08/notes",
+      "type": "notes",
+      "title": "Chapter VIII: Energy and Thermo-dynamics — Scholarly Notes",
+      "url": "https://geometor.github.io/poincare/science_and_hypothesis/part_03/ch_08/notes.html",
+      "kicker": "GEOMETOR • poincare",
+      "description": "Chapter VIII (pp. 123–139, folios 0156–0172) is absent from the partial English Wikisource witness and was transcribed 100% page-by-page via direct multimodal scan vision from the 1905 London Walter Scott scans (0156.png–0172.png). As…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/poincare/_static/medallion.svg",
+      "image_alt": "Chapter VIII: Energy and Thermo-dynamics — Scholarly Notes",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      },
+      "labels": [
+        "science-and-hypothesis-part-03-ch-08-notes",
+        "science-and-hypothesis-ch-08-notes"
+      ]
+    },
+    "science_and_hypothesis/part_03/ch_08/summary": {
+      "id": "science_and_hypothesis/part_03/ch_08/summary",
+      "docname": "science_and_hypothesis/part_03/ch_08/summary",
+      "type": "summary",
+      "title": "Chapter VIII: Energy and Thermo-dynamics — Summary",
+      "url": "https://geometor.github.io/poincare/science_and_hypothesis/part_03/ch_08/summary.html",
+      "kicker": "GEOMETOR • poincare",
+      "description": "Helmholtzian energetics, Hamilton’s least-action principle, Mayer’s conservation law vs. Clausius’s entropy inequality, and Poincaré’s General Conclusions on Part III.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/poincare/_static/medallion.svg",
+      "image_alt": "Chapter VIII: Energy and Thermo-dynamics — Summary",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      },
+      "labels": [
+        "science-and-hypothesis-part-03-ch-08-summary",
+        "science-and-hypothesis-ch-08-summary"
+      ]
+    },
+    "science_and_hypothesis/part_03/index": {
+      "id": "science_and_hypothesis/part_03/index",
+      "docname": "science_and_hypothesis/part_03/index",
+      "type": "section",
+      "title": "Part III: Force",
+      "url": "https://geometor.github.io/poincare/science_and_hypothesis/part_03/",
+      "kicker": "GEOMETOR • poincare",
+      "description": "Classical mechanics, relativity of space and time, Kirchhoff’s force-and-mass conventions, Newton’s rotating-Earth argument, Helmholtzian energetics, and thermodynamics.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/poincare/_static/medallion.svg",
+      "image_alt": "Part III: Force",
+      "labels": [
+        "science-and-hypothesis-part-03"
+      ]
+    },
+    "science_and_hypothesis/part_03/summary": {
+      "id": "science_and_hypothesis/part_03/summary",
+      "docname": "science_and_hypothesis/part_03/summary",
+      "type": "summary",
+      "title": "Part III: Force — Summary",
+      "url": "https://geometor.github.io/poincare/science_and_hypothesis/part_03/summary.html",
+      "kicker": "GEOMETOR • poincare",
+      "description": "Summary of Part III (Chapters VI–VIII): classical mechanics, relativity of motion and rotation, energetics, thermodynamics, and the dual empirical-conventional status of mechanical principles.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/poincare/_static/medallion.svg",
+      "image_alt": "Part III: Force — Summary",
+      "labels": [
+        "science-and-hypothesis-part-03-summary"
+      ]
+    },
+    "science_and_hypothesis/part_04/ch_09/fr": {
+      "id": "science_and_hypothesis/part_04/ch_09/fr",
+      "docname": "science_and_hypothesis/part_04/ch_09/fr",
+      "type": "fr",
+      "title": "Chapitre IX : Les hypothèses en physique",
+      "url": "https://geometor.github.io/poincare/science_and_hypothesis/part_04/ch_09/fr.html",
+      "kicker": "GEOMETOR • poincare",
+      "description": "Rôle de l’expérience et de la généralisation. — L’expérience est la source unique de la vérité : elle seule peut nous apprendre quelque chose de nouveau ; elle seule peut nous donner la certitude. Voilà deux points que nul ne peut…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/poincare/_static/medallion.svg",
+      "image_alt": "Chapitre IX : Les hypothèses en physique",
+      "facets": {
+        "languages": [
+          "English",
+          "French"
+        ]
+      },
+      "labels": [
+        "science-and-hypothesis-part-04-ch-09-fr",
+        "science-and-hypothesis-ch-09-fr"
+      ]
+    },
+    "science_and_hypothesis/part_04/ch_09/index": {
+      "id": "science_and_hypothesis/part_04/ch_09/index",
+      "docname": "science_and_hypothesis/part_04/ch_09/index",
+      "type": "section",
+      "title": "Chapter IX: Hypotheses in Physics",
+      "url": "https://geometor.github.io/poincare/science_and_hypothesis/part_04/ch_09/",
+      "kicker": "GEOMETOR • poincare",
+      "description": "Experiment and generalization (Bacon vs. Carlyle), natural, indifferent, and testable hypotheses, and the origin of mathematical physics in differential equations (pp. 140–159).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/poincare/_static/medallion.svg",
+      "image_alt": "Chapter IX: Hypotheses in Physics",
+      "facets": {
+        "languages": [
+          "English",
+          "French"
+        ]
+      },
+      "labels": [
+        "science-and-hypothesis-part-04-ch-09",
+        "science-and-hypothesis-ch-09",
+        "science-and-hypothesis-ch-09-en"
+      ]
+    },
+    "science_and_hypothesis/part_04/ch_09/notes": {
+      "id": "science_and_hypothesis/part_04/ch_09/notes",
+      "docname": "science_and_hypothesis/part_04/ch_09/notes",
+      "type": "notes",
+      "title": "Chapter IX: Hypotheses in Physics — Scholarly Notes",
+      "url": "https://geometor.github.io/poincare/science_and_hypothesis/part_04/ch_09/notes.html",
+      "kicker": "GEOMETOR • poincare",
+      "description": "Chapter IX (pp. 140–159 / FR pp. 167–188) opens Part IV (Nature), marking the epistemological pivot of Science and Hypothesis from mathematical conventions to testable empirical physics. On p. 141 (folio 0174), Greenstreet supplies…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/poincare/_static/medallion.svg",
+      "image_alt": "Chapter IX: Hypotheses in Physics — Scholarly Notes",
+      "facets": {
+        "languages": [
+          "English",
+          "French"
+        ]
+      },
+      "labels": [
+        "science-and-hypothesis-part-04-ch-09-notes",
+        "science-and-hypothesis-ch-09-notes"
+      ]
+    },
+    "science_and_hypothesis/part_04/ch_09/summary": {
+      "id": "science_and_hypothesis/part_04/ch_09/summary",
+      "docname": "science_and_hypothesis/part_04/ch_09/summary",
+      "type": "summary",
+      "title": "Chapter IX: Hypotheses in Physics — Summary",
+      "url": "https://geometor.github.io/poincare/science_and_hypothesis/part_04/ch_09/summary.html",
+      "kicker": "GEOMETOR • poincare",
+      "description": "Experiment and generalization (Bacon vs. Carlyle), the unity and simplicity of nature, the three classes of physical hypotheses, and the origin of mathematical physics in differential equations.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/poincare/_static/medallion.svg",
+      "image_alt": "Chapter IX: Hypotheses in Physics — Summary",
+      "facets": {
+        "languages": [
+          "English",
+          "French"
+        ]
+      },
+      "labels": [
+        "science-and-hypothesis-part-04-ch-09-summary",
+        "science-and-hypothesis-ch-09-summary"
+      ]
+    },
+    "science_and_hypothesis/part_04/ch_10/index": {
+      "id": "science_and_hypothesis/part_04/ch_10/index",
+      "docname": "science_and_hypothesis/part_04/ch_10/index",
+      "type": "section",
+      "title": "Chapter X: The Theories of Modern Physics",
+      "url": "https://geometor.github.io/poincare/science_and_hypothesis/part_04/ch_10/",
+      "kicker": "GEOMETOR • poincare",
+      "description": "Refutation of the ‘bankruptcy of science’ via structural continuity of differential equations, mechanical vs. principle-based physics, Maxwell’s demon, cathode rays, and X-rays (pp. 160–182).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/poincare/_static/medallion.svg",
+      "image_alt": "Chapter X: The Theories of Modern Physics",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      },
+      "labels": [
+        "science-and-hypothesis-part-04-ch-10",
+        "science-and-hypothesis-ch-10",
+        "science-and-hypothesis-ch-10-en"
+      ]
+    },
+    "science_and_hypothesis/part_04/ch_10/notes": {
+      "id": "science_and_hypothesis/part_04/ch_10/notes",
+      "docname": "science_and_hypothesis/part_04/ch_10/notes",
+      "type": "notes",
+      "title": "Chapter X: The Theories of Modern Physics — Scholarly Notes",
+      "url": "https://geometor.github.io/poincare/science_and_hypothesis/part_04/ch_10/notes.html",
+      "kicker": "GEOMETOR • poincare",
+      "description": "Chapter X (pp. 160–182, folios 0193–0215) was transcribed 100% page-by-page via direct multimodal scan vision from the 1905 London Walter Scott scans (0193.png–0215.png), preserving Greenstreet’s British orthography (generalisation…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/poincare/_static/medallion.svg",
+      "image_alt": "Chapter X: The Theories of Modern Physics — Scholarly Notes",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      },
+      "labels": [
+        "science-and-hypothesis-part-04-ch-10-notes",
+        "science-and-hypothesis-ch-10-notes"
+      ]
+    },
+    "science_and_hypothesis/part_04/ch_10/summary": {
+      "id": "science_and_hypothesis/part_04/ch_10/summary",
+      "docname": "science_and_hypothesis/part_04/ch_10/summary",
+      "type": "summary",
+      "title": "Chapter X: The Theories of Modern Physics — Summary",
+      "url": "https://geometor.github.io/poincare/science_and_hypothesis/part_04/ch_10/summary.html",
+      "kicker": "GEOMETOR • poincare",
+      "description": "Refutation of the ‘bankruptcy of science’ via structural continuity of differential equations, Fresnel vs. Maxwell, mechanical vs. principle-based physics, Maxwell’s demon, and X-rays.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/poincare/_static/medallion.svg",
+      "image_alt": "Chapter X: The Theories of Modern Physics — Summary",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      },
+      "labels": [
+        "science-and-hypothesis-part-04-ch-10-summary",
+        "science-and-hypothesis-ch-10-summary"
+      ]
+    },
+    "science_and_hypothesis/part_04/ch_11/index": {
+      "id": "science_and_hypothesis/part_04/ch_11/index",
+      "docname": "science_and_hypothesis/part_04/ch_11/index",
+      "type": "section",
+      "title": "Chapter XI: The Calculus of Probabilities",
+      "url": "https://geometor.github.io/poincare/science_and_hypothesis/part_04/ch_11/",
+      "kicker": "GEOMETOR • poincare",
+      "description": "Classification of probability problems, Bertrand’s paradox, minor-planet equidistribution and Rouge et Noir, inverse probability of causes, and Gauss’s law of errors (pp. 183–210).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/poincare/_static/medallion.svg",
+      "image_alt": "Chapter XI: The Calculus of Probabilities",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      },
+      "labels": [
+        "science-and-hypothesis-part-04-ch-11",
+        "science-and-hypothesis-ch-11",
+        "science-and-hypothesis-ch-11-en"
+      ]
+    },
+    "science_and_hypothesis/part_04/ch_11/notes": {
+      "id": "science_and_hypothesis/part_04/ch_11/notes",
+      "docname": "science_and_hypothesis/part_04/ch_11/notes",
+      "type": "notes",
+      "title": "Chapter XI: The Calculus of Probabilities — Scholarly Notes",
+      "url": "https://geometor.github.io/poincare/science_and_hypothesis/part_04/ch_11/notes.html",
+      "kicker": "GEOMETOR • poincare",
+      "description": "Chapter XI (pp. 183–210, folios 0216–0243) was transcribed 100% page-by-page via direct multimodal scan vision from the 1905 London Walter Scott scans (0216.png–0243.png). Its mathematical notation—combinatorial dice ratios, trigonometric…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/poincare/_static/medallion.svg",
+      "image_alt": "Chapter XI: The Calculus of Probabilities — Scholarly Notes",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      },
+      "labels": [
+        "science-and-hypothesis-part-04-ch-11-notes",
+        "science-and-hypothesis-ch-11-notes"
+      ]
+    },
+    "science_and_hypothesis/part_04/ch_11/summary": {
+      "id": "science_and_hypothesis/part_04/ch_11/summary",
+      "docname": "science_and_hypothesis/part_04/ch_11/summary",
+      "type": "summary",
+      "title": "Chapter XI: The Calculus of Probabilities — Summary",
+      "url": "https://geometor.github.io/poincare/science_and_hypothesis/part_04/ch_11/summary.html",
+      "kicker": "GEOMETOR • poincare",
+      "description": "Paradoxes of probability, Bertrand’s continuous distributions, equidistribution of minor planets and Rouge et Noir, inverse probability of causes, and Gauss’s law of errors.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/poincare/_static/medallion.svg",
+      "image_alt": "Chapter XI: The Calculus of Probabilities — Summary",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      },
+      "labels": [
+        "science-and-hypothesis-part-04-ch-11-summary",
+        "science-and-hypothesis-ch-11-summary"
+      ]
+    },
+    "science_and_hypothesis/part_04/ch_12/index": {
+      "id": "science_and_hypothesis/part_04/ch_12/index",
+      "docname": "science_and_hypothesis/part_04/ch_12/index",
+      "type": "section",
+      "title": "Chapter XII: Optics and Electricity",
+      "url": "https://geometor.github.io/poincare/science_and_hypothesis/part_04/ch_12/",
+      "kicker": "GEOMETOR • poincare",
+      "description": "Fresnel’s undulation theory, Maxwell’s electromagnetic synthesis of light and electricity, and Poincaré’s theorem on the infinity of mechanical explanations (pp. 211–224).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/poincare/_static/medallion.svg",
+      "image_alt": "Chapter XII: Optics and Electricity",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      },
+      "labels": [
+        "science-and-hypothesis-part-04-ch-12",
+        "science-and-hypothesis-ch-12",
+        "science-and-hypothesis-ch-12-en"
+      ]
+    },
+    "science_and_hypothesis/part_04/ch_12/notes": {
+      "id": "science_and_hypothesis/part_04/ch_12/notes",
+      "docname": "science_and_hypothesis/part_04/ch_12/notes",
+      "type": "notes",
+      "title": "Chapter XII: Optics and Electricity — Scholarly Notes",
+      "url": "https://geometor.github.io/poincare/science_and_hypothesis/part_04/ch_12/notes.html",
+      "kicker": "GEOMETOR • poincare",
+      "description": "Chapter XII (pp. 211–224, folios 0244–0257) was transcribed 100% page-by-page via direct multimodal scan vision from the 1905 London Walter Scott scans (0244.png–0257.png). Footnote 1 on the chapter title (p. 211, folio 0244) documents…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/poincare/_static/medallion.svg",
+      "image_alt": "Chapter XII: Optics and Electricity — Scholarly Notes",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      },
+      "labels": [
+        "science-and-hypothesis-part-04-ch-12-notes",
+        "science-and-hypothesis-ch-12-notes"
+      ]
+    },
+    "science_and_hypothesis/part_04/ch_12/summary": {
+      "id": "science_and_hypothesis/part_04/ch_12/summary",
+      "docname": "science_and_hypothesis/part_04/ch_12/summary",
+      "type": "summary",
+      "title": "Chapter XII: Optics and Electricity — Summary",
+      "url": "https://geometor.github.io/poincare/science_and_hypothesis/part_04/ch_12/summary.html",
+      "kicker": "GEOMETOR • poincare",
+      "description": "Fresnel’s undulation theory of light, Maxwell’s electromagnetic synthesis of optics and electricity, and Poincaré’s theorem on the infinity of possible mechanical explanations.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/poincare/_static/medallion.svg",
+      "image_alt": "Chapter XII: Optics and Electricity — Summary",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      },
+      "labels": [
+        "science-and-hypothesis-part-04-ch-12-summary",
+        "science-and-hypothesis-ch-12-summary"
+      ]
+    },
+    "science_and_hypothesis/part_04/ch_13/index": {
+      "id": "science_and_hypothesis/part_04/ch_13/index",
+      "docname": "science_and_hypothesis/part_04/ch_13/index",
+      "type": "section",
+      "title": "Chapter XIII: Electro-dynamics",
+      "url": "https://geometor.github.io/poincare/science_and_hypothesis/part_04/ch_13/",
+      "kicker": "GEOMETOR • poincare",
+      "description": "Ampère’s hidden closed-current hypotheses, Helmholtz’s general potential, Maxwell’s displacement currents, Rowland’s experiment, Lorentz’s electron theory, and Crémieu’s challenge (pp. 225–244).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/poincare/_static/medallion.svg",
+      "image_alt": "Chapter XIII: Electro-dynamics",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      },
+      "labels": [
+        "science-and-hypothesis-part-04-ch-13",
+        "science-and-hypothesis-ch-13",
+        "science-and-hypothesis-ch-13-en"
+      ]
+    },
+    "science_and_hypothesis/part_04/ch_13/notes": {
+      "id": "science_and_hypothesis/part_04/ch_13/notes",
+      "docname": "science_and_hypothesis/part_04/ch_13/notes",
+      "type": "notes",
+      "title": "Chapter XIII: Electro-dynamics — Scholarly Notes",
+      "url": "https://geometor.github.io/poincare/science_and_hypothesis/part_04/ch_13/notes.html",
+      "kicker": "GEOMETOR • poincare",
+      "description": "Chapter XIII (pp. 225–244, folios 0258–0277) concludes Science and Hypothesis and was transcribed 100% page-by-page via direct multimodal scan vision from the 1905 London Walter Scott scans (0258.png–0277.png), closing with THE END. and…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/poincare/_static/medallion.svg",
+      "image_alt": "Chapter XIII: Electro-dynamics — Scholarly Notes",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      },
+      "labels": [
+        "science-and-hypothesis-part-04-ch-13-notes",
+        "science-and-hypothesis-ch-13-notes"
+      ]
+    },
+    "science_and_hypothesis/part_04/ch_13/summary": {
+      "id": "science_and_hypothesis/part_04/ch_13/summary",
+      "docname": "science_and_hypothesis/part_04/ch_13/summary",
+      "type": "summary",
+      "title": "Chapter XIII: Electro-dynamics — Summary",
+      "url": "https://geometor.github.io/poincare/science_and_hypothesis/part_04/ch_13/summary.html",
+      "kicker": "GEOMETOR • poincare",
+      "description": "From Ampère’s hidden closed-current hypotheses and Helmholtz’s general potential to Maxwell’s displacement currents, Rowland’s convection experiment, Lorentz’s electrons, and Crémieu’s challenge.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/poincare/_static/medallion.svg",
+      "image_alt": "Chapter XIII: Electro-dynamics — Summary",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      },
+      "labels": [
+        "science-and-hypothesis-part-04-ch-13-summary",
+        "science-and-hypothesis-ch-13-summary"
+      ]
+    },
+    "science_and_hypothesis/part_04/index": {
+      "id": "science_and_hypothesis/part_04/index",
+      "docname": "science_and_hypothesis/part_04/index",
+      "type": "section",
+      "title": "Part IV: Nature",
+      "url": "https://geometor.github.io/poincare/science_and_hypothesis/part_04/",
+      "kicker": "GEOMETOR • poincare",
+      "description": "Experimental hypotheses in mathematical physics, structural continuity of physical theories, the calculus of probabilities, Fresnel-to-Maxwell optics, and Ampère-to-Lorentz electrodynamics.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/poincare/_static/medallion.svg",
+      "image_alt": "Part IV: Nature",
+      "labels": [
+        "science-and-hypothesis-part-04"
+      ]
+    },
+    "science_and_hypothesis/part_04/summary": {
+      "id": "science_and_hypothesis/part_04/summary",
+      "docname": "science_and_hypothesis/part_04/summary",
+      "type": "summary",
+      "title": "Part IV: Nature — Summary",
+      "url": "https://geometor.github.io/poincare/science_and_hypothesis/part_04/summary.html",
+      "kicker": "GEOMETOR • poincare",
+      "description": "Summary of Part IV (Chapters IX–XIII): verifiable physical hypotheses, structural continuity of theories, probability and error theory, Fresnel-to-Maxwell optics, and Ampère-to-Lorentz electrodynamics.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/poincare/_static/medallion.svg",
+      "image_alt": "Part IV: Nature — Summary",
+      "labels": [
+        "science-and-hypothesis-part-04-summary"
       ]
     },
     "science_and_hypothesis/people/beltrami": {
@@ -1921,6 +2610,112 @@
         "person-wildberger"
       ]
     },
+    "science_and_hypothesis/preface/fr": {
+      "id": "science_and_hypothesis/preface/fr",
+      "docname": "science_and_hypothesis/preface/fr",
+      "type": "fr",
+      "title": "Introduction (Flammarion, 1902)",
+      "url": "https://geometor.github.io/poincare/science_and_hypothesis/preface/fr.html",
+      "kicker": "GEOMETOR • poincare",
+      "description": "Pour un observateur superficiel, la vérité scientifique est hors des atteintes du doute ; la logique de la science est infaillible et, si les savants se trompent quelquefois, c’est pour en avoir méconnu les règles.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/poincare/_static/medallion.svg",
+      "image_alt": "Introduction (Flammarion, 1902)",
+      "facets": {
+        "languages": [
+          "English",
+          "French"
+        ]
+      },
+      "labels": [
+        "science-and-hypothesis-preface-fr"
+      ]
+    },
+    "science_and_hypothesis/preface/index": {
+      "id": "science_and_hypothesis/preface/index",
+      "docname": "science_and_hypothesis/preface/index",
+      "type": "section",
+      "title": "Prefaces & Introduction",
+      "url": "https://geometor.github.io/poincare/science_and_hypothesis/preface/",
+      "kicker": "GEOMETOR • poincare",
+      "description": "W. J. Greenstreet’s Translator’s Note (p. ix), Sir Joseph Larmor’s Cambridge Introduction (pp. xi–xx), and Henri Poincaré’s Author’s Preface classifying the three kinds of scientific hypotheses (pp. xxi–xxvii).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/poincare/_static/medallion.svg",
+      "image_alt": "Prefaces & Introduction",
+      "facets": {
+        "languages": [
+          "English",
+          "French"
+        ]
+      },
+      "labels": [
+        "science-and-hypothesis-preface",
+        "science-and-hypothesis-preface-en"
+      ]
+    },
+    "science_and_hypothesis/preface/notes": {
+      "id": "science_and_hypothesis/preface/notes",
+      "docname": "science_and_hypothesis/preface/notes",
+      "type": "notes",
+      "title": "Prefaces & Introduction — Scholarly Notes",
+      "url": "https://geometor.github.io/poincare/science_and_hypothesis/preface/notes.html",
+      "kicker": "GEOMETOR • poincare",
+      "description": "The English primary track of this Digital Scriptorium edition is compiled directly from the 294 archival page scans of the first British edition—Science and Hypothesis, translated by William John Greenstreet with an Introduction by Sir…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/poincare/_static/medallion.svg",
+      "image_alt": "Prefaces & Introduction — Scholarly Notes",
+      "facets": {
+        "languages": [
+          "English",
+          "French"
+        ]
+      },
+      "labels": [
+        "science-and-hypothesis-preface-notes"
+      ]
+    },
+    "science_and_hypothesis/preface/summary": {
+      "id": "science_and_hypothesis/preface/summary",
+      "docname": "science_and_hypothesis/preface/summary",
+      "type": "summary",
+      "title": "Prefaces & Introduction — Summary",
+      "url": "https://geometor.github.io/poincare/science_and_hypothesis/preface/summary.html",
+      "kicker": "GEOMETOR • poincare",
+      "description": "Digest of W. J. Greenstreet’s Translator’s Note, Sir Joseph Larmor’s Cambridge Introduction, and Henri Poincaré’s Author’s Preface classifying the three kinds of scientific hypotheses.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/poincare/_static/medallion.svg",
+      "image_alt": "Prefaces & Introduction — Summary",
+      "facets": {
+        "languages": [
+          "English",
+          "French"
+        ]
+      },
+      "labels": [
+        "science-and-hypothesis-preface-summary"
+      ]
+    },
+    "science_and_hypothesis/summary": {
+      "id": "science_and_hypothesis/summary",
+      "docname": "science_and_hypothesis/summary",
+      "type": "summary",
+      "title": "Science and Hypothesis — Summary",
+      "url": "https://geometor.github.io/poincare/science_and_hypothesis/summary.html",
+      "kicker": "GEOMETOR • poincare",
+      "description": "Complete four-part analytical overview of Henri Poincaré’s Science and Hypothesis (1902 / 1905), tracing the ascent from arithmetic recurrence and geometric conventionalism to classical mechanics, thermodynamics, probability, optics, and…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/poincare/_static/medallion.svg",
+      "image_alt": "Science and Hypothesis — Summary",
+      "facets": {
+        "languages": [
+          "English",
+          "French"
+        ]
+      },
+      "labels": [
+        "science-and-hypothesis-summary"
+      ]
+    },
     "science_and_hypothesis/title-fr": {
       "id": "science_and_hypothesis/title-fr",
       "docname": "science_and_hypothesis/title-fr",
@@ -1929,8 +2724,8 @@
       "url": "https://geometor.github.io/poincare/science_and_hypothesis/title-fr.html",
       "subtitle": "Bibliothèque de Philosophie scientifique — Henri Poincaré (Paris, 1902)",
       "kicker": "GEOMETOR • poincare",
-      "description": "« Les axiomes géométriques ne sont donc ni des jugements synthétiques a priori ni des faits expérimentaux. Ce sont des conventions ; notre choix, parmi toutes les conventions possibles, est guidé par des faits expérimentaux ; mais il…",
-      "description_source": "fallback",
+      "description": "Édition numérique bilingue de La Science et l’Hypothèse (Paris, Ernest Flammarion, 1902), alignée avec la traduction anglaise de W. J. Greenstreet (Londres, 1905).",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/poincare/_static/medallion.svg",
       "image_alt": "La Science et l’Hypothèse",
       "facets": {
@@ -1974,7 +2769,7 @@
       "title": "Sources",
       "url": "https://geometor.github.io/poincare/sources/",
       "kicker": "GEOMETOR • poincare",
-      "description": "Science and Hypothesis is compiled from Public Domain critical witnesses into a structured Digital Scriptorium Book Codex, preserving canonical section identifiers and faithful primary-source text.",
+      "description": "Science and Hypothesis is compiled deterministically from 294 visually verified archival page scans of the 1905 London Walter Scott edition (scienceandhypoth00poinuoft, University of Toronto Library copy) collated with the 1902 Flammarion…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/poincare/_static/medallion.svg",
       "image_alt": "Sources",
@@ -2009,6 +2804,34 @@
       },
       "labels": [
         "source-poincare-1902-flammarion"
+      ]
+    },
+    "sources/poincare-1905-greenstreet": {
+      "id": "sources/poincare-1905-greenstreet",
+      "docname": "sources/poincare-1905-greenstreet",
+      "type": "source_record",
+      "title": "Science and Hypothesis (London: Walter Scott, 1905 — 294 Archival Scans)",
+      "url": "https://geometor.github.io/poincare/sources/poincare-1905-greenstreet.html",
+      "kicker": "GEOMETOR • poincare",
+      "description": "Primary 294-scan archival witness of the 1905 London Walter Scott first English edition (Internet Archive scienceandhypoth00poinuoft, call number Q 175 P75).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/poincare/_static/medallion.svg",
+      "image_alt": "Science and Hypothesis (London: Walter Scott, 1905 — 294 Archival Scans)",
+      "facets": {
+        "author": "Henri Poincaré (trans. W. J. Greenstreet; pref. J. Larmor)",
+        "year": "1905",
+        "year_sort": 1905,
+        "year_display": "1905",
+        "era": "Internet Archive (University of Toronto Library)",
+        "languages": [
+          "English"
+        ]
+      },
+      "bib": {
+        "citation_key": "poincare-1905-greenstreet"
+      },
+      "labels": [
+        "source-poincare-1905-greenstreet"
       ]
     },
     "usage/index": {
@@ -2099,6 +2922,7 @@
     "science-and-hypothesis-part-01-ch-02-summary": "science_and_hypothesis/part_01/ch_02/summary",
     "science-and-hypothesis-ch-02-summary": "science_and_hypothesis/part_01/ch_02/summary",
     "science-and-hypothesis-part-01": "science_and_hypothesis/part_01/index",
+    "science-and-hypothesis-part-01-summary": "science_and_hypothesis/part_01/summary",
     "science-and-hypothesis-part-02-ch-03-fr": "science_and_hypothesis/part_02/ch_03/fr",
     "science-and-hypothesis-ch-03-fr": "science_and_hypothesis/part_02/ch_03/fr",
     "science-and-hypothesis-unit-2-fr": "science_and_hypothesis/part_02/ch_03/fr",
@@ -2139,6 +2963,73 @@
     "science-and-hypothesis-ch-05-summary": "science_and_hypothesis/part_02/ch_05/summary",
     "science-and-hypothesis-unit-4-summary": "science_and_hypothesis/part_02/ch_05/summary",
     "science-and-hypothesis-part-02": "science_and_hypothesis/part_02/index",
+    "science-and-hypothesis-part-02-summary": "science_and_hypothesis/part_02/summary",
+    "science-and-hypothesis-part-03-ch-06-fr": "science_and_hypothesis/part_03/ch_06/fr",
+    "science-and-hypothesis-ch-06-fr": "science_and_hypothesis/part_03/ch_06/fr",
+    "science-and-hypothesis-part-03-ch-06": "science_and_hypothesis/part_03/ch_06/index",
+    "science-and-hypothesis-ch-06": "science_and_hypothesis/part_03/ch_06/index",
+    "science-and-hypothesis-ch-06-en": "science_and_hypothesis/part_03/ch_06/index",
+    "science-and-hypothesis-part-03-ch-06-notes": "science_and_hypothesis/part_03/ch_06/notes",
+    "science-and-hypothesis-ch-06-notes": "science_and_hypothesis/part_03/ch_06/notes",
+    "science-and-hypothesis-part-03-ch-06-summary": "science_and_hypothesis/part_03/ch_06/summary",
+    "science-and-hypothesis-ch-06-summary": "science_and_hypothesis/part_03/ch_06/summary",
+    "science-and-hypothesis-part-03-ch-07-fr": "science_and_hypothesis/part_03/ch_07/fr",
+    "science-and-hypothesis-ch-07-fr": "science_and_hypothesis/part_03/ch_07/fr",
+    "science-and-hypothesis-part-03-ch-07": "science_and_hypothesis/part_03/ch_07/index",
+    "science-and-hypothesis-ch-07": "science_and_hypothesis/part_03/ch_07/index",
+    "science-and-hypothesis-ch-07-en": "science_and_hypothesis/part_03/ch_07/index",
+    "science-and-hypothesis-part-03-ch-07-notes": "science_and_hypothesis/part_03/ch_07/notes",
+    "science-and-hypothesis-ch-07-notes": "science_and_hypothesis/part_03/ch_07/notes",
+    "science-and-hypothesis-part-03-ch-07-summary": "science_and_hypothesis/part_03/ch_07/summary",
+    "science-and-hypothesis-ch-07-summary": "science_and_hypothesis/part_03/ch_07/summary",
+    "science-and-hypothesis-part-03-ch-08": "science_and_hypothesis/part_03/ch_08/index",
+    "science-and-hypothesis-ch-08": "science_and_hypothesis/part_03/ch_08/index",
+    "science-and-hypothesis-ch-08-en": "science_and_hypothesis/part_03/ch_08/index",
+    "science-and-hypothesis-part-03-ch-08-notes": "science_and_hypothesis/part_03/ch_08/notes",
+    "science-and-hypothesis-ch-08-notes": "science_and_hypothesis/part_03/ch_08/notes",
+    "science-and-hypothesis-part-03-ch-08-summary": "science_and_hypothesis/part_03/ch_08/summary",
+    "science-and-hypothesis-ch-08-summary": "science_and_hypothesis/part_03/ch_08/summary",
+    "science-and-hypothesis-part-03": "science_and_hypothesis/part_03/index",
+    "science-and-hypothesis-part-03-summary": "science_and_hypothesis/part_03/summary",
+    "science-and-hypothesis-part-04-ch-09-fr": "science_and_hypothesis/part_04/ch_09/fr",
+    "science-and-hypothesis-ch-09-fr": "science_and_hypothesis/part_04/ch_09/fr",
+    "science-and-hypothesis-part-04-ch-09": "science_and_hypothesis/part_04/ch_09/index",
+    "science-and-hypothesis-ch-09": "science_and_hypothesis/part_04/ch_09/index",
+    "science-and-hypothesis-ch-09-en": "science_and_hypothesis/part_04/ch_09/index",
+    "science-and-hypothesis-part-04-ch-09-notes": "science_and_hypothesis/part_04/ch_09/notes",
+    "science-and-hypothesis-ch-09-notes": "science_and_hypothesis/part_04/ch_09/notes",
+    "science-and-hypothesis-part-04-ch-09-summary": "science_and_hypothesis/part_04/ch_09/summary",
+    "science-and-hypothesis-ch-09-summary": "science_and_hypothesis/part_04/ch_09/summary",
+    "science-and-hypothesis-part-04-ch-10": "science_and_hypothesis/part_04/ch_10/index",
+    "science-and-hypothesis-ch-10": "science_and_hypothesis/part_04/ch_10/index",
+    "science-and-hypothesis-ch-10-en": "science_and_hypothesis/part_04/ch_10/index",
+    "science-and-hypothesis-part-04-ch-10-notes": "science_and_hypothesis/part_04/ch_10/notes",
+    "science-and-hypothesis-ch-10-notes": "science_and_hypothesis/part_04/ch_10/notes",
+    "science-and-hypothesis-part-04-ch-10-summary": "science_and_hypothesis/part_04/ch_10/summary",
+    "science-and-hypothesis-ch-10-summary": "science_and_hypothesis/part_04/ch_10/summary",
+    "science-and-hypothesis-part-04-ch-11": "science_and_hypothesis/part_04/ch_11/index",
+    "science-and-hypothesis-ch-11": "science_and_hypothesis/part_04/ch_11/index",
+    "science-and-hypothesis-ch-11-en": "science_and_hypothesis/part_04/ch_11/index",
+    "science-and-hypothesis-part-04-ch-11-notes": "science_and_hypothesis/part_04/ch_11/notes",
+    "science-and-hypothesis-ch-11-notes": "science_and_hypothesis/part_04/ch_11/notes",
+    "science-and-hypothesis-part-04-ch-11-summary": "science_and_hypothesis/part_04/ch_11/summary",
+    "science-and-hypothesis-ch-11-summary": "science_and_hypothesis/part_04/ch_11/summary",
+    "science-and-hypothesis-part-04-ch-12": "science_and_hypothesis/part_04/ch_12/index",
+    "science-and-hypothesis-ch-12": "science_and_hypothesis/part_04/ch_12/index",
+    "science-and-hypothesis-ch-12-en": "science_and_hypothesis/part_04/ch_12/index",
+    "science-and-hypothesis-part-04-ch-12-notes": "science_and_hypothesis/part_04/ch_12/notes",
+    "science-and-hypothesis-ch-12-notes": "science_and_hypothesis/part_04/ch_12/notes",
+    "science-and-hypothesis-part-04-ch-12-summary": "science_and_hypothesis/part_04/ch_12/summary",
+    "science-and-hypothesis-ch-12-summary": "science_and_hypothesis/part_04/ch_12/summary",
+    "science-and-hypothesis-part-04-ch-13": "science_and_hypothesis/part_04/ch_13/index",
+    "science-and-hypothesis-ch-13": "science_and_hypothesis/part_04/ch_13/index",
+    "science-and-hypothesis-ch-13-en": "science_and_hypothesis/part_04/ch_13/index",
+    "science-and-hypothesis-part-04-ch-13-notes": "science_and_hypothesis/part_04/ch_13/notes",
+    "science-and-hypothesis-ch-13-notes": "science_and_hypothesis/part_04/ch_13/notes",
+    "science-and-hypothesis-part-04-ch-13-summary": "science_and_hypothesis/part_04/ch_13/summary",
+    "science-and-hypothesis-ch-13-summary": "science_and_hypothesis/part_04/ch_13/summary",
+    "science-and-hypothesis-part-04": "science_and_hypothesis/part_04/index",
+    "science-and-hypothesis-part-04-summary": "science_and_hypothesis/part_04/summary",
     "person-beltrami": "science_and_hypothesis/people/beltrami",
     "person-bolyai": "science_and_hypothesis/people/bolyai",
     "person-casey": "science_and_hypothesis/people/casey",
@@ -2168,10 +3059,17 @@
     "person-saccheri": "science_and_hypothesis/people/saccheri",
     "person-veronese": "science_and_hypothesis/people/veronese",
     "person-wildberger": "science_and_hypothesis/people/wildberger",
+    "science-and-hypothesis-preface-fr": "science_and_hypothesis/preface/fr",
+    "science-and-hypothesis-preface": "science_and_hypothesis/preface/index",
+    "science-and-hypothesis-preface-en": "science_and_hypothesis/preface/index",
+    "science-and-hypothesis-preface-notes": "science_and_hypothesis/preface/notes",
+    "science-and-hypothesis-preface-summary": "science_and_hypothesis/preface/summary",
+    "science-and-hypothesis-summary": "science_and_hypothesis/summary",
     "science-and-hypothesis-title-fr": "science_and_hypothesis/title-fr",
     "cite-hoenen-1954": "sources/hoenen-1954",
     "sources": "sources/index",
     "source-poincare-1902-flammarion": "sources/poincare-1902-flammarion",
+    "source-poincare-1905-greenstreet": "sources/poincare-1905-greenstreet",
     "usage": "usage/index"
   }
 }

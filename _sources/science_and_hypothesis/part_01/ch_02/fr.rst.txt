@@ -1,9 +1,12 @@
 :layout: book
+:type: fr
 :canonical_id: Chapitre II
 :order: 2
 :title: Chapitre II : La grandeur mathématique et l'expérience
 :breadcrumb_title: Chapitre II
 :tracks: English: index | French: fr | Summary: summary | Notes: notes
+:folio: 0050
+:folios: 0050, 0051, 0052, 0053, 0054, 0055, 0056, 0057, 0058, 0059, 0060, 0061, 0062, 0063, 0064, 0065, 0066, 0067
 
 .. _science-and-hypothesis-part-01-ch-02-fr:
 .. _science-and-hypothesis-ch-02-fr:
@@ -11,12 +14,7 @@
 Chapitre II : La grandeur mathématique et l'expérience
 ======================================================
 
-.. rubric:: Henri Poincaré — *La Science et l'Hypothèse* (Première Partie, Chapitre II, Flammarion 1902)
-
-.. contents:: Dans ce chapitre
-   :local:
-   :depth: 2
-   :backlinks: none
+.. rubric:: Henri Poincaré — *La Science et l'Hypothèse* (Première Partie, Chapitre II, Flammarion 1902, pp. 29–48)
 
 Chapitre II : La grandeur mathématique et l'expérience (``[p. 29–48]``)
 -----------------------------------------------------------------------

@@ -1,9 +1,13 @@
 :layout: book
-:canonical_id: Chapter IV
+:type: summary
 :order: 2
+:canonical_id: Chapter IV
 :title: Chapter IV: Space and Geometry — Summary
 :breadcrumb_title: Chapter IV Summary
 :tracks: English: index | French: fr | Summary: summary | Notes: notes
+:folio: 0084
+:folios: 0084, 0085, 0086, 0087, 0088, 0089, 0090, 0091, 0092, 0093, 0094, 0095, 0096, 0097, 0098, 0099, 0100, 0101, 0102, 0103, 0104
+:excerpt: Visual, tactile, and motor space vs. geometrical space, voluntarily compensated displacements of rigid solids, Poincaré's heated-disk world, and transformation groups.
 
 .. _science-and-hypothesis-part-02-ch-04-summary:
 .. _science-and-hypothesis-ch-04-summary:
@@ -13,11 +17,6 @@ Chapter IV: Space and Geometry — Summary
 ========================================
 
 .. rubric:: Analytical Digest of Chapter IV: Perceptual Space, Compensated Displacements & the Heated Disk
-
-.. contents:: In This Summary
-   :local:
-   :depth: 2
-   :backlinks: none
 
 1. Geometrical Space vs. Representative Space
 ---------------------------------------------

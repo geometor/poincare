@@ -1,9 +1,12 @@
 :layout: book
+:type: fr
 :canonical_id: Chapitre III
 :order: 1
 :title: Chapitre III : Les géométries non euclidiennes
 :breadcrumb_title: Chapitre III
 :tracks: English: index | French: fr | Summary: summary | Notes: notes
+:folio: 0068
+:folios: 0068, 0069, 0070, 0071, 0072, 0073, 0074, 0075, 0076, 0077, 0078, 0079, 0080, 0081, 0082, 0083
 
 .. _science-and-hypothesis-part-02-ch-03-fr:
 .. _science-and-hypothesis-ch-03-fr:
@@ -12,12 +15,7 @@
 Chapitre III : Les géométries non euclidiennes
 ==============================================
 
-.. rubric:: Henri Poincaré — *La Science et l'Hypothèse*, Deuxième Partie (*L'Espace*), Chapitre III
-
-.. contents:: Dans ce chapitre
-   :local:
-   :depth: 2
-   :backlinks: none
+.. rubric:: Henri Poincaré — *La Science et l'Hypothèse* (Deuxième Partie, Chapitre III, Flammarion 1902, pp. 49–67)
 
 Chapitre III : Les géométries non euclidiennes (``[p. 49–57]``)
 ---------------------------------------------------------------

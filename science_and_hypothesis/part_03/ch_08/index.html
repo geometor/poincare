@@ -1,0 +1,590 @@
+
+
+<!DOCTYPE html>
+<html lang="en" data-content_root="../../../">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Chapter VIII: Energy and Thermo-dynamics — Science and Hypothesis • GEOMETOR</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <link rel="canonical" href="https://geometor.github.io/poincare/science_and_hypothesis/part_03/ch_08/" />
+  <meta name="description" content="Helmholtzian energetics, Hamilton’s least-action principle, Mayer’s conservation law, Clausius’s entropy inequality, and General Conclusions on Part III (pp. 123–139)." />
+  <meta property="og:site_name" content="GEOMETOR" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="Chapter VIII: Energy and Thermo-dynamics — Science and Hypothesis • GEOMETOR" />
+  <meta property="og:description" content="Helmholtzian energetics, Hamilton’s least-action principle, Mayer’s conservation law, Clausius’s entropy inequality, and General Conclusions on Part III (pp. 123–139)." />
+  <meta property="og:url" content="https://geometor.github.io/poincare/science_and_hypothesis/part_03/ch_08/" />
+  <meta property="og:image" content="https://geometor.github.io/poincare/_static/social/science_and_hypothesis.png" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:width" content="1280" />
+  <meta property="og:image:height" content="640" />
+  <meta property="og:image:alt" content="Henri Poincaré — GEOMETOR" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Chapter VIII: Energy and Thermo-dynamics — Science and Hypothesis • GEOMETOR" />
+  <meta name="twitter:description" content="Helmholtzian energetics, Hamilton’s least-action principle, Mayer’s conservation law, Clausius’s entropy inequality, and General Conclusions on Part III (pp. 123–139)." />
+  <meta name="twitter:image" content="https://geometor.github.io/poincare/_static/social/science_and_hypothesis.png" />
+  <meta name="twitter:image:alt" content="Henri Poincaré — GEOMETOR" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..700;1,400..700&family=Fira+Sans+Condensed:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600;1,700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" type="text/css" href="../../../_static/pygments.css?v=ea5fcf70" />
+  <link rel="stylesheet" type="text/css" href="../../../_static/css/styles.css?v=b4642a73" />
+  <link rel="stylesheet" type="text/css" href="../../../_static/graphviz.css?v=4ae1632d" />
+  <link rel="stylesheet" type="text/css" href="../../../_static/css/geometor-svg.css?v=3b7c6bb1" />
+  <link rel="stylesheet" href="../../../_static/css/print.css" type="text/css" media="print" />
+  <link rel="icon" href="../../../_static/favicon.ico" />
+</head>
+
+<body class="is-book-page book-theme-classical-serif" data-folio="0156">
+  <header>
+    <div class="logo">
+      <a href="../../../index.html" title="Home">
+        <img src="../../../_static/logo.png" class="logo" alt="GEOMETOR poincare"/>
+        <div class="org-repo">
+          <span class="org">GEOMETOR</span>
+          <span class="sep" aria-hidden="true">&bull;</span>
+          <span class="repo">poincare</span>
+        </div>
+      </a>
+    </div>
+    <nav aria-label="Header">
+      <input type="checkbox" id="nav-Header-toggle" >
+      <label for="nav-Header-toggle" >Header</label>
+      <ul>
+        <li>
+          <a href="../../index.html" class="is-active" aria-selected="true" >Science and Hypothesis</a>
+        </li>
+        <li>
+          <a href="../../people/index.html"  >People</a>
+        </li>
+        <li>
+          <a href="../../../sources/index.html"  >Sources</a>
+        </li>
+        <li>
+          <a href="../../../bibliography/index.html"  >Bibliography</a>
+        </li>
+        <li>
+          <a href="../../../concordance/index.html"  >Concordance</a>
+        </li>
+        <li>
+          <a href="../../../about/index.html"  >About</a>
+        </li>
+        <li>
+          <a href="../../../log/index.html"  >Log</a>
+        </li>
+      </ul>
+    </nav>
+    <div class="motto"></div>
+  </header>
+  <main class="book-main">
+    <article class="book-layout book-reading-pane" data-pagename="science_and_hypothesis/part_03/ch_08/index" data-folio="0156" data-canonical-id="Chapter VIII" data-outline-src="../../outline-data.js" data-outline-url="../../outline.html">
+      <header class="book-header">
+        <div class="book-header-bar">
+          <nav class="book-breadcrumbs" aria-label="Breadcrumb">
+            <a class="book-section-home-link" href="../../index.html">Science and Hypothesis</a>
+            <span class="book-crumb-sep" aria-hidden="true">/</span>
+            <a class="book-crumb-link" href="../index.html">Part III</a>
+            <span class="book-crumb-sep" aria-hidden="true">/</span>
+            <span class="book-crumb-current" aria-current="page">Chapter VIII</span>
+          </nav>
+        </div>
+        <div class="book-header-nav">
+          <div class="book-nav-prev">
+            <a class="book-nav-btn" href="../ch_07/index.html" title="Chapter VII: Relative and Absolute Motion">&larr; <span class="nav-label">Prev</span></a>
+          </div>
+          <div class="book-nav-center">
+            <div class="book-nav-center-row">
+              <nav class="book-tracks-nav" aria-label="Document Tracks">
+                <strong class="book-track-item is-active" aria-current="page">English</strong>
+                <span class="book-track-sep">&middot;</span>
+                <a class="book-track-item" href="summary.html">Summary</a>
+                <span class="book-track-sep">&middot;</span>
+                <a class="book-track-item" href="notes.html">Notes</a>
+              </nav>
+              <span class="book-track-divider" aria-hidden="true">|</span>
+              <a class="book-outline-trigger" href="../../outline.html" data-outline-toggle aria-expanded="false" aria-controls="book-outline-drawer" title="View full book outline">Outline</a>
+            </div>
+          </div>
+          <div class="book-nav-next">
+            <a class="book-nav-btn" href="../../part_04/index.html" title="Part IV: Nature"><span class="nav-label">Next</span> &rarr;</a>
+          </div>
+        </div>
+      </header>
+      <div class="content body book-content folio-book-page" role="main">
+        <section class="level-1" id="chapter-viii-energy-and-thermo-dynamics">
+        <span id="science-and-hypothesis-ch-08-en"></span><span id="science-and-hypothesis-ch-08"></span><span id="science-and-hypothesis-part-03-ch-08"></span><h1>Chapter VIII: Energy and Thermo-dynamics<a class="headerlink" href="#chapter-viii-energy-and-thermo-dynamics" title="Link to this heading">¶</a></h1>
+        <p class="rubric">Henri Poincaré — <em>Science and Hypothesis</em>, Part III (<em>Force</em>), Chapter VIII</p>
+        <p><em>Energetics.</em>—The difficulties raised by the classical mechanics have led certain minds to prefer a new system which they call Energetics. Energetics took its rise in consequence of the discovery of the principle of the conservation of energy. Helmholtz gave it its definite form. We begin by defining two quantities which play a fundamental part in this theory. They are <em>kinetic energy</em>, or <em>vis viva</em>, and <em>potential energy</em>. Every change that the bodies of nature can undergo is regulated by two experimental laws. First, the sum of the kinetic and potential energies is constant. This is the principle of the conservation of energy. Second, if a system of bodies is at <span class="math notranslate nohighlight">\(A\)</span> at the time <span class="math notranslate nohighlight">\(t_0\)</span>, and at <span class="math notranslate nohighlight">\(B\)</span> at the time <span class="math notranslate nohighlight">\(t_1\)</span>, it always passes from the first position to the second by such a path that the <em>mean</em> value of the difference between the two kinds of energy in the interval of time which separates the two epochs <span class="math notranslate nohighlight">\(t_0\)</span> and <span class="math notranslate nohighlight">\(t_1\)</span> is a minimum. This is Hamilton’s principle, and is one of the forms of the principle of least action. The energetic theory has the following advantages over the classical. First, it is less incomplete—that is to say, the
+        principles of the conservation of energy and of Hamilton teach us more
+        than the fundamental principles of the classical theory, and exclude
+        certain motions which do not occur in nature and which would be
+        compatible with the classical theory. Second, it frees us from the
+        hypothesis of atoms, which it was almost impossible to avoid with the
+        classical theory. But in its turn it raises fresh difficulties. The
+        definitions of the two kinds of energy would raise difficulties almost
+        as great as those of force and mass in the first system.
+        However, we can get out of these difficulties more easily, at any rate
+        in the simplest cases. Assume an isolated system formed of a certain
+        number of material points. Assume that these points are acted upon by
+        forces depending only on their relative position and their distances
+        apart, and independent of their velocities. In virtue of the principle
+        of the conservation of energy there must be a function of forces. In
+        this simple case the enunciation of the principle of the conservation of
+        energy is of extreme simplicity. A certain quantity, which may be
+        determined by experiment, must remain constant. This quantity is the sum
+        of two terms. The first depends only on the position of the material
+        points, and is independent of their velocities; the second is
+        proportional to the squares of these velocities. This decomposition can
+        only take place in one way. The first of these terms, which I shall call
+        <span class="math notranslate nohighlight">\(U\)</span>, will be potential energy; the second, which I shall call <span class="math notranslate nohighlight">\(T\)</span>, will be
+        kinetic energy. It is true that if <span class="math notranslate nohighlight">\(T + U\)</span> is constant, so is any
+        function of <span class="math notranslate nohighlight">\(T + U\)</span>, <span class="math notranslate nohighlight">\(\phi(T + U)\)</span>. But this function
+        <span class="math notranslate nohighlight">\(\phi(T + U)\)</span> will not be the sum of two terms, the one
+        independent of the velocities, and the other proportional to the square
+        of the velocities. Among the functions which remain constant there is
+        only one which enjoys this property. It is <span class="math notranslate nohighlight">\(T + U\)</span> (or a linear
+        function of <span class="math notranslate nohighlight">\(T + U\)</span>), it matters not which, since this linear
+        function may always be reduced to <span class="math notranslate nohighlight">\(T + U\)</span> by a change of unit and
+        of origin. This, then, is what we call energy. The first term we shall
+        call potential energy, and the second kinetic energy. The definition of
+        the two kinds of energy may therefore be carried through without any
+        ambiguity.</p>
+        <p>So it is with the definition of mass. Kinetic energy, or <em>vis viva</em>, is
+        expressed very simply by the aid of the masses, and of the relative
+        velocities of all the material points with reference to one of them.
+        These relative velocities may be observed, and when we have the
+        expression of the kinetic energy as a function of these relative
+        velocities, the coefficients of this expression will give us the masses.
+        So in this simple case the fundamental ideas can be defined without
+        difficulty. But the difficulties reappear in the more complicated cases
+        if the forces, instead of depending solely on the distances, depend also
+        on the velocities. For example, Weber supposes the mutual action of two
+        electric molecules to depend not only on their distance but on their velocity and on their acceleration. If material
+        points attracted each other according to an analogous law, <span class="math notranslate nohighlight">\(U\)</span>
+        would depend on the velocity, and it might contain a term proportional
+        to the square of the velocity. How can we detect among such terms those
+        that arise from <span class="math notranslate nohighlight">\(T\)</span> or <span class="math notranslate nohighlight">\(U\)</span>? and how, therefore, can we
+        distinguish the two parts of the energy? But there is more than this.
+        How can we define energy itself? We have no more reason to take as our
+        definition <span class="math notranslate nohighlight">\(T + U\)</span> rather than any other function of
+        <span class="math notranslate nohighlight">\(T + U\)</span>, when the property which characterised <span class="math notranslate nohighlight">\(T + U\)</span> has
+        disappeared—namely, that of being the sum of two terms of a particular
+        form.
+        But that is not all. We must take account, not only of mechanical
+        energy properly so called, but of the other forms of energy—heat,
+        chemical energy, electrical energy, etc. The principle of the
+        conservation of energy must be written
+        <span class="math notranslate nohighlight">\(T + U + Q = \text{a constant}\)</span>, where <span class="math notranslate nohighlight">\(T\)</span> is the sensible
+        kinetic energy, <span class="math notranslate nohighlight">\(U\)</span> the potential energy of position, depending
+        only on the position of the bodies, <span class="math notranslate nohighlight">\(Q\)</span> the internal molecular
+        energy under the thermal, chemical, or electrical form. This would be
+        all right if the three terms were absolutely distinct; if <span class="math notranslate nohighlight">\(T\)</span> were
+        proportional to the square of the velocities, <span class="math notranslate nohighlight">\(U\)</span> independent of
+        these velocities and of the state of the bodies, <span class="math notranslate nohighlight">\(Q\)</span> independent
+        of the velocities and of the positions of the bodies, and depending only
+        on their internal state. The expression for the energy could be
+        decomposed in one way only into three terms of this form. But this is not the case. Let us consider
+        electrified bodies. The electro-static energy due to their mutual action
+        will evidently depend on their charge—<em>i.e.</em>, on their state; but it
+        will equally depend on their position. If these bodies are in motion,
+        they will act electro-dynamically on one another, and the
+        electro-dynamic energy will depend not only on their state and their
+        position but on their velocities. We have therefore no means of making
+        the selection of the terms which should form part of <span class="math notranslate nohighlight">\(T\)</span>, and
+        <span class="math notranslate nohighlight">\(U\)</span>, and <span class="math notranslate nohighlight">\(Q\)</span>, and of separating the three parts of the
+        energy. If <span class="math notranslate nohighlight">\(T + U + Q\)</span> is constant, the same is true of any
+        function whatever, <span class="math notranslate nohighlight">\(\phi(T + U + Q)\)</span>.</p>
+        <p>If <span class="math notranslate nohighlight">\(T + U + Q\)</span> were of the particular form that I have suggested
+        above, no ambiguity would ensue. Among the functions
+        <span class="math notranslate nohighlight">\(\phi(T + U + Q)\)</span> which remain constant, there is only one that
+        would be of this particular form, namely the one which I would agree to
+        call energy. But I have said this is not rigorously the case. Among the
+        functions that remain constant there is not one which can rigorously be
+        placed in this particular form. How then can we choose from among them
+        that which should be called energy? We have no longer any guide in our
+        choice.</p>
+        <p>Of the principle of the conservation of energy there is nothing left
+        then but an enunciation:—<em>There is something which remains constant.</em> In
+        this form it, in its turn, is outside the bounds of experiment and
+        reduced to a kind of tautology. It is clear that if the world is governed by laws there will be quantities
+        which remain constant. Like Newton’s laws, and for an analogous reason,
+        the principle of the conservation of energy being based on experiment,
+        can no longer be invalidated by it.</p>
+        <p>This discussion shows that, in passing from the classical system to the
+        energetic, an advance has been made; but it shows, at the same time,
+        that we have not advanced far enough.</p>
+        <p>Another objection seems to be still more serious. The principle of least
+        action is applicable to reversible phenomena, but it is by no means
+        satisfactory as far as irreversible phenomena are concerned. Helmholtz
+        attempted to extend it to this class of phenomena, but he did not and
+        could not succeed. So far as this is concerned all has yet to be done.
+        The very enunciation of the principle of least action is objectionable.
+        To move from one point to another, a material molecule, acted upon by no
+        force, but compelled to move on a surface, will take as its path the
+        geodesic line—<em>i.e.</em>, the shortest path. This molecule seems to know the
+        point to which we want to take it, to foresee the time that it will take
+        it to reach it by such a path, and then to know how to choose the most
+        convenient path. The enunciation of the principle presents it to us, so
+        to speak, as a living and free entity. It is clear that it would be
+        better to replace it by a less objectionable enunciation, one in which,
+        as philosophers would say, final effects do not seem to be substituted for acting causes.</p>
+        <p><em>Thermo-dynamics.</em>—The rôle of the two fundamental principles of
+        thermo-dynamics becomes daily more important in all branches of natural
+        philosophy. Abandoning the ambitious theories of forty years ago,
+        encumbered as they were with molecular hypotheses, we now try to rest on
+        thermo-dynamics alone the entire edifice of mathematical physics. Will
+        the two principles of Mayer and of Clausius assure to it foundations
+        solid enough to last for some time? We all feel it, but whence does our
+        confidence arise? An eminent physicist said to me one day, <em>àpropos</em> of
+        the law of errors:—every one stoutly believes it, because mathematicians
+        imagine that it is an effect of observation, and observers imagine that
+        it is a mathematical theorem.
+        And this was for a long time the case with the principle of the
+        conservation of energy. It is no longer the same now. There is no one
+        who does not know that it is an experimental fact. But then who gives us
+        the right of attributing to the principle itself more generality and
+        more precision than to the experiments which have served to demonstrate
+        it? This is asking, if it is legitimate to generalise, as we do every
+        day, empiric data, and I shall not be so foolhardy as to discuss this
+        question, after so many philosophers have vainly tried to solve it. One
+        thing alone is certain. If this permission were refused to us, science
+        could not exist; or at least would be reduced to a kind of inventory, to the ascertaining of isolated
+        facts. It would not longer be to us of any value, since it could not
+        satisfy our need of order and harmony, and because it would be at the
+        same time incapable of prediction. As the circumstances which have
+        preceded any fact whatever will never again, in all probability, be
+        simultaneously reproduced, we already require a first generalisation to
+        predict whether the fact will be renewed as soon as the least of these
+        circumstances is changed. But every proposition may be generalised in an
+        infinite number of ways. Among all possible generalisations we must
+        choose, and we cannot but choose the simplest.
+        We are therefore led to adopt the same course as if a simple law were,
+        other things being equal, more probable than a complex law. A century
+        ago it was frankly confessed and proclaimed abroad that Nature loves
+        simplicity; but Nature has proved the contrary since then on more than
+        one occasion. We no longer confess this tendency, and we only keep of it
+        what is indispensable, so that science may not become impossible. In
+        formulating a general, simple, and formal law, based on a comparatively
+        small number of not altogether consistent experiments, we have only
+        obeyed a necessity from which the human mind cannot free itself. But
+        there is something more, and that is why I dwell on this topic. No one
+        doubts that Mayer’s principle is not called upon to survive all the
+        particular laws from which it was deduced, in the same way that Newton’s law has survived the laws of Kepler from
+        which it was derived, and which are no longer anything but
+        approximations, if we take perturbations into account. Now why does this
+        principle thus occupy a kind of privileged position among physical laws?
+        There are many reasons for that. At the outset we think that we cannot
+        reject it, or even doubt its absolute rigour, without admitting the
+        possibility of perpetual motion; we certainly feel distrust at such a
+        prospect, and we believe ourselves less rash in affirming it than in
+        denying it. That perhaps is not quite accurate. The impossibility of
+        perpetual motion only implies the conservation of energy for reversible
+        phenomena.
+        The imposing simplicity of Mayer’s principle equally contributes to
+        strengthen our faith. In a law immediately deduced from experiments,
+        such as Mariotte’s law, this simplicity would rather appear to us a
+        reason for distrust; but here this is no longer the case. We take
+        elements which at the first glance are unconnected; these arrange
+        themselves in an unexpected order, and form a harmonious whole. We
+        cannot believe that this unexpected harmony is a mere result of chance.
+        Our conquest appears to be valuable to us in proportion to the efforts
+        it has cost, and we feel the more certain of having snatched its true
+        secret from Nature in proportion as Nature has appeared more jealous of
+        our attempts to discover it. But these are only small reasons. Before we
+        raise Mayer’s law to the dignity of an absolute principle, a deeper discussion is necessary. But
+        if we embark on this discussion we see that this absolute principle is
+        not even easy to enunciate. In every particular case we clearly see what
+        energy is, and we can give it at least a provisory definition; but it is
+        impossible to find a general definition of it. If we wish to enunciate
+        the principle in all its generality and apply it to the universe, we see
+        it vanish, so to speak, and nothing is left but this—<em>there is something
+        which remains constant.</em> But has this a meaning? In the determinist
+        hypothesis the state of the universe is determined by an extremely large
+        number <span class="math notranslate nohighlight">\(n\)</span> of parameters, which I shall call
+        <span class="math notranslate nohighlight">\(x_1, x_2, x_3 \dots x_n\)</span>.
+        As soon as we know at a given moment the values of these <span class="math notranslate nohighlight">\(n\)</span>
+        parameters, we also know their derivatives with respect to time, and we
+        can therefore calculate the values of these same parameters at an
+        anterior or ulterior moment. In other words, these <span class="math notranslate nohighlight">\(n\)</span> parameters
+        specify <span class="math notranslate nohighlight">\(n\)</span> differential equations of the first order. These
+        equations have <span class="math notranslate nohighlight">\(n - 1\)</span> integrals, and therefore there are
+        <span class="math notranslate nohighlight">\(n - 1\)</span> functions of <span class="math notranslate nohighlight">\(x_1, x_2, x_3 \dots x_n\)</span>, which remain
+        constant. If we say then, <em>there is something which remains constant</em>,
+        we are only enunciating a tautology. We would be even embarrassed to
+        decide which among all our integrals is that which should retain the
+        name of energy. Besides, it is not in this sense that Mayer’s principle
+        is understood when it is applied to a limited system. We admit, then,
+        that <span class="math notranslate nohighlight">\(p\)</span> of our <span class="math notranslate nohighlight">\(n\)</span> parameters vary independently so that we have only <span class="math notranslate nohighlight">\(n - p\)</span> relations, generally linear, between our
+        <span class="math notranslate nohighlight">\(n\)</span> parameters and their derivatives. Suppose, for the sake of
+        simplicity, that the sum of the work done by the external forces is
+        zero, as well as that of all the quantities of heat given off from the
+        interior: what will then be the meaning of our principle? <em>There is a
+        combination of these</em> <span class="math notranslate nohighlight">\(n - p\)</span> <em>relations, of which the first
+        member is an exact differential</em>; and then this differential vanishing
+        in virtue of our <span class="math notranslate nohighlight">\(n - p\)</span> relations, its integral is a constant,
+        and it is this integral which we call energy. But how can it be that
+        there are several parameters whose variations are independent? That can
+        only take place in the case of external forces (although we have
+        supposed, for the sake of simplicity, that the algebraical sum of all
+        the work done by these forces has vanished).
+        If, in fact, the system were completely isolated from all external
+        action, the values of our <span class="math notranslate nohighlight">\(n\)</span> parameters at a given moment would
+        suffice to determine the state of the system at any ulterior moment
+        whatever, provided that we still clung to the determinist hypothesis. We
+        should therefore fall back on the same difficulty as before. If the
+        future state of the system is not entirely determined by its present
+        state, it is because it further depends on the state of bodies external
+        to the system. But then, is it likely that there exist among the
+        parameters <span class="math notranslate nohighlight">\(x\)</span> which define the state of the system of equations
+        independent of this state of the external bodies? and if in certain
+        cases we think we can find them, is it not only because of our ignorance, and because the
+        influence of these bodies is too weak for our experiment to be able to
+        detect it? If the system is not regarded as completely isolated, it is
+        probable that the rigorously exact expression of its internal energy
+        will depend upon the state of the external bodies. Again, I have
+        supposed above that the sum of all the external work is <em>zero</em>, and if
+        we wish to be free from this rather artificial restriction the
+        enunciation becomes still more difficult. To formulate Mayer’s principle
+        by giving it an absolute meaning, we must extend it to the whole
+        universe, and then we find ourselves face to face with the very
+        difficulty we have endeavoured to avoid.
+        To sum up, and to use ordinary language, the law of the conservation of
+        energy can have only one significance, because there is in it a property
+        common to all possible properties; but in the determinist hypothesis
+        there is only one possible, and then the law has no meaning. In the
+        indeterminist hypothesis, on the other hand, it would have a meaning
+        even if we wished to regard it in an absolute sense. It would appear as
+        a limitation imposed on freedom.</p>
+        <p>But this word warns me that I am wandering from the subject, and that I
+        am leaving the domain of mathematics and physics. I check myself,
+        therefore, and I wish to retain only one impression of the whole of this
+        discussion, and that is, that Mayer’s law is a form subtle enough for us to be able to put into it almost anything we like. I do not mean
+        by that that it corresponds to no objective reality, nor that it is
+        reduced to mere tautology; since, in each particular case, and provided
+        we do not wish to extend it to the absolute, it has a perfectly clear
+        meaning. This subtlety is a reason for believing that it will last long;
+        and as, on the other hand, it will only disappear to be blended in a
+        higher harmony, we may work with confidence and utilise it, certain
+        beforehand that our work will not be lost.</p>
+        <p>Almost everything that I have just said applies to the principle of
+        Clausius. What distinguishes it is, that it is expressed by an
+        inequality. It will be said perhaps that it is the same with all
+        physical laws, since their precision is always limited by errors of
+        observation. But they at least claim to be first approximations, and we
+        hope to replace them little by little by more exact laws. If, on the
+        other hand, the principle of Clausius reduces to an inequality, this is
+        not caused by the imperfection of our means of observation, but by the
+        very nature of the question.</p>
+        <p><em>General Conclusions on Part III.</em>—The principles of mechanics are
+        therefore presented to us under two different aspects. On the one hand,
+        there are truths founded on experiment, and verified approximately as
+        far as almost isolated systems are concerned; on the other hand, there are postulates applicable to the whole of the universe and
+        regarded as rigorously true. If these postulates possess a generality
+        and a certainty which falsify the experimental truths from which they
+        were deduced, it is because they reduce in final analysis to a simple
+        convention that we have a right to make, because we are certain
+        beforehand that no experiment can contradict it. This convention,
+        however, is not absolutely arbitrary; it is not the child of our
+        caprice. We admit it because certain experiments have shown us that it
+        will be convenient, and thus is explained how experiment has built up
+        the principles of mechanics, and why, moreover, it cannot reverse them.
+        Take a comparison with geometry. The fundamental propositions of
+        geometry, for instance, Euclid’s postulate, are only conventions, and it
+        is quite as unreasonable to ask if they are true or false as to ask if
+        the metric system is true or false. Only, these conventions are
+        convenient, and there are certain experiments which prove it to us. At
+        the first glance, the analogy is complete, the rôle of experiment seems
+        the same. We shall therefore be tempted to say, either mechanics must be
+        looked upon as experimental science and then it should be the same with
+        geometry; or, on the contrary, geometry is a deductive science, and then
+        we can say the same of mechanics. Such a conclusion would be
+        illegitimate. The experiments which have led us to adopt as more convenient the fundamental conventions of geometry refer to bodies which
+        have nothing in common with those that are studied by geometry. They
+        refer to the properties of solid bodies and to the propagation of light
+        in a straight line. These are mechanical, optical experiments. In no way
+        can they be regarded as geometrical experiments. And even the probable
+        reason why our geometry seems convenient to us is, that our bodies, our
+        hands, and our limbs enjoy the properties of solid bodies. Our
+        fundamental experiments are pre-eminently physiological experiments
+        which refer, not to the space which is the object that geometry must
+        study, but to our body—that is to say, to the instrument which we use
+        for that study.
+        On the other hand, the fundamental conventions of mechanics and the
+        experiments which prove to us that they are convenient, certainly refer
+        to the same objects or to analogous objects. Conventional and general
+        principles are the natural and direct generalisations of experimental
+        and particular principles. Let it not be said that I am thus tracing
+        artificial frontiers between the sciences; that I am separating by a
+        barrier geometry properly so called from the study of solid bodies. I
+        might just as well raise a barrier between experimental mechanics and
+        the conventional mechanics of general principles. Who does not see, in
+        fact, that by separating these two sciences we mutilate both, and that
+        what will remain of the conventional mechanics when it is isolated will be but very little, and can in
+        no way be compared with that grand body of doctrine which is called
+        geometry.</p>
+        <p>We now understand why the teaching of mechanics should remain
+        experimental. Thus only can we be made to understand the genesis of the
+        science, and that is indispensable for a complete knowledge of the
+        science itself. Besides, if we study mechanics, it is in order to apply
+        it; and we can only apply it if it remains objective. Now, as we have
+        seen, when principles gain in generality and certainty they lose in
+        objectivity. It is therefore especially with the objective side of
+        principles that we must be early familiarised, and this can only be by
+        passing from the particular to the general, instead of from the general
+        to the particular.</p>
+        <p>Principles are conventions and definitions in disguise. They are,
+        however, deduced from experimental laws, and these laws have, so to
+        speak, been erected into principles to which our mind attributes an
+        absolute value. Some philosophers have generalised far too much. They
+        have thought that the principles were the whole of science, and
+        therefore that the whole of science was conventional. This paradoxical
+        doctrine, which is called Nominalism, cannot stand examination. How can
+        a law become a principle? It expressed a relation between two real
+        terms, <span class="math notranslate nohighlight">\(A\)</span> and <span class="math notranslate nohighlight">\(B\)</span>; but it was not rigorously true, it was only approximate. We introduce arbitrarily
+        an intermediate term, <span class="math notranslate nohighlight">\(C\)</span>, more or less imaginary, and <span class="math notranslate nohighlight">\(C\)</span>
+        is <em>by definition</em> that which has with <span class="math notranslate nohighlight">\(A\)</span> <em>exactly</em> the relation
+        expressed by the law. So our law is decomposed into an absolute and
+        rigorous principle which expresses the relation of <span class="math notranslate nohighlight">\(A\)</span> to
+        <span class="math notranslate nohighlight">\(C\)</span>, and an approximate experimental and revisable law which
+        expresses the relation of <span class="math notranslate nohighlight">\(C\)</span> to <span class="math notranslate nohighlight">\(B\)</span>. But it is clear that
+        however far this decomposition may be carried, laws will always remain.
+        We shall now enter into the domain of laws properly so called.</p>
+        <div class="toctree-wrapper compound">
+        </div>
+        </section>
+
+      </div>
+      <footer class="book-footer">
+        <div class="book-footer-ornament">&#10086;</div>
+        <div class="book-footer-nav">
+          <div class="book-nav-prev">
+            <a class="book-nav-btn" href="../ch_07/index.html" title="Chapter VII: Relative and Absolute Motion">&larr; <span class="nav-label">Prev</span></a>
+          </div>
+          <div class="book-nav-center">
+            <div class="book-nav-center-row">
+              <a class="book-toc-link" href="../../index.html">Science and Hypothesis</a>
+              <span class="book-track-sep">&middot;</span>
+              <a class="book-toc-link book-outline-footer-link" href="../../outline.html" data-outline-toggle>Outline</a>
+            </div>
+          </div>
+          <div class="book-nav-next">
+            <a class="book-nav-btn" href="../../part_04/index.html" title="Part IV: Nature"><span class="nav-label">Next</span> &rarr;</a>
+          </div>
+          <nav class="book-footer-folios" aria-label="Source Folios">
+            <span class="book-footer-folios-label">Folios</span>
+            <a class="book-footer-folio-link" href="https://raw.githubusercontent.com/geometor/poincare/main/resources/science_and_hypothesis/folios/0156.png" target="_blank" rel="noopener" title="View Folio 0156 (p. 123) PNG" data-folio="0156">0156</a>
+            <a class="book-footer-folio-link" href="https://raw.githubusercontent.com/geometor/poincare/main/resources/science_and_hypothesis/folios/0157.png" target="_blank" rel="noopener" title="View Folio 0157 (p. 124) PNG" data-folio="0157">0157</a>
+            <a class="book-footer-folio-link" href="https://raw.githubusercontent.com/geometor/poincare/main/resources/science_and_hypothesis/folios/0158.png" target="_blank" rel="noopener" title="View Folio 0158 (p. 125) PNG" data-folio="0158">0158</a>
+            <a class="book-footer-folio-link" href="https://raw.githubusercontent.com/geometor/poincare/main/resources/science_and_hypothesis/folios/0159.png" target="_blank" rel="noopener" title="View Folio 0159 (p. 126) PNG" data-folio="0159">0159</a>
+            <a class="book-footer-folio-link" href="https://raw.githubusercontent.com/geometor/poincare/main/resources/science_and_hypothesis/folios/0160.png" target="_blank" rel="noopener" title="View Folio 0160 (p. 127) PNG" data-folio="0160">0160</a>
+            <a class="book-footer-folio-link" href="https://raw.githubusercontent.com/geometor/poincare/main/resources/science_and_hypothesis/folios/0161.png" target="_blank" rel="noopener" title="View Folio 0161 (p. 128) PNG" data-folio="0161">0161</a>
+            <a class="book-footer-folio-link" href="https://raw.githubusercontent.com/geometor/poincare/main/resources/science_and_hypothesis/folios/0162.png" target="_blank" rel="noopener" title="View Folio 0162 (p. 129) PNG" data-folio="0162">0162</a>
+            <a class="book-footer-folio-link" href="https://raw.githubusercontent.com/geometor/poincare/main/resources/science_and_hypothesis/folios/0163.png" target="_blank" rel="noopener" title="View Folio 0163 (p. 130) PNG" data-folio="0163">0163</a>
+            <a class="book-footer-folio-link" href="https://raw.githubusercontent.com/geometor/poincare/main/resources/science_and_hypothesis/folios/0164.png" target="_blank" rel="noopener" title="View Folio 0164 (p. 131) PNG" data-folio="0164">0164</a>
+            <a class="book-footer-folio-link" href="https://raw.githubusercontent.com/geometor/poincare/main/resources/science_and_hypothesis/folios/0165.png" target="_blank" rel="noopener" title="View Folio 0165 (p. 132) PNG" data-folio="0165">0165</a>
+            <a class="book-footer-folio-link" href="https://raw.githubusercontent.com/geometor/poincare/main/resources/science_and_hypothesis/folios/0166.png" target="_blank" rel="noopener" title="View Folio 0166 (p. 133) PNG" data-folio="0166">0166</a>
+            <a class="book-footer-folio-link" href="https://raw.githubusercontent.com/geometor/poincare/main/resources/science_and_hypothesis/folios/0167.png" target="_blank" rel="noopener" title="View Folio 0167 (p. 134) PNG" data-folio="0167">0167</a>
+            <a class="book-footer-folio-link" href="https://raw.githubusercontent.com/geometor/poincare/main/resources/science_and_hypothesis/folios/0168.png" target="_blank" rel="noopener" title="View Folio 0168 (p. 135) PNG" data-folio="0168">0168</a>
+            <a class="book-footer-folio-link" href="https://raw.githubusercontent.com/geometor/poincare/main/resources/science_and_hypothesis/folios/0169.png" target="_blank" rel="noopener" title="View Folio 0169 (p. 136) PNG" data-folio="0169">0169</a>
+            <a class="book-footer-folio-link" href="https://raw.githubusercontent.com/geometor/poincare/main/resources/science_and_hypothesis/folios/0170.png" target="_blank" rel="noopener" title="View Folio 0170 (p. 137) PNG" data-folio="0170">0170</a>
+            <a class="book-footer-folio-link" href="https://raw.githubusercontent.com/geometor/poincare/main/resources/science_and_hypothesis/folios/0171.png" target="_blank" rel="noopener" title="View Folio 0171 (p. 138) PNG" data-folio="0171">0171</a>
+            <a class="book-footer-folio-link" href="https://raw.githubusercontent.com/geometor/poincare/main/resources/science_and_hypothesis/folios/0172.png" target="_blank" rel="noopener" title="View Folio 0172 (p. 139) PNG" data-folio="0172">0172</a>
+          </nav>
+        </div>
+      </footer>
+      <div class="book-outline-backdrop" data-outline-close hidden></div>
+      <aside id="book-outline-drawer" class="book-outline-drawer" aria-label="Full Book Outline" hidden>
+        <div class="book-outline-drawer-header">
+          <div class="book-outline-drawer-heading">
+            <span class="book-outline-drawer-kicker">Book Outline</span>
+            <strong class="book-outline-drawer-title">Science and Hypothesis</strong>
+          </div>
+          <div class="book-outline-drawer-actions">
+            <a class="book-outline-fullpage-link" href="../../outline.html" title="Open full-page outline">Full Page &nearr;</a>
+            <button type="button" class="book-outline-close-btn" data-outline-close aria-label="Close outline">&times;</button>
+          </div>
+        </div>
+        <div class="book-outline-controls">
+          <input type="search" class="book-outline-search" placeholder="Filter sections, chapters, propositions..." aria-label="Filter book outline" />
+          <div class="book-outline-btn-group">
+            <button type="button" class="book-outline-ctrl-btn" data-outline-expand>Expand all</button>
+            <button type="button" class="book-outline-ctrl-btn" data-outline-collapse>Collapse all</button>
+          </div>
+        </div>
+        <nav class="book-outline-drawer-body" aria-label="Complete Book Hierarchy"></nav>
+      </aside>
+    </article>
+  </main>
+  <div class="asides">
+    <aside class="aside-search">
+      <h3>Search</h3>
+      <div id="searchbox" role="search">
+        <form id="rtd-search-form" class="wy-form search-form" action="../../../search.html" method="get">
+          <div class="search-field">
+            <input type="search" name="q" placeholder="Search docs..." aria-label="Search docs" autocomplete="off" />
+            <button type="submit" class="search-submit" aria-label="Search" title="Search">
+              <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="11" cy="11" r="8"></circle>
+                <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+              </svg>
+            </button>
+          </div>
+          <input type="hidden" name="check_keywords" value="yes" />
+          <input type="hidden" name="area" value="default" />
+        </form>
+      </div>
+    </aside>
+    <aside class="aside-types">
+      <h3>Types</h3>
+      <ul>
+        <li><a href="../../../types/book.html">book</a></li>
+        <li><a href="../../../types/book_title.html">book_title</a></li>
+        <li><a href="../../../types/fr.html">fr</a></li>
+        <li><a href="../../../types/notes.html">notes</a></li>
+        <li><a href="../../../types/person.html">person</a></li>
+        <li><a href="../../../types/reference.html">reference</a></li>
+        <li><a href="../../../types/section.html">section</a></li>
+        <li><a href="../../../types/source_record.html">source_record</a></li>
+        <li><a href="../../../types/summary.html">summary</a></li>
+      </ul>
+    </aside>
+  </div>
+  <footer>
+    <div class="footer-nav">
+      <ul>
+        <li><a href="../../../usage/index.html"  >Usage</a></li>
+        <li><a href="../../../changelog.html"  >Changelog</a></li>
+        <li><a href="../../concordance.html"  >Concordance</a></li>
+        <li><a href="../../glossary.html"  >Glossary</a></li>
+        <li><a href="https://github.com/geometor/poincare" target="_blank" rel="noopener">GitHub</a></li>
+        <li><a href="https://github.com/geometor/poincare/issues" target="_blank" rel="noopener">Support</a></li>
+      </ul>
+    </div>
+    <hr />
+    <div role="contentinfo">
+      <p>
+        &copy; Copyright 1902 Ernest Flammarion · 1905 Walter Scott / Science Press · Digital Codex GEOMETOR.
+      </p>
+    </div>
+  </footer>
+
+  <script src="../../../_static/jquery.js?v=5d32c60e"></script>
+  <script src="../../../_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
+  <script src="../../../_static/documentation_options.js?v=938c9ccc"></script>
+  <script src="../../../_static/doctools.js?v=fd6eb6e6"></script>
+  <script src="../../../_static/sphinx_highlight.js?v=6ffebe34"></script>
+  <script src="../../../_static/js/collection_controls.js?v=aec22690"></script>
+  <script src="../../../_static/js/collection_directory.js?v=7a037c0e"></script>
+  <script src="../../../_static/js/geometor-stage.js?v=7baf8423"></script>
+  <script src="../../../_static/js/geometor_interactive.js?v=171809dd"></script>
+  <script src="../../../_static/js/margin_notes.js?v=b3cd3304"></script>
+  <script src="../../../_static/js/book_outline.js?v=aca1ae7c"></script>
+  <script>window.MathJax = {"options": {"ignoreHtmlClass": ".*|etc-lazy-math", "processHtmlClass": "math|arithmatex", "enableComplexity": true, "makeCollapsible": true, "menuOptions": {"settings": {"zoom": "Click", "zscale": "200%", "collapsible": true, "enrich": true, "speech": false, "braille": false, "assistiveMml": false}}}, "output": {"displayOverflow": "linebreak", "linebreaks": {"inline": true}}}</script>
+  <script defer="defer" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
+  <script src="../../../_static/js/search_highlight.js"></script>
+
+</body>
+</html>

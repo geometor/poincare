@@ -19,7 +19,7 @@ Books in This Collection
 
 .. card:: science_and_hypothesis/index
    :layout: hero
-   :highlights: Part I: Number & Magnitude <science_and_hypothesis/part_01/index>, Ch. III: Non-Euclidean Geometries <science_and_hypothesis/part_02/ch_03/index>, Ch. IV: Space & Geometry <science_and_hypothesis/part_02/ch_04/index>
+   :highlights: Prefaces & Introduction <science_and_hypothesis/preface/index>, Part I: Number & Magnitude <science_and_hypothesis/part_01/index>, Ch. III: Non-Euclidean Geometries <science_and_hypothesis/part_02/ch_03/index>, Part III: Force <science_and_hypothesis/part_03/index>, Part IV: Nature <science_and_hypothesis/part_04/index>
 
 Key Features
 ------------
@@ -28,9 +28,9 @@ Key Features
 
    .. container:: home-feature-card
 
-      **Synchronized 1902 French & 1905 English**
+      **Complete 4-Part Codex & 294 Archival Scans**
 
-      Every chapter aligns the 1902 Ernest Flammarion French text (including *Les Géométries de Hilbert*) with W. J. Greenstreet's 1905 translation, structural summaries, and mathematical notes.
+      Assembled deterministically from all 294 page scans of the 1905 London Walter Scott edition (Prefaces + Chapters I–XIII, pp. 1–244) paired with the 1902 Flammarion French text, summaries, and archival provenance notes.
 
    .. container:: home-feature-card
 

@@ -1,0 +1,117 @@
+geometor.poincare.assemble
+==========================
+
+.. py:module:: geometor.poincare.assemble
+
+.. autoapi-nested-parse::
+
+   Deterministic source-first Book Codex assembler for Poincaré's *Science and Hypothesis* (1902 / 1905).
+
+   Assembles 100% of ``docsrc/science_and_hypothesis/`` directly from
+   ``resources/science_and_hypothesis/`` on every ``publish assemble`` invocation:
+
+   - Book Root and 4 Part ``.. collection::`` container pages compiled declaratively from
+     ``structure_map.json["collections"]`` via ``sync_collection_containers``
+   - French title page compiled from ``fr/title-fr.rst``
+   - Book Root and 4 Part container summaries compiled from ``summaries/``
+   - All 14 canonical treatise leaf units (Prefaces + Chapters I–XIII across Parts I–IV):
+
+     - ``index.rst`` (de-paginated verbatim 1905 London Walter Scott / Greenstreet prose compiled
+       directly from ``folios/<NNNN>.rst`` across all 262 printed content pages [pp. ix, xi–xxvii,
+       1–244], with seamless cross-folio hyphen & sentence healing, unified Translation Dictionary
+       table across pp. 41–42, balanced unit footnotes, 8 interactive ``.euclid-graphic`` SVG figures,
+       and Flammarion 1902 critical restorations)
+     - ``fr.rst`` (synchronized 1902 Flammarion French witness track compiled from ``fr/`` with
+       matching ``:folios:`` badges on all 9 bilingual units: Prefaces, Chs. I–VII, Ch. IX)
+     - ``summary.rst`` (analytical summary compiled from ``summaries/``)
+     - ``notes.rst`` (editorial commentary from ``notes/`` plus deterministic **Archival Folio
+       Provenance** table linking every folio to Internet Archive ``scienceandhypoth00poinuoft``
+       and GitHub witness files)
+   - Scholarly apparatus pages ``concordance.rst`` and ``glossary.rst`` compiled from JSON registries
+
+   Usage::
+
+       python -m geometor.poincare.assemble --check
+       python -m geometor.poincare.assemble
+
+
+
+Attributes
+----------
+
+.. autoapisummary::
+
+   geometor.poincare.assemble.EDITION_SLUG
+   geometor.poincare.assemble.BOOK_DOCSRC
+
+
+Functions
+---------
+
+.. autoapisummary::
+
+   geometor.poincare.assemble.default_repo_root
+   geometor.poincare.assemble.compile_unit_en_body
+   geometor.poincare.assemble.assemble_edition
+   geometor.poincare.assemble.assemble_all
+   geometor.poincare.assemble.main
+
+
+Module Contents
+---------------
+
+.. py:data:: EDITION_SLUG
+   :value: 'science_and_hypothesis'
+
+
+.. py:data:: BOOK_DOCSRC
+   :value: 'science_and_hypothesis'
+
+
+.. py:function:: default_repo_root() -> pathlib.Path
+
+   Return the root directory of the ``geometor/poincare`` repository.
+
+
+.. py:function:: compile_unit_en_body(unit: dict[str, Any], folios_dir: pathlib.Path) -> tuple[str, list[str]]
+
+   Compile de-paginated verbatim 1905 English RST body for one unit from ``folios/<NNNN>.rst``.
+
+   :param unit: Unit specification dictionary from ``structure_map.json["units"]``.
+   :param folios_dir: Directory containing ``<NNNN>.rst`` folio transcriptions.
+
+   :returns: Tuple ``(body_rst, rubric_footnote_refs)`` where ``rubric_footnote_refs`` holds any
+             footnote references originally attached to a dropped chapter-opener rubric (e.g. Ch. XII).
+
+
+.. py:function:: assemble_edition(repo_root: pathlib.Path | str | None = None, *, write: bool = True, check: bool = False) -> dict[str, Any]
+
+   Assemble ``docsrc/science_and_hypothesis/`` deterministically from archival folios.
+
+   :param repo_root: Optional repository root path (defaults to auto-detected repo root).
+   :param write: When True (and ``check`` is False), write updated RST files to disk.
+   :param check: When True, perform a dry-run audit and report any diffs without writing files.
+
+   :returns: Structured JSON-safe assembly report dictionary.
+
+
+.. py:function:: assemble_all(repo_root: pathlib.Path | str | None = None, *, write: bool = True, check: bool = False) -> dict[str, Any]
+
+   Assemble all source-backed editions in ``geometor/poincare``.
+
+   :param repo_root: Optional repository root path.
+   :param write: When True (and ``check`` is False), write updated RST files to disk.
+   :param check: When True, perform a dry-run diff check without writing files.
+
+   :returns: Assembly report dictionary from :func:`assemble_edition`.
+
+
+.. py:function:: main(argv: list[str] | None = None) -> int
+
+   CLI entrypoint for ``python -m geometor.poincare.assemble``.
+
+   :param argv: Optional sequence of CLI arguments.
+
+   :returns: Exit status code (``0`` on success, ``1`` on audit failure or drift under ``--check``).
+
+
