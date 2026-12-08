@@ -15,6 +15,7 @@
 :description: Poincaré's foundational four-part treatise on mathematical induction, the continuum, non-Euclidean geometry, classical mechanics, probability, and electrodynamics—assembled directly from 294 archival 1905 scans.
 :excerpt: Poincaré's complete four-part 1902/1905 treatise on arithmetic recurrence, non-Euclidean geometry, conventionalism, classical mechanics, thermodynamics, probability, optics, and electrodynamics.
 :card_image: _static/figures/fig2_poincare_dictionary_inversion.svg
+:media_style: vector
 
 .. _science-and-hypothesis-index:
 

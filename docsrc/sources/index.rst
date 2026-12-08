@@ -9,17 +9,9 @@
 Sources
 =======
 
-.. rubric:: Primary Witnesses, Semantic Assembly & Graphics Provenance
+.. rubric:: Primary Archival Witnesses & Critical Editions
 
 *Science and Hypothesis* is compiled deterministically from 294 visually verified archival page scans of the 1905 London Walter Scott edition (`scienceandhypoth00poinuoft`, University of Toronto Library copy) collated with the 1902 Flammarion French edition into a complete four-part Digital Scriptorium Book Codex (Prefaces + Parts I–IV, Chapters I–XIII).
-
-Semantic Assembly & Graphics
-----------------------------
-
-* **Source-First Folio Assembly (`publish assemble`)** — Every chapter of ``docsrc/science_and_hypothesis/`` compiles deterministically via ``geometor.poincare.assemble`` from ``resources/science_and_hypothesis/`` (``folios/0002..0295.{png,rst,notes.rst,json}``, ``structure_map.json``, ``folio_map.json``, ``fr/``, ``summaries/``, and ``notes/``), healing cross-folio hyphenations and sentence breaks while emitting footer-only 4-digit ``:folios:`` badges and GitHub/Internet Archive provenance tables in ``notes.rst``.
-* **Parallel Track Assembly & Interactive SVGs** — Synchronized folder-per-unit codex tracks (English · French 1902 · Summary · Notes) pair verbatim primary witnesses with eight exact-model ``.euclid-graphic`` SVGs (``geometor.poincare.disk``) carrying 155 interactive ``:g:`` bindings.
-
-.. include:: _stats.rst.inc
 
 Specimen Pages
 --------------
