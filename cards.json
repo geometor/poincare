@@ -787,6 +787,7 @@
       "emblem": "https://geometor.github.io/poincare/_static/medallion.svg",
       "image": "https://geometor.github.io/poincare/_static/figures/fig2_poincare_dictionary_inversion.svg",
       "image_alt": "Science and Hypothesis",
+      "media_style": "vector",
       "facets": {
         "author": "Henri Poincaré",
         "year": "1902",

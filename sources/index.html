@@ -31,7 +31,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..700;1,400..700&family=Fira+Sans+Condensed:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600;1,700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=ea5fcf70" />
-  <link rel="stylesheet" type="text/css" href="../_static/css/styles.css?v=b4642a73" />
+  <link rel="stylesheet" type="text/css" href="../_static/css/styles.css?v=7a4e6df1" />
   <link rel="stylesheet" type="text/css" href="../_static/graphviz.css?v=4ae1632d" />
   <link rel="stylesheet" type="text/css" href="../_static/css/geometor-svg.css?v=3b7c6bb1" />
   <link rel="stylesheet" href="../_static/css/print.css" type="text/css" media="print" />
@@ -101,53 +101,8 @@
       <div class="content body book-content" role="main">
         <section class="level-1" id="sources">
         <span id="id1"></span><h1>Sources<a class="headerlink" href="#sources" title="Link to this heading">¶</a></h1>
-        <p class="rubric">Primary Witnesses, Semantic Assembly &amp; Graphics Provenance</p>
+        <p class="rubric">Primary Archival Witnesses &amp; Critical Editions</p>
         <p><em>Science and Hypothesis</em> is compiled deterministically from 294 visually verified archival page scans of the 1905 London Walter Scott edition (<cite>scienceandhypoth00poinuoft</cite>, University of Toronto Library copy) collated with the 1902 Flammarion French edition into a complete four-part Digital Scriptorium Book Codex (Prefaces + Parts I–IV, Chapters I–XIII).</p>
-        <section class="level-2" id="semantic-assembly-graphics">
-        <h2>Semantic Assembly &amp; Graphics<a class="headerlink" href="#semantic-assembly-graphics" title="Link to this heading">¶</a></h2>
-        <ul class="simple">
-        <li><p><strong>Source-First Folio Assembly (`publish assemble`)</strong> — Every chapter of <code class="docutils literal notranslate"><span class="pre">docsrc/science_and_hypothesis/</span></code> compiles deterministically via <code class="docutils literal notranslate"><span class="pre">geometor.poincare.assemble</span></code> from <code class="docutils literal notranslate"><span class="pre">resources/science_and_hypothesis/</span></code> (<code class="docutils literal notranslate"><span class="pre">folios/0002..0295.{png,rst,notes.rst,json}</span></code>, <code class="docutils literal notranslate"><span class="pre">structure_map.json</span></code>, <code class="docutils literal notranslate"><span class="pre">folio_map.json</span></code>, <code class="docutils literal notranslate"><span class="pre">fr/</span></code>, <code class="docutils literal notranslate"><span class="pre">summaries/</span></code>, and <code class="docutils literal notranslate"><span class="pre">notes/</span></code>), healing cross-folio hyphenations and sentence breaks while emitting footer-only 4-digit <code class="docutils literal notranslate"><span class="pre">:folios:</span></code> badges and GitHub/Internet Archive provenance tables in <code class="docutils literal notranslate"><span class="pre">notes.rst</span></code>.</p></li>
-        <li><p><strong>Parallel Track Assembly &amp; Interactive SVGs</strong> — Synchronized folder-per-unit codex tracks (English · French 1902 · Summary · Notes) pair verbatim primary witnesses with eight exact-model <code class="docutils literal notranslate"><span class="pre">.euclid-graphic</span></code> SVGs (<code class="docutils literal notranslate"><span class="pre">geometor.poincare.disk</span></code>) carrying 155 interactive <code class="docutils literal notranslate"><span class="pre">:g:</span></code> bindings.</p></li>
-        </ul>
-        <table class="docutils align-default" id="id2">
-        <caption><span class="caption-text">Edition Assembly Metrics</span><a class="headerlink" href="#id2" title="Link to this table">¶</a></caption>
-        <colgroup>
-        <col style="width: 30.0%" />
-        <col style="width: 10.0%" />
-        <col style="width: 10.0%" />
-        <col style="width: 9.0%" />
-        <col style="width: 15.0%" />
-        <col style="width: 9.0%" />
-        <col style="width: 9.0%" />
-        <col style="width: 8.0%" />
-        </colgroup>
-        <thead>
-        <tr class="row-odd"><th class="head"><p>Work</p></th>
-        <th class="head"><p>Year</p></th>
-        <th class="head"><p>Folios</p></th>
-        <th class="head"><p>Units</p></th>
-        <th class="head"><p>Tracks</p></th>
-        <th class="head"><p>Vectors</p></th>
-        <th class="head"><p>Plates</p></th>
-        <th class="head"><p>Bindings</p></th>
-        </tr>
-        </thead>
-        <tbody>
-        <tr class="row-even"><td><p><a class="reference internal" href="../science_and_hypothesis/index.html" title="Science and Hypothesis: Complete four-part analytical overview of Henri Poincaré’s Science and Hypothesis (1902 / 1905), tracing the ascent from arithmetic recurrence and geometric conventionalism to…"><span class="doc">Science and Hypothesis</span></a></p></td>
-        <td><p>1902</p></td>
-        <td><p>294</p></td>
-        <td><p>15</p></td>
-        <td><p>EN · FR · Summary · Notes</p></td>
-        <td><p>—</p></td>
-        <td><p>—</p></td>
-        <td><p>155</p></td>
-        </tr>
-        </tbody>
-        </table>
-        <p><strong>Folio Breakdown:</strong> 244 body · 23 frontmatter · 24 blank/archive · 3 cover (294 transcribed)</p>
-        <p><strong>Canonical IDs:</strong> <code class="docutils literal notranslate"><span class="pre">Prefaces</span></code> … <code class="docutils literal notranslate"><span class="pre">Chapter</span> <span class="pre">XIII</span></code> (14 units)</p>
-        <p><strong>Apparatus Registry:</strong> <a class="reference internal" href="#"><span class="doc">Sources</span></a> (3) · <a class="reference internal" href="../bibliography/index.html"><span class="doc">Bibliography</span></a> (21) · <a class="reference internal" href="../concordance/index.html"><span class="doc">Concordance</span></a> (1)</p>
-        </section>
         <section class="level-2" id="specimen-pages">
         <h2>Specimen Pages<a class="headerlink" href="#specimen-pages" title="Link to this heading">¶</a></h2>
         <ul class="simple">
