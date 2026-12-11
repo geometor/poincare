@@ -735,7 +735,9 @@
       "description": "Maps Henri Poincaré’s La Science et l’Hypothèse (1902 / 1905)—specifically his synthetic a priori arithmetic induction, Dedekind vs. perceptual continua, Non-Euclidean Translation Dictionary, Heated-Disk conformal metric, Lie displacement…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/poincare/_static/medallion.svg",
-      "image_alt": "Poincaré Translation Dictionary & Cross-Corpus Concordance",
+      "image": "https://geometor.github.io/poincare/_static/figures/fig2_poincare_dictionary_inversion.svg",
+      "image_alt": "Science and Hypothesis",
+      "media_style": "vector",
       "labels": [
         "concordance"
       ]
@@ -750,7 +752,9 @@
       "description": "Poincaré’s term in Chapter I for mathematical induction—proving a property holds for n = 1, proving that if it holds for n - 1 it holds for n, and concluding it holds for all integers. Poincaré identifies it as the sole instrument capable…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/poincare/_static/medallion.svg",
-      "image_alt": "Glossary",
+      "image": "https://geometor.github.io/poincare/_static/figures/fig2_poincare_dictionary_inversion.svg",
+      "image_alt": "Science and Hypothesis",
+      "media_style": "vector",
       "labels": [
         "glossary",
         "term-raisonnement-par-recurrence",
